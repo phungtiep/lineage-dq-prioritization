@@ -1,0 +1,15 @@
+# Dữ liệu gốc và dữ liệu đã xử lý lớn — không commit (theo Mục 9.6 hướng dẫn)
+data/raw/
+data/processed/*.parquet
+data/processed/*.csv
+!data/processed/manifest.csv
+# Môi trường ảo, cache
+.venv/
+__pycache__/
+*.pyc
+# Kết quả chạy (tái tạo được từ code + dữ liệu)
+results/*.csv
+results/*.json
+results/*.jsonl
+results/*.md
+figures/*.png

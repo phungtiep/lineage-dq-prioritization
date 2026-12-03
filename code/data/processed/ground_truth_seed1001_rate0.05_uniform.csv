@@ -1,0 +1,3439 @@
+row_id,field,error_type,original_value
+13111,fare_amount,missing,7.9
+13111,passenger_count,missing,1.0
+46099,fare_amount,missing,20.5
+49326,fare_amount,missing,-3.7
+49326,passenger_count,missing,2.0
+42378,fare_amount,missing,19.1
+27176,fare_amount,missing,9.3
+27176,passenger_count,missing,1.0
+38897,fare_amount,missing,9.3
+30236,fare_amount,missing,8.6
+30236,passenger_count,missing,1.0
+6371,fare_amount,missing,-1.5
+38839,fare_amount,missing,70.0
+38839,passenger_count,missing,1.0
+29127,fare_amount,missing,16.5
+48565,fare_amount,missing,14.2
+48565,passenger_count,missing,2.0
+36232,fare_amount,missing,7.2
+43075,fare_amount,missing,10.0
+43075,passenger_count,missing,1.0
+17887,fare_amount,missing,11.4
+25936,fare_amount,missing,27.39
+25936,passenger_count,missing,nan
+41580,fare_amount,missing,24.7
+20621,fare_amount,missing,7.9
+20621,passenger_count,missing,1.0
+3423,fare_amount,missing,22.6
+15627,fare_amount,missing,10.0
+15627,passenger_count,missing,1.0
+45629,fare_amount,missing,5.8
+19014,fare_amount,missing,6.5
+19014,passenger_count,missing,1.0
+21308,fare_amount,missing,8.6
+13677,fare_amount,missing,-9.3
+13677,passenger_count,missing,2.0
+26340,fare_amount,missing,7.9
+416,fare_amount,missing,12.02
+416,passenger_count,missing,nan
+12038,fare_amount,missing,14.2
+16557,fare_amount,missing,7.2
+16557,passenger_count,missing,1.0
+9710,fare_amount,missing,70.0
+20537,fare_amount,missing,17.0
+20537,passenger_count,missing,2.0
+4526,fare_amount,missing,11.4
+934,fare_amount,missing,14.9
+934,passenger_count,missing,1.0
+26667,fare_amount,missing,10.7
+32154,fare_amount,missing,14.2
+32154,passenger_count,missing,1.0
+29010,fare_amount,missing,58.3
+16417,fare_amount,missing,8.6
+16417,passenger_count,missing,1.0
+654,fare_amount,missing,10.0
+13077,fare_amount,missing,56.88
+13077,passenger_count,missing,nan
+45858,fare_amount,missing,58.3
+46622,fare_amount,missing,17.0
+46622,passenger_count,missing,1.0
+14948,fare_amount,missing,8.6
+12612,fare_amount,missing,15.6
+12612,passenger_count,missing,1.0
+42856,fare_amount,missing,12.8
+12109,fare_amount,missing,34.5
+12109,passenger_count,missing,1.0
+20642,fare_amount,missing,5.1
+2440,fare_amount,missing,10.7
+2440,passenger_count,missing,1.0
+43780,fare_amount,missing,9.3
+49594,fare_amount,missing,24.0
+49594,passenger_count,missing,1.0
+6332,fare_amount,missing,17.0
+35230,fare_amount,missing,67.4
+35230,passenger_count,missing,1.0
+17760,fare_amount,missing,43.6
+25860,fare_amount,missing,28.2
+25860,passenger_count,missing,1.0
+15201,fare_amount,missing,33.1
+3105,fare_amount,missing,14.78
+3105,passenger_count,missing,nan
+4500,fare_amount,missing,12.1
+7389,fare_amount,missing,12.8
+7389,passenger_count,missing,1.0
+12825,fare_amount,missing,32.4
+14540,fare_amount,missing,12.1
+14540,passenger_count,missing,1.0
+11768,fare_amount,missing,14.2
+15856,fare_amount,missing,4.8
+15856,passenger_count,missing,nan
+3577,fare_amount,missing,12.1
+19009,fare_amount,missing,32.4
+19009,passenger_count,missing,2.0
+5276,fare_amount,missing,8.6
+16404,fare_amount,missing,11.11
+16404,passenger_count,missing,nan
+21623,fare_amount,missing,10.0
+30292,fare_amount,missing,35.2
+30292,passenger_count,missing,2.0
+10249,fare_amount,missing,3.0
+15176,fare_amount,missing,5.8
+15176,passenger_count,missing,1.0
+3241,fare_amount,missing,14.2
+29969,fare_amount,missing,10.7
+29969,passenger_count,missing,1.0
+5335,fare_amount,missing,10.0
+30460,fare_amount,missing,7.2
+30460,passenger_count,missing,1.0
+38201,fare_amount,missing,9.3
+20131,fare_amount,missing,12.8
+20131,passenger_count,missing,1.0
+551,fare_amount,missing,39.4
+39610,fare_amount,missing,26.1
+39610,passenger_count,missing,1.0
+15183,fare_amount,missing,7.9
+13364,fare_amount,missing,5.8
+13364,passenger_count,missing,1.0
+5059,fare_amount,missing,8.6
+18822,fare_amount,missing,18.68
+18822,passenger_count,missing,nan
+44839,fare_amount,missing,17.0
+38327,fare_amount,missing,-4.0
+38327,passenger_count,missing,nan
+48078,fare_amount,missing,8.6
+2500,fare_amount,missing,54.5
+2500,passenger_count,missing,1.0
+41975,fare_amount,missing,21.2
+45265,fare_amount,missing,74.8
+45265,passenger_count,missing,1.0
+34352,fare_amount,missing,38.0
+45718,fare_amount,missing,21.9
+45718,passenger_count,missing,2.0
+37019,fare_amount,missing,7.2
+2825,fare_amount,missing,39.4
+2825,passenger_count,missing,1.0
+35263,fare_amount,missing,15.6
+47402,fare_amount,missing,3.49
+47402,passenger_count,missing,nan
+1812,fare_amount,missing,12.1
+47590,fare_amount,missing,5.1
+47590,passenger_count,missing,4.0
+22148,fare_amount,missing,9.3
+18304,fare_amount,missing,7.9
+18304,passenger_count,missing,1.0
+37506,fare_amount,missing,9.3
+21264,fare_amount,missing,28.91
+21264,passenger_count,missing,nan
+25095,fare_amount,missing,5.8
+29459,fare_amount,missing,60.0
+29459,passenger_count,missing,2.0
+25494,fare_amount,missing,20.5
+23303,fare_amount,missing,36.6
+23303,passenger_count,missing,1.0
+24176,fare_amount,missing,14.89
+33698,fare_amount,missing,17.7
+33698,passenger_count,missing,1.0
+185,fare_amount,missing,18.4
+10535,fare_amount,missing,-8.6
+10535,passenger_count,missing,1.0
+3893,fare_amount,missing,15.6
+25318,fare_amount,missing,27.5
+25318,passenger_count,missing,1.0
+48731,fare_amount,missing,24.7
+14223,fare_amount,missing,7.2
+14223,passenger_count,missing,2.0
+30758,fare_amount,missing,28.9
+11575,fare_amount,missing,-5.1
+11575,passenger_count,missing,1.0
+34637,fare_amount,missing,7.9
+17191,fare_amount,missing,10.7
+17191,passenger_count,missing,1.0
+2408,fare_amount,missing,37.3
+13801,fare_amount,missing,15.94
+13801,passenger_count,missing,nan
+48748,fare_amount,missing,5.1
+29895,fare_amount,missing,9.76
+29895,passenger_count,missing,nan
+4013,fare_amount,missing,7.9
+48340,fare_amount,missing,7.2
+48340,passenger_count,missing,2.0
+42242,fare_amount,missing,-4.75
+8693,fare_amount,missing,5.8
+8693,passenger_count,missing,1.0
+6021,fare_amount,missing,7.9
+5754,fare_amount,missing,14.8
+5754,passenger_count,missing,nan
+35765,fare_amount,missing,19.8
+17785,fare_amount,missing,6.5
+17785,passenger_count,missing,1.0
+23696,fare_amount,missing,7.2
+19899,fare_amount,missing,4.4
+19899,passenger_count,missing,1.0
+479,fare_amount,missing,14.82
+1184,fare_amount,missing,-4.75
+1184,passenger_count,missing,nan
+10778,fare_amount,missing,5.8
+27328,fare_amount,missing,10.7
+27328,passenger_count,missing,nan
+35556,fare_amount,missing,15.6
+1315,fare_amount,missing,13.45
+1315,passenger_count,missing,nan
+10104,fare_amount,missing,5.1
+49828,fare_amount,missing,10.0
+49828,passenger_count,missing,1.0
+7950,fare_amount,missing,6.5
+31776,fare_amount,missing,12.8
+31776,passenger_count,missing,1.0
+43496,fare_amount,missing,5.8
+49301,fare_amount,missing,7.2
+49301,passenger_count,missing,1.0
+43530,fare_amount,missing,10.0
+21566,fare_amount,missing,19.1
+21566,passenger_count,missing,1.0
+13903,fare_amount,missing,7.2
+17096,fare_amount,missing,8.6
+17096,passenger_count,missing,4.0
+26468,fare_amount,missing,49.9
+13983,fare_amount,missing,14.2
+13983,passenger_count,missing,2.0
+17751,fare_amount,missing,17.7
+23275,fare_amount,missing,9.3
+23275,passenger_count,missing,1.0
+16813,fare_amount,missing,15.6
+7629,fare_amount,missing,4.4
+7629,passenger_count,missing,1.0
+29799,fare_amount,missing,9.3
+45101,fare_amount,missing,5.8
+45101,passenger_count,missing,1.0
+25508,fare_amount,missing,10.0
+6275,fare_amount,missing,8.6
+6275,passenger_count,missing,1.0
+2013,fare_amount,missing,18.4
+39782,fare_amount,missing,6.5
+39782,passenger_count,missing,1.0
+19569,fare_amount,missing,28.9
+33977,fare_amount,missing,13.5
+33977,passenger_count,missing,1.0
+9350,fare_amount,missing,8.6
+24071,fare_amount,missing,5.8
+24071,passenger_count,missing,1.0
+26931,fare_amount,missing,7.9
+37582,fare_amount,missing,9.3
+37582,passenger_count,missing,1.0
+37590,fare_amount,missing,22.6
+8248,fare_amount,missing,42.9
+8248,passenger_count,missing,1.0
+43214,fare_amount,missing,5.8
+46198,fare_amount,missing,19.8
+46198,passenger_count,missing,1.0
+38381,fare_amount,missing,7.9
+6923,fare_amount,missing,-4.75
+6923,passenger_count,missing,nan
+29116,fare_amount,missing,17.0
+30041,fare_amount,missing,12.8
+30041,passenger_count,missing,1.0
+27999,fare_amount,missing,16.3
+281,fare_amount,missing,55.5
+281,passenger_count,missing,2.0
+20585,fare_amount,missing,11.95
+2503,fare_amount,missing,-3.0
+2503,passenger_count,missing,1.0
+22452,fare_amount,missing,9.3
+27770,fare_amount,missing,7.9
+27770,passenger_count,missing,1.0
+28006,fare_amount,missing,14.9
+17128,fare_amount,missing,14.2
+17128,passenger_count,missing,1.0
+41013,fare_amount,missing,14.2
+1901,fare_amount,missing,14.9
+1901,passenger_count,missing,2.0
+20437,fare_amount,missing,24.7
+36659,fare_amount,missing,15.5
+36659,passenger_count,missing,1.0
+14694,fare_amount,missing,5.8
+49690,fare_amount,missing,5.1
+49690,passenger_count,missing,1.0
+46681,fare_amount,missing,4.4
+46642,fare_amount,missing,7.9
+46642,passenger_count,missing,2.0
+12945,fare_amount,missing,11.4
+23739,fare_amount,missing,49.2
+23739,passenger_count,missing,1.0
+16707,fare_amount,missing,24.26
+14537,fare_amount,missing,23.3
+14537,passenger_count,missing,1.0
+32427,fare_amount,missing,85.0
+21879,fare_amount,missing,14.2
+21879,passenger_count,missing,1.0
+25832,fare_amount,missing,16.3
+47817,fare_amount,missing,11.44
+47817,passenger_count,missing,nan
+11739,fare_amount,missing,19.1
+2063,fare_amount,missing,6.5
+2063,passenger_count,missing,1.0
+43026,fare_amount,missing,17.7
+9611,fare_amount,missing,13.5
+9611,passenger_count,missing,1.0
+41001,fare_amount,missing,13.5
+7208,fare_amount,missing,5.1
+7208,passenger_count,missing,0.0
+10574,fare_amount,missing,5.1
+22861,fare_amount,missing,42.9
+22861,passenger_count,missing,1.0
+14007,fare_amount,missing,15.6
+6950,fare_amount,missing,10.0
+6950,passenger_count,missing,1.0
+48680,fare_amount,missing,10.0
+38483,fare_amount,missing,7.9
+38483,passenger_count,missing,1.0
+49893,fare_amount,missing,0.0
+2581,fare_amount,missing,8.6
+2581,passenger_count,missing,1.0
+33105,fare_amount,missing,6.5
+12559,fare_amount,missing,13.5
+12559,passenger_count,missing,3.0
+9754,fare_amount,missing,10.0
+37335,fare_amount,missing,8.6
+37335,passenger_count,missing,1.0
+16927,fare_amount,missing,11.4
+39416,fare_amount,missing,35.2
+39416,passenger_count,missing,1.0
+31089,fare_amount,missing,-4.75
+15564,fare_amount,missing,24.7
+15564,passenger_count,missing,nan
+5412,fare_amount,missing,3.0
+28390,fare_amount,missing,3.0
+28390,passenger_count,missing,1.0
+23342,fare_amount,missing,8.6
+45228,fare_amount,missing,44.3
+45228,passenger_count,missing,2.0
+2490,fare_amount,missing,12.75
+4803,fare_amount,missing,16.3
+4803,passenger_count,missing,1.0
+31755,fare_amount,missing,5.8
+31601,fare_amount,missing,17.0
+31601,passenger_count,missing,1.0
+30725,fare_amount,missing,3.0
+3052,fare_amount,missing,12.8
+3052,passenger_count,missing,0.0
+25637,fare_amount,missing,24.0
+23481,fare_amount,missing,15.6
+23481,passenger_count,missing,1.0
+24571,fare_amount,missing,14.2
+20066,fare_amount,missing,5.8
+20066,passenger_count,missing,1.0
+49697,fare_amount,missing,10.7
+13547,fare_amount,missing,10.7
+13547,passenger_count,missing,1.0
+36311,fare_amount,missing,14.97
+7270,fare_amount,missing,47.8
+7270,passenger_count,missing,2.0
+8167,fare_amount,missing,9.76
+42466,fare_amount,missing,5.1
+42466,passenger_count,missing,1.0
+3707,fare_amount,missing,7.9
+18647,fare_amount,missing,70.0
+18647,passenger_count,missing,2.0
+5441,fare_amount,missing,17.36
+8791,fare_amount,missing,-12.8
+8791,passenger_count,missing,1.0
+7459,fare_amount,missing,9.3
+17685,fare_amount,missing,6.5
+17685,passenger_count,missing,3.0
+5324,fare_amount,missing,19.1
+47235,fare_amount,missing,5.1
+47235,passenger_count,missing,1.0
+22745,fare_amount,missing,8.6
+18161,fare_amount,missing,13.5
+18161,passenger_count,missing,1.0
+38355,fare_amount,missing,10.7
+36664,fare_amount,missing,7.9
+36664,passenger_count,missing,0.0
+42519,fare_amount,missing,12.1
+11577,fare_amount,missing,26.8
+11577,passenger_count,missing,1.0
+28100,fare_amount,missing,10.7
+42034,fare_amount,missing,18.4
+42034,passenger_count,missing,1.0
+32316,fare_amount,missing,5.1
+30335,fare_amount,missing,12.1
+30335,passenger_count,missing,1.0
+35805,fare_amount,missing,70.0
+9862,fare_amount,missing,13.5
+9862,passenger_count,missing,1.0
+29795,fare_amount,missing,7.9
+4079,fare_amount,missing,10.7
+4079,passenger_count,missing,nan
+8447,fare_amount,missing,9.3
+11847,fare_amount,missing,12.8
+11847,passenger_count,missing,4.0
+24651,fare_amount,missing,23.3
+10627,fare_amount,missing,10.7
+10627,passenger_count,missing,1.0
+14473,fare_amount,missing,15.6
+27862,fare_amount,missing,10.7
+27862,passenger_count,missing,1.0
+38530,fare_amount,missing,30.3
+22432,fare_amount,missing,8.6
+22432,passenger_count,missing,2.0
+46601,fare_amount,missing,19.1
+44479,fare_amount,missing,12.1
+44479,passenger_count,missing,1.0
+8402,fare_amount,missing,28.49
+45510,fare_amount,missing,7.64
+45510,passenger_count,missing,nan
+29599,fare_amount,missing,6.5
+22217,fare_amount,missing,13.5
+22217,passenger_count,missing,1.0
+24895,fare_amount,missing,18.4
+49204,fare_amount,missing,29.37
+49204,passenger_count,missing,nan
+11214,fare_amount,missing,9.68
+45426,fare_amount,missing,7.9
+45426,passenger_count,missing,1.0
+46203,fare_amount,missing,9.3
+12452,fare_amount,missing,70.0
+12452,passenger_count,missing,1.0
+4513,fare_amount,missing,6.5
+16979,fare_amount,missing,10.7
+16979,passenger_count,missing,1.0
+46867,fare_amount,missing,70.0
+17944,fare_amount,missing,20.5
+17944,passenger_count,missing,1.0
+38708,fare_amount,missing,32.4
+3838,fare_amount,missing,8.6
+3838,passenger_count,missing,1.0
+19904,fare_amount,missing,4.4
+459,fare_amount,missing,24.0
+459,passenger_count,missing,1.0
+47973,fare_amount,missing,110.0
+14014,fare_amount,missing,12.1
+14014,passenger_count,missing,1.0
+38273,fare_amount,missing,12.1
+37724,fare_amount,missing,70.0
+37724,passenger_count,missing,1.0
+1647,fare_amount,missing,39.4
+7422,fare_amount,missing,9.3
+7422,passenger_count,missing,1.0
+15980,fare_amount,missing,43.6
+48800,fare_amount,missing,28.2
+48800,passenger_count,missing,1.0
+14937,fare_amount,missing,15.6
+37670,fare_amount,missing,8.6
+37670,passenger_count,missing,1.0
+46120,fare_amount,missing,7.9
+29203,fare_amount,missing,24.0
+29203,passenger_count,missing,5.0
+32935,fare_amount,missing,15.6
+17073,fare_amount,missing,12.8
+17073,passenger_count,missing,1.0
+26817,fare_amount,missing,12.1
+47344,fare_amount,missing,17.23
+47344,passenger_count,missing,nan
+46032,fare_amount,missing,42.9
+37470,fare_amount,missing,7.9
+37470,passenger_count,missing,1.0
+31034,fare_amount,missing,12.1
+46984,fare_amount,missing,11.4
+46984,passenger_count,missing,1.0
+13871,fare_amount,missing,13.57
+27809,fare_amount,missing,8.6
+27809,passenger_count,missing,2.0
+21719,fare_amount,missing,6.5
+22178,fare_amount,missing,33.1
+22178,passenger_count,missing,1.0
+7841,fare_amount,missing,13.5
+39790,fare_amount,missing,10.7
+39790,passenger_count,missing,1.0
+39729,fare_amount,missing,7.9
+21896,fare_amount,missing,7.9
+21896,passenger_count,missing,1.0
+30862,fare_amount,missing,10.7
+49902,fare_amount,missing,13.64
+49902,passenger_count,missing,nan
+43464,fare_amount,missing,33.1
+23718,fare_amount,missing,5.1
+23718,passenger_count,missing,1.0
+42787,fare_amount,missing,42.9
+49747,fare_amount,missing,9.3
+49747,passenger_count,missing,3.0
+22735,fare_amount,missing,12.1
+13315,fare_amount,missing,5.8
+13315,passenger_count,missing,1.0
+30613,fare_amount,missing,19.1
+19117,fare_amount,missing,70.0
+19117,passenger_count,missing,1.0
+38733,fare_amount,missing,11.4
+43140,fare_amount,missing,23.3
+43140,passenger_count,missing,1.0
+11057,fare_amount,missing,31.0
+7832,fare_amount,missing,19.8
+7832,passenger_count,missing,1.0
+27702,fare_amount,missing,9.3
+45414,fare_amount,missing,3.0
+45414,passenger_count,missing,1.0
+29566,fare_amount,missing,73.4
+24005,fare_amount,missing,147.2
+24005,passenger_count,missing,1.0
+40954,fare_amount,missing,9.3
+24538,fare_amount,missing,8.6
+24538,passenger_count,missing,1.0
+9133,fare_amount,missing,7.9
+30719,fare_amount,missing,19.68
+30719,passenger_count,missing,nan
+21298,fare_amount,missing,13.5
+46286,fare_amount,missing,28.2
+46286,passenger_count,missing,2.0
+19592,fare_amount,missing,17.0
+8603,fare_amount,missing,8.6
+8603,passenger_count,missing,1.0
+1712,fare_amount,missing,7.9
+13208,fare_amount,missing,10.0
+13208,passenger_count,missing,1.0
+20016,fare_amount,missing,8.6
+49260,fare_amount,missing,16.3
+49260,passenger_count,missing,1.0
+9096,fare_amount,missing,6.5
+1174,fare_amount,missing,21.2
+1174,passenger_count,missing,1.0
+14255,fare_amount,missing,7.2
+28112,fare_amount,missing,19.8
+28112,passenger_count,missing,1.0
+38549,fare_amount,missing,7.9
+13828,fare_amount,missing,-0.11
+13828,passenger_count,missing,nan
+38064,fare_amount,missing,8.6
+28650,fare_amount,missing,17.0
+28650,passenger_count,missing,2.0
+41796,fare_amount,missing,12.8
+43543,fare_amount,missing,9.3
+43543,passenger_count,missing,3.0
+12902,fare_amount,missing,28.9
+36076,fare_amount,missing,7.9
+36076,passenger_count,missing,1.0
+27000,fare_amount,missing,14.9
+35513,fare_amount,missing,6.5
+35513,passenger_count,missing,1.0
+3316,fare_amount,missing,9.3
+19872,fare_amount,missing,54.1
+19872,passenger_count,missing,1.0
+13171,fare_amount,missing,13.5
+9237,fare_amount,missing,9.3
+9237,passenger_count,missing,2.0
+19725,fare_amount,missing,17.0
+39063,fare_amount,missing,9.3
+39063,passenger_count,missing,1.0
+5572,fare_amount,missing,7.2
+165,fare_amount,missing,7.9
+165,passenger_count,missing,1.0
+43724,fare_amount,missing,8.6
+1062,fare_amount,missing,11.4
+1062,passenger_count,missing,1.0
+3601,fare_amount,missing,23.9
+30373,fare_amount,missing,11.4
+30373,passenger_count,missing,1.0
+41344,fare_amount,missing,16.3
+40711,fare_amount,missing,16.52
+40711,passenger_count,missing,nan
+45650,fare_amount,missing,10.0
+35080,fare_amount,missing,12.8
+35080,passenger_count,missing,5.0
+35949,fare_amount,missing,27.25
+145,fare_amount,missing,8.6
+145,passenger_count,missing,1.0
+21764,fare_amount,missing,10.7
+28234,fare_amount,missing,14.2
+28234,passenger_count,missing,1.0
+34229,fare_amount,missing,-41.5
+15558,fare_amount,missing,17.0
+15558,passenger_count,missing,1.0
+39907,fare_amount,missing,9.3
+8919,fare_amount,missing,10.7
+8919,passenger_count,missing,1.0
+31626,fare_amount,missing,7.2
+40917,fare_amount,missing,5.1
+40917,passenger_count,missing,3.0
+8425,fare_amount,missing,-4.75
+43100,fare_amount,missing,26.1
+43100,passenger_count,missing,3.0
+48444,fare_amount,missing,58.3
+14831,fare_amount,missing,7.9
+14831,passenger_count,missing,1.0
+9548,fare_amount,missing,10.7
+31317,fare_amount,missing,-13.5
+31317,passenger_count,missing,1.0
+42685,fare_amount,missing,8.6
+28587,fare_amount,missing,15.55
+28587,passenger_count,missing,nan
+25846,fare_amount,missing,10.7
+9847,fare_amount,missing,17.7
+9847,passenger_count,missing,1.0
+39331,fare_amount,missing,12.1
+17797,fare_amount,missing,7.2
+17797,passenger_count,missing,1.0
+11611,fare_amount,missing,10.0
+36878,fare_amount,missing,12.1
+36878,passenger_count,missing,1.0
+37510,fare_amount,missing,5.8
+41311,fare_amount,missing,15.72
+41311,passenger_count,missing,nan
+48981,fare_amount,missing,24.8
+2631,fare_amount,missing,6.5
+2631,passenger_count,missing,1.0
+48077,fare_amount,missing,14.92
+19236,fare_amount,missing,12.8
+19236,passenger_count,missing,2.0
+13546,fare_amount,missing,8.6
+33230,fare_amount,missing,42.2
+33230,passenger_count,missing,1.0
+5091,fare_amount,missing,12.1
+2191,fare_amount,missing,10.7
+2191,passenger_count,missing,1.0
+9523,fare_amount,missing,6.5
+19275,fare_amount,missing,9.3
+19275,passenger_count,missing,1.0
+49068,fare_amount,missing,5.8
+11969,fare_amount,missing,9.3
+11969,passenger_count,missing,1.0
+46508,fare_amount,missing,-71.6
+39875,fare_amount,missing,11.4
+39875,passenger_count,missing,1.0
+6424,fare_amount,missing,14.2
+41357,fare_amount,missing,12.1
+41357,passenger_count,missing,4.0
+18588,fare_amount,missing,70.0
+7506,fare_amount,missing,12.8
+7506,passenger_count,missing,2.0
+19287,fare_amount,missing,10.0
+43855,fare_amount,missing,36.7
+43855,passenger_count,missing,nan
+10433,fare_amount,missing,14.2
+14851,fare_amount,missing,15.21
+14851,passenger_count,missing,nan
+4603,fare_amount,missing,24.0
+31477,fare_amount,missing,9.39
+31477,passenger_count,missing,nan
+37102,fare_amount,missing,13.5
+29948,fare_amount,missing,20.66
+29948,passenger_count,missing,nan
+32632,fare_amount,missing,14.9
+35968,fare_amount,missing,5.8
+35968,passenger_count,missing,1.0
+30305,fare_amount,missing,17.0
+8973,fare_amount,missing,28.2
+8973,passenger_count,missing,1.0
+1143,fare_amount,missing,30.01
+25520,fare_amount,missing,70.0
+25520,passenger_count,missing,1.0
+33185,fare_amount,missing,60.0
+36775,fare_amount,missing,14.9
+36775,passenger_count,missing,1.0
+23389,fare_amount,missing,10.7
+39727,fare_amount,missing,70.0
+39727,passenger_count,missing,2.0
+28908,fare_amount,missing,9.3
+26149,fare_amount,missing,14.9
+26149,passenger_count,missing,1.0
+20252,fare_amount,missing,89.1
+48022,fare_amount,missing,8.6
+48022,passenger_count,missing,1.0
+34346,fare_amount,missing,12.1
+44904,fare_amount,missing,-1.5
+44904,passenger_count,missing,nan
+39761,fare_amount,missing,8.6
+39028,fare_amount,missing,19.62
+39028,passenger_count,missing,nan
+6973,fare_amount,missing,15.6
+139,fare_amount,missing,11.4
+139,passenger_count,missing,1.0
+16391,fare_amount,missing,9.3
+28304,fare_amount,missing,95.8
+28304,passenger_count,missing,2.0
+45290,fare_amount,missing,5.8
+16113,fare_amount,missing,21.9
+16113,passenger_count,missing,1.0
+13713,fare_amount,missing,14.2
+17933,fare_amount,missing,31.7
+17933,passenger_count,missing,1.0
+41867,fare_amount,missing,14.9
+34548,fare_amount,missing,7.2
+34548,passenger_count,missing,1.0
+30426,fare_amount,missing,18.4
+37156,fare_amount,missing,17.7
+37156,passenger_count,missing,1.0
+23344,fare_amount,missing,24.0
+12031,fare_amount,missing,-4.75
+12031,passenger_count,missing,nan
+32888,fare_amount,missing,9.05
+45010,fare_amount,missing,24.7
+45010,passenger_count,missing,1.0
+33784,fare_amount,missing,14.9
+10942,fare_amount,missing,36.13
+10942,passenger_count,missing,nan
+25697,fare_amount,missing,5.8
+22659,fare_amount,missing,70.0
+22659,passenger_count,missing,1.0
+1282,fare_amount,missing,8.6
+3436,fare_amount,missing,14.2
+3436,passenger_count,missing,4.0
+15618,fare_amount,missing,5.8
+38856,fare_amount,missing,22.91
+38856,passenger_count,missing,nan
+46398,fare_amount,missing,3.0
+40916,fare_amount,missing,13.5
+40916,passenger_count,missing,1.0
+3040,fare_amount,missing,11.4
+16841,fare_amount,missing,23.3
+16841,passenger_count,missing,1.0
+1362,fare_amount,missing,59.0
+1955,fare_amount,missing,10.94
+1955,passenger_count,missing,nan
+20071,fare_amount,missing,12.1
+2531,fare_amount,missing,10.0
+2531,passenger_count,missing,1.0
+8933,fare_amount,missing,6.5
+18076,fare_amount,missing,19.1
+18076,passenger_count,missing,1.0
+23298,fare_amount,missing,7.9
+23122,fare_amount,missing,12.1
+23122,passenger_count,missing,5.0
+25771,fare_amount,missing,12.1
+8665,fare_amount,missing,14.2
+8665,passenger_count,missing,3.0
+31968,fare_amount,missing,12.1
+38399,fare_amount,missing,9.3
+38399,passenger_count,missing,1.0
+44426,fare_amount,missing,10.7
+45987,fare_amount,missing,26.8
+45987,passenger_count,missing,3.0
+18228,fare_amount,missing,21.9
+3037,fare_amount,missing,10.39
+3037,passenger_count,missing,nan
+47860,fare_amount,missing,6.5
+30362,fare_amount,missing,19.8
+30362,passenger_count,missing,1.0
+29240,fare_amount,missing,8.6
+18679,fare_amount,missing,20.5
+18679,passenger_count,missing,1.0
+45013,fare_amount,missing,16.33
+38029,fare_amount,missing,25.94
+38029,passenger_count,missing,nan
+20498,fare_amount,missing,9.3
+36637,fare_amount,missing,10.7
+36637,passenger_count,missing,1.0
+16901,fare_amount,missing,21.2
+22858,fare_amount,missing,11.3
+22858,passenger_count,missing,nan
+35910,fare_amount,missing,58.0
+7777,fare_amount,missing,10.0
+7777,passenger_count,missing,1.0
+37445,fare_amount,missing,5.97
+19789,fare_amount,missing,13.5
+19789,passenger_count,missing,1.0
+27776,fare_amount,missing,35.2
+34031,fare_amount,missing,17.0
+34031,passenger_count,missing,1.0
+41277,fare_amount,missing,6.5
+12100,fare_amount,missing,12.1
+12100,passenger_count,missing,1.0
+41118,fare_amount,missing,22.27
+30888,fare_amount,missing,7.2
+30888,passenger_count,missing,1.0
+45952,fare_amount,missing,26.1
+7114,fare_amount,missing,9.3
+7114,passenger_count,missing,1.0
+5556,fare_amount,missing,16.3
+21963,fare_amount,missing,95.0
+21963,passenger_count,missing,1.0
+28303,fare_amount,missing,8.6
+29789,fare_amount,missing,-8.6
+29789,passenger_count,missing,1.0
+35528,fare_amount,missing,38.7
+22306,fare_amount,missing,32.5
+22306,passenger_count,missing,1.0
+18294,fare_amount,missing,5.8
+26911,fare_amount,missing,10.87
+26911,passenger_count,missing,nan
+39170,fare_amount,missing,8.6
+14490,fare_amount,missing,87.0
+14490,passenger_count,missing,3.0
+7573,fare_amount,missing,11.4
+13309,fare_amount,missing,53.4
+13309,passenger_count,missing,1.0
+24877,fare_amount,missing,15.6
+49973,fare_amount,missing,12.8
+49973,passenger_count,missing,1.0
+10329,fare_amount,missing,19.8
+24656,fare_amount,missing,24.0
+24656,passenger_count,missing,1.0
+49151,fare_amount,missing,26.1
+27655,fare_amount,missing,5.8
+27655,passenger_count,missing,1.0
+15657,fare_amount,missing,56.2
+14098,fare_amount,missing,27.5
+14098,passenger_count,missing,2.0
+29049,fare_amount,missing,108.0
+5446,fare_amount,missing,10.7
+5446,passenger_count,missing,1.0
+33325,fare_amount,missing,7.9
+18438,fare_amount,missing,20.39
+18438,passenger_count,missing,nan
+9239,fare_amount,missing,20.5
+30902,fare_amount,missing,11.01
+30902,passenger_count,missing,nan
+48708,fare_amount,missing,36.6
+16509,fare_amount,missing,17.7
+16509,passenger_count,missing,1.0
+4808,fare_amount,missing,26.8
+20594,fare_amount,missing,5.8
+20594,passenger_count,missing,3.0
+19703,fare_amount,missing,17.7
+41412,fare_amount,missing,-14.2
+41412,passenger_count,missing,1.0
+29505,fare_amount,missing,14.9
+14903,fare_amount,missing,7.9
+14903,passenger_count,missing,1.0
+34287,fare_amount,missing,36.6
+3299,fare_amount,missing,6.5
+3299,passenger_count,missing,4.0
+29487,fare_amount,missing,5.1
+45166,fare_amount,missing,14.2
+45166,passenger_count,missing,2.0
+39565,fare_amount,missing,6.38
+45117,fare_amount,missing,5.1
+45117,passenger_count,missing,1.0
+6363,fare_amount,missing,14.9
+42716,fare_amount,missing,6.5
+42716,passenger_count,missing,1.0
+13689,fare_amount,missing,10.52
+26688,fare_amount,missing,9.3
+26688,passenger_count,missing,1.0
+7572,fare_amount,missing,13.5
+280,fare_amount,missing,-4.75
+280,passenger_count,missing,nan
+9345,fare_amount,missing,14.9
+4878,fare_amount,missing,-0.9
+4878,passenger_count,missing,nan
+27967,fare_amount,missing,3.7
+12904,fare_amount,missing,7.2
+12904,passenger_count,missing,1.0
+23996,fare_amount,missing,7.13
+13911,fare_amount,missing,3.7
+13911,passenger_count,missing,1.0
+49066,fare_amount,missing,7.9
+9155,fare_amount,missing,23.84
+9155,passenger_count,missing,nan
+11219,fare_amount,missing,10.7
+25325,fare_amount,missing,13.5
+25325,passenger_count,missing,1.0
+1073,fare_amount,missing,10.0
+11307,fare_amount,missing,18.4
+11307,passenger_count,missing,1.0
+12201,fare_amount,missing,7.26
+38016,fare_amount,missing,7.2
+38016,passenger_count,missing,1.0
+45076,fare_amount,missing,9.5
+17520,fare_amount,missing,12.1
+17520,passenger_count,missing,1.0
+25869,fare_amount,missing,17.0
+8506,fare_amount,missing,15.6
+8506,passenger_count,missing,1.0
+45553,fare_amount,missing,9.3
+46575,fare_amount,missing,8.6
+46575,passenger_count,missing,1.0
+4882,fare_amount,missing,8.6
+33410,fare_amount,missing,18.5
+33410,passenger_count,missing,1.0
+32627,fare_amount,missing,12.8
+45022,fare_amount,missing,18.62
+45022,passenger_count,missing,nan
+29819,fare_amount,missing,-58.3
+1711,fare_amount,missing,10.0
+1711,passenger_count,missing,1.0
+2183,fare_amount,missing,8.6
+6757,fare_amount,missing,17.7
+6757,passenger_count,missing,1.0
+48160,fare_amount,missing,-4.75
+47046,fare_amount,missing,7.9
+47046,passenger_count,missing,3.0
+34221,fare_amount,missing,15.6
+45471,fare_amount,missing,22.5
+45471,passenger_count,missing,1.0
+42379,fare_amount,missing,12.1
+45152,fare_amount,missing,12.8
+45152,passenger_count,missing,1.0
+27667,fare_amount,missing,10.0
+40336,fare_amount,missing,16.68
+40336,passenger_count,missing,nan
+13410,fare_amount,missing,19.1
+26458,fare_amount,missing,12.41
+26458,passenger_count,missing,nan
+7632,fare_amount,missing,7.2
+19695,fare_amount,missing,36.6
+19695,passenger_count,missing,2.0
+4855,fare_amount,missing,-4.75
+8015,fare_amount,missing,10.0
+8015,passenger_count,missing,2.0
+36868,fare_amount,missing,7.9
+20901,fare_amount,missing,11.4
+20901,passenger_count,missing,1.0
+21946,fare_amount,missing,5.1
+41314,fare_amount,missing,21.69
+41314,passenger_count,missing,nan
+46046,fare_amount,missing,16.3
+37339,fare_amount,missing,10.7
+37339,passenger_count,missing,1.0
+46214,fare_amount,missing,-4.75
+47865,fare_amount,missing,11.4
+47865,passenger_count,missing,1.0
+14887,fare_amount,missing,6.5
+12920,fare_amount,missing,14.9
+12920,passenger_count,missing,1.0
+4563,fare_amount,missing,11.4
+561,fare_amount,missing,13.5
+561,passenger_count,missing,1.0
+119,fare_amount,missing,12.1
+41238,fare_amount,missing,11.4
+41238,passenger_count,missing,nan
+36101,fare_amount,missing,10.7
+49077,fare_amount,missing,5.95
+49077,passenger_count,missing,nan
+1442,fare_amount,missing,40.5
+8761,fare_amount,missing,38.0
+8761,passenger_count,missing,1.0
+5261,fare_amount,missing,5.8
+30875,fare_amount,missing,14.2
+30875,passenger_count,missing,1.0
+17853,fare_amount,missing,6.5
+23716,fare_amount,missing,3.0
+23716,passenger_count,missing,1.0
+4583,fare_amount,missing,6.5
+36464,fare_amount,missing,27.5
+36464,passenger_count,missing,1.0
+28042,fare_amount,missing,7.9
+717,fare_amount,missing,7.2
+717,passenger_count,missing,2.0
+25371,fare_amount,missing,20.5
+9820,fare_amount,missing,11.4
+9820,passenger_count,missing,1.0
+8860,fare_amount,outlier,7.9
+21966,fare_amount,outlier,34.5
+36819,fare_amount,outlier,24.69
+46264,fare_amount,outlier,10.0
+41603,fare_amount,outlier,14.9
+12173,fare_amount,outlier,16.18
+41040,fare_amount,outlier,10.0
+10783,fare_amount,outlier,12.1
+578,fare_amount,outlier,70.0
+47186,fare_amount,outlier,14.2
+28690,fare_amount,outlier,20.5
+39410,fare_amount,outlier,8.6
+10677,fare_amount,outlier,10.0
+47190,fare_amount,outlier,14.2
+23998,fare_amount,outlier,6.5
+48218,fare_amount,outlier,12.1
+28052,fare_amount,outlier,18.4
+41473,fare_amount,outlier,10.7
+13696,fare_amount,outlier,10.7
+40758,fare_amount,outlier,7.64
+25786,fare_amount,outlier,8.6
+41381,fare_amount,outlier,10.0
+23705,fare_amount,outlier,5.1
+22726,fare_amount,outlier,6.5
+11619,fare_amount,outlier,11.4
+43676,fare_amount,outlier,7.9
+39685,fare_amount,outlier,9.3
+12176,fare_amount,outlier,-4.75
+5381,fare_amount,outlier,16.73
+28232,fare_amount,outlier,7.9
+38878,fare_amount,outlier,9.19
+47996,fare_amount,outlier,14.16
+21155,fare_amount,outlier,10.0
+19920,fare_amount,outlier,7.9
+17859,fare_amount,outlier,14.2
+12364,fare_amount,outlier,18.4
+9505,fare_amount,outlier,26.1
+16061,fare_amount,outlier,9.3
+21449,fare_amount,outlier,23.3
+16339,fare_amount,outlier,7.9
+18137,fare_amount,outlier,35.65
+2072,fare_amount,outlier,7.2
+15154,fare_amount,outlier,9.3
+45111,fare_amount,outlier,41.5
+16742,fare_amount,outlier,7.9
+32072,fare_amount,outlier,47.8
+41538,fare_amount,outlier,-4.75
+18700,fare_amount,outlier,-15.6
+3485,fare_amount,outlier,52.7
+25261,fare_amount,outlier,17.7
+16370,fare_amount,outlier,13.5
+14069,fare_amount,outlier,10.7
+37809,fare_amount,outlier,20.87
+30841,fare_amount,outlier,4.8
+30686,fare_amount,outlier,12.8
+22537,fare_amount,outlier,59.0
+1354,fare_amount,outlier,5.1
+46158,fare_amount,outlier,15.6
+25155,fare_amount,outlier,6.5
+31948,fare_amount,outlier,73.7
+42960,fare_amount,outlier,14.9
+42050,fare_amount,outlier,24.7
+23503,fare_amount,outlier,4.4
+48734,fare_amount,outlier,6.5
+38262,fare_amount,outlier,5.8
+33081,fare_amount,outlier,5.8
+10117,fare_amount,outlier,88.8
+31768,fare_amount,outlier,7.9
+41600,fare_amount,outlier,31.55
+22134,fare_amount,outlier,10.15
+41854,fare_amount,outlier,10.0
+27886,fare_amount,outlier,10.0
+23148,fare_amount,outlier,22.6
+213,fare_amount,outlier,6.5
+17397,fare_amount,outlier,4.4
+17907,fare_amount,outlier,40.1
+38175,fare_amount,outlier,38.0
+31451,fare_amount,outlier,7.2
+41185,fare_amount,outlier,40.8
+45196,fare_amount,outlier,33.1
+19598,fare_amount,outlier,42.69
+32705,fare_amount,outlier,21.66
+2813,fare_amount,outlier,9.3
+24052,fare_amount,outlier,5.8
+7040,fare_amount,outlier,9.3
+790,fare_amount,outlier,15.6
+21742,fare_amount,outlier,52.7
+1129,fare_amount,outlier,10.0
+4949,fare_amount,outlier,11.4
+42924,fare_amount,outlier,6.5
+25258,fare_amount,outlier,11.4
+5198,fare_amount,outlier,18.02
+28380,fare_amount,outlier,7.9
+575,fare_amount,outlier,8.6
+15991,fare_amount,outlier,10.0
+3727,fare_amount,outlier,13.46
+46631,fare_amount,outlier,15.01
+24939,fare_amount,outlier,15.75
+25433,fare_amount,outlier,5.8
+31070,fare_amount,outlier,16.59
+1945,fare_amount,outlier,10.7
+24658,fare_amount,outlier,13.5
+42125,fare_amount,outlier,26.8
+35491,fare_amount,outlier,19.8
+42276,fare_amount,outlier,14.9
+5378,fare_amount,outlier,35.9
+22064,fare_amount,outlier,14.9
+23266,fare_amount,outlier,33.57
+8062,fare_amount,outlier,5.1
+23838,fare_amount,outlier,39.5
+11639,fare_amount,outlier,-4.75
+19883,fare_amount,outlier,8.6
+29651,fare_amount,outlier,6.5
+23643,fare_amount,outlier,17.7
+30874,fare_amount,outlier,24.7
+23226,fare_amount,outlier,19.8
+4613,fare_amount,outlier,12.8
+49621,fare_amount,outlier,35.2
+14123,fare_amount,outlier,26.1
+47700,fare_amount,outlier,12.8
+21739,fare_amount,outlier,7.2
+41636,fare_amount,outlier,18.4
+36856,fare_amount,outlier,7.2
+19398,fare_amount,outlier,14.2
+27563,fare_amount,outlier,13.5
+22689,fare_amount,outlier,16.91
+33617,fare_amount,outlier,39.4
+35934,fare_amount,outlier,5.1
+45043,fare_amount,outlier,11.4
+11385,fare_amount,outlier,-3.7
+12932,fare_amount,outlier,14.9
+6768,fare_amount,outlier,5.1
+38218,fare_amount,outlier,21.2
+49536,fare_amount,outlier,10.0
+23734,fare_amount,outlier,5.8
+3030,fare_amount,outlier,37.22
+31900,fare_amount,outlier,7.75
+29982,fare_amount,outlier,4.4
+6496,fare_amount,outlier,13.5
+5296,fare_amount,outlier,22.73
+45876,fare_amount,outlier,8.6
+17700,fare_amount,outlier,17.0
+10213,fare_amount,outlier,31.7
+30595,fare_amount,outlier,19.8
+44551,fare_amount,outlier,7.9
+3382,fare_amount,outlier,15.72
+26349,fare_amount,outlier,7.9
+8774,fare_amount,outlier,23.7
+39456,fare_amount,outlier,4.4
+12049,fare_amount,outlier,3.7
+19562,fare_amount,outlier,11.4
+46543,fare_amount,outlier,10.7
+43350,fare_amount,outlier,8.6
+42328,fare_amount,outlier,7.9
+19071,fare_amount,outlier,43.6
+34778,fare_amount,outlier,15.6
+16472,fare_amount,outlier,11.4
+36612,fare_amount,outlier,11.4
+28536,fare_amount,outlier,13.5
+5815,fare_amount,outlier,7.57
+43894,fare_amount,outlier,-4.75
+44515,fare_amount,outlier,23.3
+16720,fare_amount,outlier,16.3
+23452,fare_amount,outlier,5.8
+44155,fare_amount,outlier,38.0
+900,fare_amount,outlier,11.4
+41193,fare_amount,outlier,25.4
+15182,fare_amount,outlier,10.7
+7175,fare_amount,outlier,12.1
+40024,fare_amount,outlier,-4.75
+42623,fare_amount,outlier,14.51
+28831,fare_amount,outlier,15.6
+37551,fare_amount,outlier,7.9
+25940,fare_amount,outlier,14.9
+38141,fare_amount,outlier,20.5
+46327,fare_amount,outlier,35.24
+22580,fare_amount,outlier,12.1
+49270,fare_amount,outlier,16.08
+23302,fare_amount,outlier,17.0
+20802,fare_amount,outlier,8.6
+43088,fare_amount,outlier,7.2
+1875,fare_amount,outlier,19.8
+47357,fare_amount,outlier,70.0
+33584,fare_amount,outlier,8.6
+8125,fare_amount,outlier,13.5
+35190,fare_amount,outlier,3.0
+26264,fare_amount,outlier,14.9
+46304,fare_amount,outlier,16.3
+14136,fare_amount,outlier,12.8
+48173,fare_amount,outlier,5.8
+21819,fare_amount,outlier,21.53
+48101,fare_amount,outlier,79.3
+47588,fare_amount,outlier,5.8
+6128,fare_amount,outlier,13.5
+31376,fare_amount,outlier,15.6
+44820,fare_amount,outlier,14.9
+17834,fare_amount,outlier,15.6
+24550,fare_amount,outlier,10.7
+39776,fare_amount,outlier,19.1
+30013,fare_amount,outlier,66.0
+26327,fare_amount,outlier,10.7
+10370,fare_amount,outlier,10.7
+23913,fare_amount,outlier,12.29
+32487,fare_amount,outlier,25.46
+7042,fare_amount,outlier,11.4
+40768,fare_amount,outlier,14.2
+18312,fare_amount,outlier,13.28
+30723,fare_amount,outlier,70.0
+16903,fare_amount,outlier,7.2
+31659,fare_amount,outlier,23.3
+2025,fare_amount,outlier,32.0
+31619,fare_amount,outlier,-16.3
+49285,fare_amount,outlier,13.5
+26705,fare_amount,outlier,4.4
+43291,fare_amount,outlier,10.0
+15560,fare_amount,outlier,17.7
+9245,fare_amount,outlier,9.3
+38672,fare_amount,outlier,12.1
+40345,fare_amount,outlier,15.6
+13868,fare_amount,outlier,10.0
+40923,fare_amount,outlier,19.5
+40946,fare_amount,outlier,23.5
+2512,fare_amount,outlier,5.1
+10990,fare_amount,outlier,7.9
+38164,fare_amount,outlier,12.1
+15258,fare_amount,outlier,14.2
+8241,fare_amount,outlier,11.4
+31545,fare_amount,outlier,8.6
+46994,fare_amount,outlier,21.72
+28404,fare_amount,outlier,6.5
+42800,fare_amount,outlier,11.4
+24379,fare_amount,outlier,7.2
+34513,fare_amount,outlier,7.2
+49001,fare_amount,outlier,7.9
+18468,fare_amount,outlier,13.5
+13761,fare_amount,outlier,50.6
+17864,fare_amount,outlier,14.2
+46394,fare_amount,outlier,6.5
+19826,fare_amount,outlier,4.4
+13895,fare_amount,outlier,9.3
+44705,fare_amount,outlier,17.0
+43048,fare_amount,outlier,12.8
+12767,fare_amount,outlier,10.7
+42757,fare_amount,outlier,7.9
+32332,fare_amount,outlier,12.8
+34257,fare_amount,outlier,8.6
+27217,fare_amount,outlier,14.2
+9892,fare_amount,outlier,9.96
+15101,fare_amount,outlier,24.7
+6189,fare_amount,outlier,26.8
+35837,fare_amount,outlier,70.0
+30822,fare_amount,outlier,16.3
+37969,fare_amount,outlier,19.1
+4068,fare_amount,outlier,43.6
+29949,fare_amount,outlier,22.51
+7670,fare_amount,outlier,14.37
+23987,fare_amount,outlier,6.5
+25378,fare_amount,outlier,11.28
+38615,fare_amount,outlier,13.5
+20859,fare_amount,outlier,14.2
+11771,fare_amount,outlier,10.7
+41453,fare_amount,outlier,7.9
+28470,fare_amount,outlier,15.6
+31687,fare_amount,outlier,23.93
+38689,fare_amount,outlier,12.1
+9324,fare_amount,outlier,12.8
+39914,fare_amount,outlier,10.0
+1121,fare_amount,outlier,7.2
+41247,fare_amount,outlier,22.62
+41987,fare_amount,outlier,-14.2
+19206,fare_amount,outlier,24.0
+49490,fare_amount,outlier,20.5
+14745,fare_amount,outlier,5.1
+44552,fare_amount,outlier,12.8
+4300,fare_amount,outlier,5.8
+15131,fare_amount,outlier,-4.75
+45636,fare_amount,outlier,10.0
+38469,fare_amount,outlier,9.3
+31807,fare_amount,outlier,24.0
+35774,fare_amount,outlier,13.5
+46594,fare_amount,outlier,60.0
+44720,fare_amount,outlier,7.9
+47891,fare_amount,outlier,18.59
+35291,fare_amount,outlier,48.5
+43680,fare_amount,outlier,4.8
+32264,fare_amount,outlier,38.0
+11669,fare_amount,outlier,11.4
+25484,fare_amount,outlier,10.0
+16985,fare_amount,outlier,17.06
+1186,fare_amount,outlier,70.0
+16885,fare_amount,outlier,12.1
+48003,fare_amount,outlier,12.8
+25348,fare_amount,outlier,13.5
+14371,fare_amount,outlier,12.8
+46515,fare_amount,outlier,6.5
+17746,fare_amount,outlier,16.3
+48784,fare_amount,outlier,7.9
+44435,fare_amount,outlier,42.11
+15588,fare_amount,outlier,10.0
+13870,fare_amount,outlier,25.4
+24064,fare_amount,outlier,-4.75
+46857,fare_amount,outlier,7.2
+8965,fare_amount,outlier,-4.75
+38263,fare_amount,outlier,26.8
+14058,fare_amount,outlier,-11.4
+9561,fare_amount,outlier,8.6
+60,fare_amount,outlier,33.1
+5589,fare_amount,outlier,11.4
+17126,fare_amount,outlier,10.7
+10196,fare_amount,outlier,7.9
+41866,fare_amount,outlier,21.99
+16442,fare_amount,outlier,7.2
+9088,fare_amount,outlier,70.0
+40831,fare_amount,outlier,11.4
+26781,fare_amount,outlier,8.6
+5625,fare_amount,outlier,13.5
+38792,fare_amount,outlier,5.1
+18320,fare_amount,outlier,-4.75
+8682,fare_amount,outlier,4.4
+11785,fare_amount,outlier,14.2
+41132,fare_amount,outlier,5.8
+16199,fare_amount,outlier,12.1
+29823,fare_amount,outlier,7.9
+7032,fare_amount,outlier,20.5
+33065,fare_amount,outlier,28.2
+19112,fare_amount,outlier,8.6
+26921,fare_amount,outlier,12.8
+15899,fare_amount,outlier,17.0
+49466,fare_amount,outlier,10.7
+30354,fare_amount,outlier,28.9
+39601,fare_amount,outlier,26.1
+39925,fare_amount,outlier,12.1
+2271,fare_amount,outlier,8.6
+23731,fare_amount,outlier,9.61
+23131,fare_amount,outlier,13.0
+5303,fare_amount,outlier,17.7
+23385,fare_amount,outlier,44.3
+21395,fare_amount,outlier,8.6
+49841,fare_amount,outlier,21.2
+47522,fare_amount,outlier,6.5
+7530,fare_amount,outlier,4.4
+32070,fare_amount,outlier,13.2
+26574,fare_amount,outlier,40.8
+15214,fare_amount,outlier,14.2
+37615,fare_amount,outlier,21.99
+19656,fare_amount,outlier,6.5
+40968,fare_amount,outlier,10.0
+32710,fare_amount,outlier,12.1
+15,fare_amount,outlier,20.5
+22678,fare_amount,outlier,7.2
+7673,fare_amount,outlier,7.9
+22105,fare_amount,outlier,8.6
+3307,fare_amount,outlier,7.9
+18184,fare_amount,outlier,19.8
+38934,fare_amount,outlier,12.5
+33154,fare_amount,outlier,97.39
+2435,fare_amount,outlier,10.7
+33582,fare_amount,outlier,9.3
+27972,fare_amount,outlier,6.5
+47078,fare_amount,outlier,11.07
+45392,fare_amount,outlier,28.9
+45547,fare_amount,outlier,14.56
+37211,fare_amount,outlier,16.19
+14222,fare_amount,outlier,8.6
+11920,fare_amount,outlier,7.2
+45596,fare_amount,outlier,19.8
+33083,fare_amount,outlier,15.6
+19276,fare_amount,outlier,7.9
+40575,fare_amount,outlier,-3.0
+46637,fare_amount,outlier,47.1
+39544,fare_amount,outlier,30.3
+45602,fare_amount,outlier,5.8
+17488,fare_amount,outlier,-4.75
+5238,fare_amount,outlier,4.4
+27066,fare_amount,outlier,14.2
+47752,fare_amount,outlier,5.8
+23508,fare_amount,outlier,16.3
+20633,fare_amount,outlier,10.76
+9,fare_amount,outlier,18.4
+6911,fare_amount,outlier,17.7
+31239,fare_amount,outlier,19.1
+29832,fare_amount,outlier,17.0
+15473,fare_amount,outlier,16.3
+29556,fare_amount,outlier,70.0
+43892,fare_amount,outlier,0.36
+11970,fare_amount,outlier,8.6
+4154,fare_amount,outlier,11.4
+42654,fare_amount,outlier,14.08
+36496,fare_amount,outlier,13.5
+36294,fare_amount,outlier,-24.0
+24771,fare_amount,outlier,10.2
+20416,fare_amount,outlier,8.6
+20455,fare_amount,outlier,7.2
+32202,fare_amount,outlier,70.0
+22014,fare_amount,outlier,67.4
+3787,fare_amount,outlier,61.8
+21660,fare_amount,outlier,7.2
+21176,fare_amount,outlier,30.77
+21834,fare_amount,outlier,5.8
+1937,fare_amount,outlier,10.0
+40983,fare_amount,outlier,16.3
+10386,fare_amount,outlier,7.2
+3186,fare_amount,outlier,17.7
+21667,fare_amount,outlier,7.2
+3969,fare_amount,outlier,12.8
+21484,fare_amount,outlier,26.1
+16639,fare_amount,outlier,7.9
+39851,fare_amount,outlier,42.2
+22559,fare_amount,outlier,12.1
+25802,fare_amount,outlier,8.6
+32395,fare_amount,outlier,13.5
+10648,fare_amount,outlier,10.7
+42732,fare_amount,outlier,10.0
+8097,fare_amount,outlier,8.6
+12951,fare_amount,outlier,10.7
+11465,fare_amount,outlier,17.99
+43740,fare_amount,outlier,17.0
+40096,fare_amount,outlier,10.0
+26681,fare_amount,outlier,53.4
+12834,fare_amount,outlier,7.9
+46239,fare_amount,outlier,37.12
+13163,fare_amount,outlier,10.55
+16876,fare_amount,outlier,7.2
+45324,fare_amount,outlier,26.87
+18997,fare_amount,outlier,10.0
+27743,fare_amount,outlier,10.0
+48962,fare_amount,outlier,-4.0
+25286,fare_amount,outlier,21.2
+29800,fare_amount,outlier,14.9
+1044,fare_amount,outlier,10.7
+15563,fare_amount,outlier,15.6
+46654,fare_amount,outlier,8.6
+23043,fare_amount,outlier,11.4
+40081,fare_amount,outlier,70.0
+17862,fare_amount,outlier,20.5
+5554,fare_amount,outlier,20.5
+35463,fare_amount,outlier,10.7
+36505,fare_amount,outlier,20.28
+25512,fare_amount,outlier,12.1
+44100,fare_amount,outlier,32.4
+28220,fare_amount,outlier,14.2
+35704,fare_amount,outlier,7.9
+26243,fare_amount,outlier,15.6
+11418,fare_amount,outlier,23.93
+38511,fare_amount,outlier,14.94
+12840,fare_amount,outlier,4.4
+23528,fare_amount,outlier,37.8
+12050,fare_amount,outlier,14.2
+7659,fare_amount,outlier,16.3
+5737,fare_amount,outlier,98.9
+17370,fare_amount,outlier,16.3
+41179,fare_amount,outlier,4.4
+1484,fare_amount,outlier,12.8
+20420,fare_amount,outlier,19.8
+14082,fare_amount,outlier,7.9
+17124,fare_amount,outlier,16.3
+3492,fare_amount,outlier,22.6
+8299,fare_amount,outlier,70.0
+22561,fare_amount,outlier,7.2
+29721,fare_amount,outlier,29.79
+33914,fare_amount,outlier,26.1
+45852,fare_amount,outlier,20.78
+47188,fare_amount,outlier,-4.75
+3757,fare_amount,outlier,6.5
+14402,fare_amount,outlier,6.5
+13654,fare_amount,outlier,40.1
+40555,fare_amount,outlier,-12.8
+26823,fare_amount,outlier,7.2
+21272,fare_amount,outlier,21.2
+22776,fare_amount,outlier,70.0
+35804,fare_amount,outlier,70.0
+30843,fare_amount,outlier,52.0
+46421,fare_amount,outlier,38.0
+11191,fare_amount,outlier,9.3
+18239,fare_amount,outlier,11.4
+34559,fare_amount,outlier,14.49
+14632,fare_amount,outlier,17.7
+40148,fare_amount,outlier,11.4
+18073,fare_amount,outlier,10.7
+38955,fare_amount,outlier,5.8
+15886,fare_amount,outlier,10.7
+47856,fare_amount,outlier,12.1
+29456,fare_amount,outlier,5.52
+3237,fare_amount,outlier,14.2
+11138,fare_amount,outlier,13.5
+12312,fare_amount,outlier,-4.75
+26295,fare_amount,outlier,8.6
+37605,fare_amount,outlier,14.2
+16518,fare_amount,outlier,70.0
+38786,fare_amount,outlier,10.0
+33517,fare_amount,outlier,35.34
+25752,fare_amount,outlier,8.6
+32588,fare_amount,outlier,7.2
+15243,fare_amount,outlier,12.8
+3865,fare_amount,outlier,10.7
+44457,fare_amount,outlier,14.48
+40390,fare_amount,outlier,6.5
+21009,fare_amount,outlier,19.8
+9144,fare_amount,outlier,28.9
+20078,fare_amount,outlier,14.9
+34196,fare_amount,outlier,22.6
+18523,fare_amount,outlier,14.9
+46701,fare_amount,outlier,19.1
+34638,fare_amount,outlier,10.7
+17929,fare_amount,outlier,15.26
+12948,fare_amount,outlier,4.8
+34368,fare_amount,outlier,15.6
+546,fare_amount,outlier,5.1
+42280,fare_amount,outlier,5.16
+15658,fare_amount,outlier,7.2
+7772,fare_amount,outlier,32.83
+34716,fare_amount,outlier,28.03
+49094,fare_amount,outlier,33.1
+49862,fare_amount,outlier,21.9
+48780,fare_amount,outlier,32.4
+27272,fare_amount,outlier,17.7
+13351,fare_amount,outlier,3.0
+21734,fare_amount,outlier,96.0
+43602,fare_amount,outlier,20.5
+5093,fare_amount,outlier,22.0
+2158,fare_amount,outlier,17.4
+11719,fare_amount,outlier,10.7
+18132,fare_amount,outlier,10.0
+45787,fare_amount,outlier,35.2
+29256,fare_amount,outlier,34.5
+21443,fare_amount,outlier,22.22
+12075,fare_amount,outlier,21.92
+22398,fare_amount,outlier,16.3
+46040,fare_amount,outlier,12.1
+28916,fare_amount,outlier,5.1
+20414,fare_amount,outlier,8.03
+15200,fare_amount,outlier,21.9
+42756,fare_amount,outlier,19.37
+39499,fare_amount,outlier,13.06
+47604,fare_amount,outlier,9.3
+16939,fare_amount,outlier,13.5
+16502,fare_amount,outlier,10.7
+2447,fare_amount,outlier,5.1
+5024,fare_amount,outlier,13.5
+5413,fare_amount,outlier,19.1
+2653,fare_amount,outlier,7.9
+59,fare_amount,outlier,7.9
+35953,fare_amount,outlier,10.0
+41800,fare_amount,outlier,7.9
+29449,fare_amount,outlier,17.0
+6851,fare_amount,outlier,-4.75
+9003,fare_amount,outlier,12.8
+42526,fare_amount,outlier,15.14
+29052,fare_amount,outlier,8.6
+11445,fare_amount,outlier,5.1
+13,fare_amount,outlier,10.7
+17889,fare_amount,outlier,9.3
+42056,fare_amount,outlier,8.6
+5720,fare_amount,outlier,13.5
+35707,fare_amount,outlier,70.9
+24794,fare_amount,outlier,7.2
+42590,fare_amount,outlier,-19.8
+21397,fare_amount,outlier,20.93
+46618,fare_amount,outlier,6.5
+45579,fare_amount,outlier,13.5
+44926,fare_amount,outlier,14.2
+49672,fare_amount,outlier,43.6
+8887,fare_amount,outlier,12.1
+44074,fare_amount,outlier,8.6
+15493,fare_amount,outlier,14.2
+27108,fare_amount,outlier,8.6
+49030,fare_amount,outlier,14.2
+20828,fare_amount,outlier,19.8
+40875,fare_amount,outlier,70.0
+4232,fare_amount,outlier,40.8
+6066,fare_amount,outlier,7.9
+41784,fare_amount,outlier,5.1
+17697,fare_amount,outlier,8.6
+18256,fare_amount,outlier,-65.0
+31041,fare_amount,outlier,12.8
+13261,fare_amount,outlier,18.4
+8934,fare_amount,outlier,19.1
+4704,fare_amount,outlier,7.9
+29939,fare_amount,outlier,10.7
+39529,fare_amount,outlier,15.96
+20598,fare_amount,outlier,17.0
+19630,fare_amount,outlier,10.0
+48454,fare_amount,outlier,10.0
+29257,fare_amount,outlier,7.2
+4123,fare_amount,outlier,23.3
+9850,fare_amount,outlier,21.2
+22487,fare_amount,outlier,10.0
+48194,fare_amount,outlier,6.5
+702,fare_amount,outlier,7.2
+48855,fare_amount,outlier,8.6
+18262,fare_amount,outlier,35.9
+40135,fare_amount,outlier,10.0
+26801,fare_amount,outlier,24.0
+43234,fare_amount,outlier,7.2
+23029,fare_amount,outlier,5.8
+35933,fare_amount,outlier,8.6
+20490,fare_amount,outlier,7.9
+8378,fare_amount,outlier,24.0
+3591,fare_amount,outlier,20.84
+31641,fare_amount,outlier,86.65
+32828,fare_amount,outlier,18.78
+10493,fare_amount,outlier,23.3
+3779,fare_amount,outlier,9.3
+14320,fare_amount,outlier,12.8
+10734,fare_amount,outlier,14.2
+22440,fare_amount,outlier,14.9
+31637,fare_amount,outlier,9.59
+19386,fare_amount,outlier,10.64
+23076,fare_amount,outlier,6.5
+5922,fare_amount,outlier,4.92
+24924,fare_amount,outlier,21.13
+38694,fare_amount,outlier,14.58
+27379,fare_amount,outlier,14.2
+34105,fare_amount,outlier,5.8
+18473,fare_amount,outlier,12.1
+14019,fare_amount,outlier,8.6
+11170,fare_amount,outlier,9.3
+38240,fare_amount,outlier,12.1
+3957,fare_amount,outlier,19.1
+46829,fare_amount,outlier,6.7
+44704,fare_amount,outlier,17.0
+18342,fare_amount,outlier,10.0
+44322,fare_amount,outlier,10.0
+22990,fare_amount,outlier,9.3
+38638,fare_amount,outlier,9.3
+20236,tpep_pickup_datetime,swapped,2025-01-31 12:00:04
+20236,tpep_dropoff_datetime,swapped,2025-01-31 12:08:05
+1280,tpep_pickup_datetime,swapped,2025-01-25 00:25:06
+1280,tpep_dropoff_datetime,swapped,2025-01-25 01:03:57
+45499,tpep_pickup_datetime,swapped,2025-01-24 22:35:01
+45499,tpep_dropoff_datetime,swapped,2025-01-24 22:56:19
+407,tpep_pickup_datetime,swapped,2025-01-08 18:55:43
+407,tpep_dropoff_datetime,swapped,2025-01-08 19:04:47
+10839,tpep_pickup_datetime,swapped,2025-01-28 21:34:44
+10839,tpep_dropoff_datetime,swapped,2025-01-28 21:42:30
+23692,tpep_pickup_datetime,swapped,2025-01-31 15:52:21
+23692,tpep_dropoff_datetime,swapped,2025-01-31 16:13:01
+47697,tpep_pickup_datetime,swapped,2025-01-26 02:03:56
+47697,tpep_dropoff_datetime,swapped,2025-01-26 02:12:01
+24265,tpep_pickup_datetime,swapped,2025-01-22 20:50:30
+24265,tpep_dropoff_datetime,swapped,2025-01-22 21:28:06
+29649,tpep_pickup_datetime,swapped,2025-01-27 21:46:00
+29649,tpep_dropoff_datetime,swapped,2025-01-27 21:59:00
+44809,tpep_pickup_datetime,swapped,2025-01-14 14:02:21
+44809,tpep_dropoff_datetime,swapped,2025-01-14 14:08:49
+10948,tpep_pickup_datetime,swapped,2025-01-03 11:49:42
+10948,tpep_dropoff_datetime,swapped,2025-01-03 11:55:34
+6601,tpep_pickup_datetime,swapped,2025-01-19 14:29:12
+6601,tpep_dropoff_datetime,swapped,2025-01-19 14:31:52
+20479,tpep_pickup_datetime,swapped,2025-01-07 14:57:38
+20479,tpep_dropoff_datetime,swapped,2025-01-07 15:11:10
+29189,tpep_pickup_datetime,swapped,2025-01-22 09:00:50
+29189,tpep_dropoff_datetime,swapped,2025-01-22 09:03:26
+9825,tpep_pickup_datetime,swapped,2025-01-08 18:35:31
+9825,tpep_dropoff_datetime,swapped,2025-01-08 18:42:11
+21720,tpep_pickup_datetime,swapped,2025-01-27 09:54:51
+21720,tpep_dropoff_datetime,swapped,2025-01-27 10:03:00
+3019,tpep_pickup_datetime,swapped,2025-01-10 06:46:35
+3019,tpep_dropoff_datetime,swapped,2025-01-10 07:00:12
+8605,tpep_pickup_datetime,swapped,2025-01-16 23:52:16
+8605,tpep_dropoff_datetime,swapped,2025-01-17 00:11:20
+39223,tpep_pickup_datetime,swapped,2025-01-08 21:02:37
+39223,tpep_dropoff_datetime,swapped,2025-01-08 21:09:13
+47693,tpep_pickup_datetime,swapped,2025-01-10 18:45:22
+47693,tpep_dropoff_datetime,swapped,2025-01-10 19:02:51
+44217,tpep_pickup_datetime,swapped,2025-01-14 08:21:52
+44217,tpep_dropoff_datetime,swapped,2025-01-14 09:15:36
+21134,tpep_pickup_datetime,swapped,2025-01-08 20:43:01
+21134,tpep_dropoff_datetime,swapped,2025-01-08 20:51:16
+38400,tpep_pickup_datetime,swapped,2025-01-22 19:41:24
+38400,tpep_dropoff_datetime,swapped,2025-01-22 19:41:35
+3705,tpep_pickup_datetime,swapped,2025-01-25 11:26:24
+3705,tpep_dropoff_datetime,swapped,2025-01-25 11:38:07
+7061,tpep_pickup_datetime,swapped,2025-01-10 13:15:29
+7061,tpep_dropoff_datetime,swapped,2025-01-10 13:23:23
+38845,tpep_pickup_datetime,swapped,2025-01-29 19:09:53
+38845,tpep_dropoff_datetime,swapped,2025-01-29 19:20:03
+40842,tpep_pickup_datetime,swapped,2025-01-21 14:55:20
+40842,tpep_dropoff_datetime,swapped,2025-01-21 15:47:55
+47422,tpep_pickup_datetime,swapped,2025-01-25 18:35:20
+47422,tpep_dropoff_datetime,swapped,2025-01-25 18:57:41
+43388,tpep_pickup_datetime,swapped,2025-01-22 15:43:58
+43388,tpep_dropoff_datetime,swapped,2025-01-22 15:58:56
+10218,tpep_pickup_datetime,swapped,2025-01-18 23:57:05
+10218,tpep_dropoff_datetime,swapped,2025-01-19 00:10:32
+42108,tpep_pickup_datetime,swapped,2025-01-13 16:52:33
+42108,tpep_dropoff_datetime,swapped,2025-01-13 16:56:59
+12055,tpep_pickup_datetime,swapped,2025-01-03 12:56:54
+12055,tpep_dropoff_datetime,swapped,2025-01-03 13:06:46
+16375,tpep_pickup_datetime,swapped,2025-01-31 19:09:28
+16375,tpep_dropoff_datetime,swapped,2025-01-31 19:16:55
+22956,tpep_pickup_datetime,swapped,2025-01-31 21:04:23
+22956,tpep_dropoff_datetime,swapped,2025-01-31 21:13:42
+20955,tpep_pickup_datetime,swapped,2025-01-09 18:20:46
+20955,tpep_dropoff_datetime,swapped,2025-01-09 18:39:26
+10382,tpep_pickup_datetime,swapped,2025-01-10 13:58:42
+10382,tpep_dropoff_datetime,swapped,2025-01-10 14:08:54
+37892,tpep_pickup_datetime,swapped,2025-01-27 00:46:10
+37892,tpep_dropoff_datetime,swapped,2025-01-27 00:47:34
+21678,tpep_pickup_datetime,swapped,2025-01-17 08:08:13
+21678,tpep_dropoff_datetime,swapped,2025-01-17 08:14:13
+14725,tpep_pickup_datetime,swapped,2025-01-15 09:43:49
+14725,tpep_dropoff_datetime,swapped,2025-01-15 09:51:13
+2624,tpep_pickup_datetime,swapped,2025-01-15 19:14:58
+2624,tpep_dropoff_datetime,swapped,2025-01-15 19:22:19
+30545,tpep_pickup_datetime,swapped,2025-01-03 11:28:13
+30545,tpep_dropoff_datetime,swapped,2025-01-03 11:31:56
+14705,tpep_pickup_datetime,swapped,2025-01-11 07:30:14
+14705,tpep_dropoff_datetime,swapped,2025-01-11 07:48:52
+45439,tpep_pickup_datetime,swapped,2025-01-01 11:35:12
+45439,tpep_dropoff_datetime,swapped,2025-01-01 11:49:59
+24056,tpep_pickup_datetime,swapped,2025-01-23 15:13:37
+24056,tpep_dropoff_datetime,swapped,2025-01-23 15:23:59
+46687,tpep_pickup_datetime,swapped,2025-01-30 10:45:06
+46687,tpep_dropoff_datetime,swapped,2025-01-30 10:54:19
+9690,tpep_pickup_datetime,swapped,2025-01-12 21:39:40
+9690,tpep_dropoff_datetime,swapped,2025-01-12 21:54:13
+8632,tpep_pickup_datetime,swapped,2025-01-09 07:44:37
+8632,tpep_dropoff_datetime,swapped,2025-01-09 07:57:07
+12814,tpep_pickup_datetime,swapped,2025-01-23 19:09:25
+12814,tpep_dropoff_datetime,swapped,2025-01-23 19:18:14
+34933,tpep_pickup_datetime,swapped,2025-01-24 15:16:57
+34933,tpep_dropoff_datetime,swapped,2025-01-24 15:26:27
+7402,tpep_pickup_datetime,swapped,2025-01-09 18:43:49
+7402,tpep_dropoff_datetime,swapped,2025-01-09 18:49:01
+49044,tpep_pickup_datetime,swapped,2025-01-11 12:11:16
+49044,tpep_dropoff_datetime,swapped,2025-01-11 12:19:19
+47969,tpep_pickup_datetime,swapped,2025-01-07 07:31:46
+47969,tpep_dropoff_datetime,swapped,2025-01-07 07:50:10
+5782,tpep_pickup_datetime,swapped,2025-01-29 20:34:00
+5782,tpep_dropoff_datetime,swapped,2025-01-29 20:47:00
+38480,tpep_pickup_datetime,swapped,2025-01-04 13:44:22
+38480,tpep_dropoff_datetime,swapped,2025-01-04 14:20:49
+24952,tpep_pickup_datetime,swapped,2025-01-17 21:50:07
+24952,tpep_dropoff_datetime,swapped,2025-01-17 22:08:37
+2632,tpep_pickup_datetime,swapped,2025-01-19 18:14:33
+2632,tpep_dropoff_datetime,swapped,2025-01-19 18:30:14
+19854,tpep_pickup_datetime,swapped,2025-01-16 00:54:36
+19854,tpep_dropoff_datetime,swapped,2025-01-16 01:04:20
+16483,tpep_pickup_datetime,swapped,2025-01-22 20:01:08
+16483,tpep_dropoff_datetime,swapped,2025-01-22 20:17:00
+16994,tpep_pickup_datetime,swapped,2025-01-21 14:46:53
+16994,tpep_dropoff_datetime,swapped,2025-01-21 15:16:07
+21374,tpep_pickup_datetime,swapped,2025-01-22 22:02:48
+21374,tpep_dropoff_datetime,swapped,2025-01-22 22:16:23
+15863,tpep_pickup_datetime,swapped,2025-01-03 09:32:52
+15863,tpep_dropoff_datetime,swapped,2025-01-03 09:48:28
+910,tpep_pickup_datetime,swapped,2025-01-20 16:56:52
+910,tpep_dropoff_datetime,swapped,2025-01-20 17:09:04
+12515,tpep_pickup_datetime,swapped,2025-01-19 19:57:49
+12515,tpep_dropoff_datetime,swapped,2025-01-19 20:03:21
+6687,tpep_pickup_datetime,swapped,2025-01-28 20:36:49
+6687,tpep_dropoff_datetime,swapped,2025-01-28 20:56:59
+41349,tpep_pickup_datetime,swapped,2025-01-05 16:03:48
+41349,tpep_dropoff_datetime,swapped,2025-01-05 16:12:21
+15391,tpep_pickup_datetime,swapped,2025-01-12 16:09:34
+15391,tpep_dropoff_datetime,swapped,2025-01-12 16:26:42
+40018,tpep_pickup_datetime,swapped,2025-01-29 21:33:08
+40018,tpep_dropoff_datetime,swapped,2025-01-29 21:49:50
+40035,tpep_pickup_datetime,swapped,2025-01-19 21:04:31
+40035,tpep_dropoff_datetime,swapped,2025-01-19 21:14:11
+45743,tpep_pickup_datetime,swapped,2025-01-29 12:10:32
+45743,tpep_dropoff_datetime,swapped,2025-01-29 12:40:20
+10340,tpep_pickup_datetime,swapped,2025-01-03 17:01:58
+10340,tpep_dropoff_datetime,swapped,2025-01-03 17:54:55
+5577,tpep_pickup_datetime,swapped,2025-01-16 21:16:00
+5577,tpep_dropoff_datetime,swapped,2025-01-16 21:35:00
+6945,tpep_pickup_datetime,swapped,2025-01-16 20:50:44
+6945,tpep_dropoff_datetime,swapped,2025-01-16 21:16:53
+42746,tpep_pickup_datetime,swapped,2025-01-12 17:40:41
+42746,tpep_dropoff_datetime,swapped,2025-01-12 17:55:48
+42811,tpep_pickup_datetime,swapped,2025-01-08 11:55:45
+42811,tpep_dropoff_datetime,swapped,2025-01-08 12:03:15
+19797,tpep_pickup_datetime,swapped,2025-01-21 15:06:44
+19797,tpep_dropoff_datetime,swapped,2025-01-21 15:28:27
+15810,tpep_pickup_datetime,swapped,2025-01-10 08:32:41
+15810,tpep_dropoff_datetime,swapped,2025-01-10 08:47:54
+13115,tpep_pickup_datetime,swapped,2025-01-15 21:52:58
+13115,tpep_dropoff_datetime,swapped,2025-01-15 22:13:36
+39649,tpep_pickup_datetime,swapped,2025-01-23 09:34:46
+39649,tpep_dropoff_datetime,swapped,2025-01-23 09:37:20
+24855,tpep_pickup_datetime,swapped,2025-01-07 15:01:04
+24855,tpep_dropoff_datetime,swapped,2025-01-07 16:01:51
+1018,tpep_pickup_datetime,swapped,2025-01-07 16:39:34
+1018,tpep_dropoff_datetime,swapped,2025-01-07 16:43:49
+14125,tpep_pickup_datetime,swapped,2025-01-03 21:50:11
+14125,tpep_dropoff_datetime,swapped,2025-01-03 22:03:58
+8547,tpep_pickup_datetime,swapped,2025-01-06 17:06:12
+8547,tpep_dropoff_datetime,swapped,2025-01-06 17:12:29
+29641,tpep_pickup_datetime,swapped,2025-01-12 00:31:41
+29641,tpep_dropoff_datetime,swapped,2025-01-12 00:39:16
+19533,tpep_pickup_datetime,swapped,2025-01-25 13:22:38
+19533,tpep_dropoff_datetime,swapped,2025-01-25 13:28:19
+32401,tpep_pickup_datetime,swapped,2025-01-29 16:50:51
+32401,tpep_dropoff_datetime,swapped,2025-01-29 17:19:44
+35137,tpep_pickup_datetime,swapped,2025-01-24 19:28:04
+35137,tpep_dropoff_datetime,swapped,2025-01-24 19:50:44
+5425,tpep_pickup_datetime,swapped,2025-01-24 13:50:14
+5425,tpep_dropoff_datetime,swapped,2025-01-24 14:19:07
+1318,tpep_pickup_datetime,swapped,2025-01-26 22:57:33
+1318,tpep_dropoff_datetime,swapped,2025-01-26 23:11:07
+19958,tpep_pickup_datetime,swapped,2025-01-24 17:28:22
+19958,tpep_dropoff_datetime,swapped,2025-01-24 17:49:39
+2462,tpep_pickup_datetime,swapped,2025-01-04 17:10:24
+2462,tpep_dropoff_datetime,swapped,2025-01-04 17:15:12
+48926,tpep_pickup_datetime,swapped,2025-01-31 16:36:36
+48926,tpep_dropoff_datetime,swapped,2025-01-31 16:42:00
+14417,tpep_pickup_datetime,swapped,2025-01-24 16:51:58
+14417,tpep_dropoff_datetime,swapped,2025-01-24 17:05:41
+6284,tpep_pickup_datetime,swapped,2025-01-25 23:06:54
+6284,tpep_dropoff_datetime,swapped,2025-01-25 23:26:04
+41444,tpep_pickup_datetime,swapped,2025-01-23 16:56:19
+41444,tpep_dropoff_datetime,swapped,2025-01-23 16:59:43
+29811,tpep_pickup_datetime,swapped,2025-01-26 06:04:43
+29811,tpep_dropoff_datetime,swapped,2025-01-26 06:22:13
+25170,tpep_pickup_datetime,swapped,2025-01-27 21:08:24
+25170,tpep_dropoff_datetime,swapped,2025-01-27 21:19:26
+40499,tpep_pickup_datetime,swapped,2025-01-05 19:52:25
+40499,tpep_dropoff_datetime,swapped,2025-01-05 19:57:50
+35259,tpep_pickup_datetime,swapped,2025-01-06 06:24:20
+35259,tpep_dropoff_datetime,swapped,2025-01-06 06:30:08
+46066,tpep_pickup_datetime,swapped,2025-01-12 11:52:55
+46066,tpep_dropoff_datetime,swapped,2025-01-12 12:06:19
+6558,tpep_pickup_datetime,swapped,2025-01-08 21:17:04
+6558,tpep_dropoff_datetime,swapped,2025-01-08 21:21:09
+20346,tpep_pickup_datetime,swapped,2025-01-11 19:27:32
+20346,tpep_dropoff_datetime,swapped,2025-01-11 19:56:58
+16358,tpep_pickup_datetime,swapped,2025-01-31 09:37:33
+16358,tpep_dropoff_datetime,swapped,2025-01-31 09:59:23
+21803,tpep_pickup_datetime,swapped,2025-01-19 13:39:08
+21803,tpep_dropoff_datetime,swapped,2025-01-19 13:53:21
+3060,tpep_pickup_datetime,swapped,2025-01-13 17:55:18
+3060,tpep_dropoff_datetime,swapped,2025-01-13 18:19:00
+42185,tpep_pickup_datetime,swapped,2025-01-02 21:56:52
+42185,tpep_dropoff_datetime,swapped,2025-01-02 22:11:32
+12808,tpep_pickup_datetime,swapped,2025-01-10 21:41:15
+12808,tpep_dropoff_datetime,swapped,2025-01-10 21:57:54
+25453,tpep_pickup_datetime,swapped,2025-01-10 18:42:43
+25453,tpep_dropoff_datetime,swapped,2025-01-10 18:51:13
+38155,tpep_pickup_datetime,swapped,2025-01-01 01:01:26
+38155,tpep_dropoff_datetime,swapped,2025-01-01 01:29:48
+26027,tpep_pickup_datetime,swapped,2025-01-12 22:49:33
+26027,tpep_dropoff_datetime,swapped,2025-01-12 23:16:13
+21004,tpep_pickup_datetime,swapped,2025-01-21 16:11:40
+21004,tpep_dropoff_datetime,swapped,2025-01-21 16:37:13
+36810,tpep_pickup_datetime,swapped,2025-01-13 18:29:07
+36810,tpep_dropoff_datetime,swapped,2025-01-13 18:36:25
+3472,tpep_pickup_datetime,swapped,2025-01-04 14:59:03
+3472,tpep_dropoff_datetime,swapped,2025-01-04 15:07:05
+12096,tpep_pickup_datetime,swapped,2025-01-28 08:34:26
+12096,tpep_dropoff_datetime,swapped,2025-01-28 09:04:30
+46818,tpep_pickup_datetime,swapped,2025-01-14 18:01:50
+46818,tpep_dropoff_datetime,swapped,2025-01-14 18:17:16
+39121,tpep_pickup_datetime,swapped,2025-01-29 16:38:43
+39121,tpep_dropoff_datetime,swapped,2025-01-29 16:44:22
+25053,tpep_pickup_datetime,swapped,2025-01-08 18:11:39
+25053,tpep_dropoff_datetime,swapped,2025-01-08 18:44:07
+21782,tpep_pickup_datetime,swapped,2025-01-23 14:58:52
+21782,tpep_dropoff_datetime,swapped,2025-01-23 15:02:25
+33109,tpep_pickup_datetime,swapped,2025-01-18 18:40:22
+33109,tpep_dropoff_datetime,swapped,2025-01-18 18:47:14
+47040,tpep_pickup_datetime,swapped,2025-01-12 13:31:11
+47040,tpep_dropoff_datetime,swapped,2025-01-12 13:40:10
+406,tpep_pickup_datetime,swapped,2025-01-05 15:08:23
+406,tpep_dropoff_datetime,swapped,2025-01-05 15:14:26
+41926,tpep_pickup_datetime,swapped,2025-01-03 12:30:40
+41926,tpep_dropoff_datetime,swapped,2025-01-03 12:50:15
+8456,tpep_pickup_datetime,swapped,2025-01-11 21:20:52
+8456,tpep_dropoff_datetime,swapped,2025-01-11 21:27:56
+20075,tpep_pickup_datetime,swapped,2025-01-28 20:43:16
+20075,tpep_dropoff_datetime,swapped,2025-01-28 20:50:51
+16231,tpep_pickup_datetime,swapped,2025-01-10 22:30:24
+16231,tpep_dropoff_datetime,swapped,2025-01-10 23:19:40
+22817,tpep_pickup_datetime,swapped,2025-01-30 16:10:44
+22817,tpep_dropoff_datetime,swapped,2025-01-30 16:22:04
+11793,tpep_pickup_datetime,swapped,2025-01-26 10:37:50
+11793,tpep_dropoff_datetime,swapped,2025-01-26 10:50:25
+6780,tpep_pickup_datetime,swapped,2025-01-20 18:16:40
+6780,tpep_dropoff_datetime,swapped,2025-01-20 18:25:34
+10919,tpep_pickup_datetime,swapped,2025-01-31 13:01:08
+10919,tpep_dropoff_datetime,swapped,2025-01-31 13:07:10
+9942,tpep_pickup_datetime,swapped,2025-01-29 19:24:03
+9942,tpep_dropoff_datetime,swapped,2025-01-29 19:35:16
+16323,tpep_pickup_datetime,swapped,2025-01-17 19:00:13
+16323,tpep_dropoff_datetime,swapped,2025-01-17 19:09:16
+21417,tpep_pickup_datetime,swapped,2025-01-01 23:28:57
+21417,tpep_dropoff_datetime,swapped,2025-01-01 23:40:38
+18379,tpep_pickup_datetime,swapped,2025-01-22 09:18:29
+18379,tpep_dropoff_datetime,swapped,2025-01-22 10:25:55
+47468,tpep_pickup_datetime,swapped,2025-01-19 02:26:49
+47468,tpep_dropoff_datetime,swapped,2025-01-19 02:35:17
+6202,tpep_pickup_datetime,swapped,2025-01-07 09:40:26
+6202,tpep_dropoff_datetime,swapped,2025-01-07 09:59:45
+18989,tpep_pickup_datetime,swapped,2025-01-01 02:07:05
+18989,tpep_dropoff_datetime,swapped,2025-01-01 02:17:18
+49584,tpep_pickup_datetime,swapped,2025-01-12 10:03:02
+49584,tpep_dropoff_datetime,swapped,2025-01-12 10:17:01
+31327,tpep_pickup_datetime,swapped,2025-01-21 13:30:34
+31327,tpep_dropoff_datetime,swapped,2025-01-21 13:40:43
+43526,tpep_pickup_datetime,swapped,2025-01-10 13:44:13
+43526,tpep_dropoff_datetime,swapped,2025-01-10 13:47:55
+16733,tpep_pickup_datetime,swapped,2025-01-12 09:20:12
+16733,tpep_dropoff_datetime,swapped,2025-01-12 09:54:11
+17003,tpep_pickup_datetime,swapped,2025-01-27 18:40:07
+17003,tpep_dropoff_datetime,swapped,2025-01-27 19:01:29
+29096,tpep_pickup_datetime,swapped,2025-01-07 17:54:28
+29096,tpep_dropoff_datetime,swapped,2025-01-07 17:55:25
+40661,tpep_pickup_datetime,swapped,2025-01-04 13:19:35
+40661,tpep_dropoff_datetime,swapped,2025-01-04 13:41:36
+18756,tpep_pickup_datetime,swapped,2025-01-08 07:47:18
+18756,tpep_dropoff_datetime,swapped,2025-01-08 08:02:45
+13244,tpep_pickup_datetime,swapped,2025-01-11 19:40:28
+13244,tpep_dropoff_datetime,swapped,2025-01-11 19:43:12
+18194,tpep_pickup_datetime,swapped,2025-01-23 22:05:32
+18194,tpep_dropoff_datetime,swapped,2025-01-23 22:16:12
+269,tpep_pickup_datetime,swapped,2025-01-10 08:19:57
+269,tpep_dropoff_datetime,swapped,2025-01-10 08:38:32
+24407,tpep_pickup_datetime,swapped,2025-01-02 16:40:30
+24407,tpep_dropoff_datetime,swapped,2025-01-02 17:08:49
+13725,tpep_pickup_datetime,swapped,2025-01-11 10:21:57
+13725,tpep_dropoff_datetime,swapped,2025-01-11 10:34:13
+11851,tpep_pickup_datetime,swapped,2025-01-07 09:09:26
+11851,tpep_dropoff_datetime,swapped,2025-01-07 09:30:26
+29473,tpep_pickup_datetime,swapped,2025-01-08 21:35:54
+29473,tpep_dropoff_datetime,swapped,2025-01-08 21:40:26
+15220,tpep_pickup_datetime,swapped,2025-01-09 17:08:52
+15220,tpep_dropoff_datetime,swapped,2025-01-09 17:15:08
+25125,tpep_pickup_datetime,swapped,2025-01-14 17:31:16
+25125,tpep_dropoff_datetime,swapped,2025-01-14 17:34:48
+25965,tpep_pickup_datetime,swapped,2025-01-02 11:59:19
+25965,tpep_dropoff_datetime,swapped,2025-01-02 12:13:44
+19769,tpep_pickup_datetime,swapped,2025-01-29 20:09:06
+19769,tpep_dropoff_datetime,swapped,2025-01-29 20:11:44
+24009,tpep_pickup_datetime,swapped,2025-01-19 03:45:11
+24009,tpep_dropoff_datetime,swapped,2025-01-19 03:56:34
+48791,tpep_pickup_datetime,swapped,2025-01-22 23:12:16
+48791,tpep_dropoff_datetime,swapped,2025-01-22 23:18:22
+35127,tpep_pickup_datetime,swapped,2025-01-13 21:46:50
+35127,tpep_dropoff_datetime,swapped,2025-01-13 22:08:13
+8079,tpep_pickup_datetime,swapped,2025-01-24 19:01:25
+8079,tpep_dropoff_datetime,swapped,2025-01-24 19:09:42
+15260,tpep_pickup_datetime,swapped,2025-01-05 17:59:14
+15260,tpep_dropoff_datetime,swapped,2025-01-05 18:11:07
+35288,tpep_pickup_datetime,swapped,2025-01-18 13:10:33
+35288,tpep_dropoff_datetime,swapped,2025-01-18 13:15:15
+8711,tpep_pickup_datetime,swapped,2025-01-14 22:58:34
+8711,tpep_dropoff_datetime,swapped,2025-01-14 23:14:13
+43495,tpep_pickup_datetime,swapped,2025-01-23 20:47:40
+43495,tpep_dropoff_datetime,swapped,2025-01-23 20:53:23
+40619,tpep_pickup_datetime,swapped,2025-01-27 21:55:07
+40619,tpep_dropoff_datetime,swapped,2025-01-27 21:57:41
+25466,tpep_pickup_datetime,swapped,2025-01-05 15:59:45
+25466,tpep_dropoff_datetime,swapped,2025-01-05 16:08:59
+22273,tpep_pickup_datetime,swapped,2025-01-27 08:03:35
+22273,tpep_dropoff_datetime,swapped,2025-01-27 09:01:27
+47214,tpep_pickup_datetime,swapped,2025-01-18 16:57:12
+47214,tpep_dropoff_datetime,swapped,2025-01-18 18:29:33
+47838,tpep_pickup_datetime,swapped,2025-01-23 22:52:39
+47838,tpep_dropoff_datetime,swapped,2025-01-23 23:08:22
+28736,tpep_pickup_datetime,swapped,2025-01-12 15:35:06
+28736,tpep_dropoff_datetime,swapped,2025-01-12 15:44:07
+18974,tpep_pickup_datetime,swapped,2025-01-23 21:44:51
+18974,tpep_dropoff_datetime,swapped,2025-01-23 22:01:01
+18248,tpep_pickup_datetime,swapped,2025-01-30 15:38:04
+18248,tpep_dropoff_datetime,swapped,2025-01-30 15:47:06
+39561,tpep_pickup_datetime,swapped,2025-01-24 16:30:31
+39561,tpep_dropoff_datetime,swapped,2025-01-24 17:20:54
+22202,tpep_pickup_datetime,swapped,2025-01-08 14:20:47
+22202,tpep_dropoff_datetime,swapped,2025-01-08 14:37:06
+36077,tpep_pickup_datetime,swapped,2025-01-16 18:47:29
+36077,tpep_dropoff_datetime,swapped,2025-01-16 18:59:59
+9552,tpep_pickup_datetime,swapped,2025-01-30 20:44:33
+9552,tpep_dropoff_datetime,swapped,2025-01-30 20:55:07
+43580,tpep_pickup_datetime,swapped,2025-01-19 00:23:05
+43580,tpep_dropoff_datetime,swapped,2025-01-19 00:34:05
+22661,tpep_pickup_datetime,swapped,2025-01-23 11:00:53
+22661,tpep_dropoff_datetime,swapped,2025-01-23 11:09:11
+23803,tpep_pickup_datetime,swapped,2025-01-03 17:15:29
+23803,tpep_dropoff_datetime,swapped,2025-01-03 17:20:38
+8820,tpep_pickup_datetime,swapped,2025-01-10 23:14:09
+8820,tpep_dropoff_datetime,swapped,2025-01-10 23:27:39
+106,tpep_pickup_datetime,swapped,2025-01-17 10:34:01
+106,tpep_dropoff_datetime,swapped,2025-01-17 10:37:00
+11268,tpep_pickup_datetime,swapped,2025-01-16 18:24:48
+11268,tpep_dropoff_datetime,swapped,2025-01-16 18:53:49
+41206,tpep_pickup_datetime,swapped,2025-01-16 16:12:24
+41206,tpep_dropoff_datetime,swapped,2025-01-16 16:43:36
+30903,tpep_pickup_datetime,swapped,2025-01-31 21:54:47
+30903,tpep_dropoff_datetime,swapped,2025-01-31 21:59:16
+11905,tpep_pickup_datetime,swapped,2025-01-02 18:23:34
+11905,tpep_dropoff_datetime,swapped,2025-01-02 19:09:46
+48019,tpep_pickup_datetime,swapped,2025-01-20 10:31:23
+48019,tpep_dropoff_datetime,swapped,2025-01-20 10:31:28
+6650,tpep_pickup_datetime,swapped,2025-01-19 22:25:56
+6650,tpep_dropoff_datetime,swapped,2025-01-19 22:44:00
+49099,tpep_pickup_datetime,swapped,2025-01-12 11:38:00
+49099,tpep_dropoff_datetime,swapped,2025-01-12 11:55:51
+6994,tpep_pickup_datetime,swapped,2025-01-20 21:21:17
+6994,tpep_dropoff_datetime,swapped,2025-01-20 21:45:53
+6656,tpep_pickup_datetime,swapped,2025-01-14 22:05:46
+6656,tpep_dropoff_datetime,swapped,2025-01-14 22:12:20
+17967,tpep_pickup_datetime,swapped,2025-01-20 08:17:48
+17967,tpep_dropoff_datetime,swapped,2025-01-20 08:18:04
+24063,tpep_pickup_datetime,swapped,2025-01-24 17:11:21
+24063,tpep_dropoff_datetime,swapped,2025-01-24 18:19:13
+14433,tpep_pickup_datetime,swapped,2025-01-09 18:48:28
+14433,tpep_dropoff_datetime,swapped,2025-01-09 18:57:09
+9015,tpep_pickup_datetime,swapped,2025-01-23 06:18:52
+9015,tpep_dropoff_datetime,swapped,2025-01-23 06:41:39
+19333,tpep_pickup_datetime,swapped,2025-01-24 23:29:02
+19333,tpep_dropoff_datetime,swapped,2025-01-24 23:43:09
+7669,tpep_pickup_datetime,swapped,2025-01-07 20:44:26
+7669,tpep_dropoff_datetime,swapped,2025-01-07 20:49:16
+22195,tpep_pickup_datetime,swapped,2025-01-03 21:00:41
+22195,tpep_dropoff_datetime,swapped,2025-01-03 21:12:39
+40109,tpep_pickup_datetime,swapped,2025-01-27 07:06:01
+40109,tpep_dropoff_datetime,swapped,2025-01-27 07:17:21
+32525,tpep_pickup_datetime,swapped,2025-01-20 18:05:10
+32525,tpep_dropoff_datetime,swapped,2025-01-20 18:15:47
+40427,tpep_pickup_datetime,swapped,2025-01-23 10:32:16
+40427,tpep_dropoff_datetime,swapped,2025-01-23 10:52:40
+27651,tpep_pickup_datetime,swapped,2025-01-23 10:01:13
+27651,tpep_dropoff_datetime,swapped,2025-01-23 10:08:45
+37566,tpep_pickup_datetime,swapped,2025-01-18 22:31:11
+37566,tpep_dropoff_datetime,swapped,2025-01-18 22:37:46
+29577,tpep_pickup_datetime,swapped,2025-01-09 17:34:31
+29577,tpep_dropoff_datetime,swapped,2025-01-09 17:59:04
+18046,tpep_pickup_datetime,swapped,2025-01-11 18:21:39
+18046,tpep_dropoff_datetime,swapped,2025-01-11 18:33:37
+9926,tpep_pickup_datetime,swapped,2025-01-03 13:37:08
+9926,tpep_dropoff_datetime,swapped,2025-01-03 13:49:28
+26099,tpep_pickup_datetime,swapped,2025-01-07 10:25:19
+26099,tpep_dropoff_datetime,swapped,2025-01-07 10:35:36
+14352,tpep_pickup_datetime,swapped,2025-01-19 22:35:00
+14352,tpep_dropoff_datetime,swapped,2025-01-19 22:54:00
+26704,tpep_pickup_datetime,swapped,2025-01-20 14:32:53
+26704,tpep_dropoff_datetime,swapped,2025-01-20 14:38:04
+34207,tpep_pickup_datetime,swapped,2025-01-19 18:41:56
+34207,tpep_dropoff_datetime,swapped,2025-01-19 18:53:20
+20990,tpep_pickup_datetime,swapped,2025-01-04 16:40:53
+20990,tpep_dropoff_datetime,swapped,2025-01-04 16:53:31
+39848,tpep_pickup_datetime,swapped,2025-01-12 02:44:18
+39848,tpep_dropoff_datetime,swapped,2025-01-12 02:59:23
+41279,tpep_pickup_datetime,swapped,2025-01-13 20:39:15
+41279,tpep_dropoff_datetime,swapped,2025-01-13 20:47:07
+15675,tpep_pickup_datetime,swapped,2025-01-20 20:27:33
+15675,tpep_dropoff_datetime,swapped,2025-01-20 20:41:01
+38134,tpep_pickup_datetime,swapped,2025-01-20 16:56:06
+38134,tpep_dropoff_datetime,swapped,2025-01-20 17:14:11
+16570,tpep_pickup_datetime,swapped,2025-01-22 18:48:07
+16570,tpep_dropoff_datetime,swapped,2025-01-22 18:55:35
+963,tpep_pickup_datetime,swapped,2025-01-11 17:30:02
+963,tpep_dropoff_datetime,swapped,2025-01-11 17:43:54
+12803,tpep_pickup_datetime,swapped,2025-01-09 10:36:09
+12803,tpep_dropoff_datetime,swapped,2025-01-09 11:03:32
+30452,tpep_pickup_datetime,swapped,2025-01-29 21:32:57
+30452,tpep_dropoff_datetime,swapped,2025-01-29 21:38:48
+26676,tpep_pickup_datetime,swapped,2025-01-11 13:39:41
+26676,tpep_dropoff_datetime,swapped,2025-01-11 13:42:28
+34765,tpep_pickup_datetime,swapped,2025-01-25 23:35:23
+34765,tpep_dropoff_datetime,swapped,2025-01-25 23:41:28
+39406,tpep_pickup_datetime,swapped,2025-01-11 08:15:58
+39406,tpep_dropoff_datetime,swapped,2025-01-11 08:22:04
+49165,tpep_pickup_datetime,swapped,2025-01-11 22:45:43
+49165,tpep_dropoff_datetime,swapped,2025-01-11 23:20:53
+27796,tpep_pickup_datetime,swapped,2025-01-06 09:49:14
+27796,tpep_dropoff_datetime,swapped,2025-01-06 09:57:56
+43279,tpep_pickup_datetime,swapped,2025-01-23 07:32:30
+43279,tpep_dropoff_datetime,swapped,2025-01-23 07:40:43
+30759,tpep_pickup_datetime,swapped,2025-01-28 10:37:52
+30759,tpep_dropoff_datetime,swapped,2025-01-28 10:53:08
+41840,tpep_pickup_datetime,swapped,2025-01-05 01:44:19
+41840,tpep_dropoff_datetime,swapped,2025-01-05 01:52:09
+18576,tpep_pickup_datetime,swapped,2025-01-01 02:31:00
+18576,tpep_dropoff_datetime,swapped,2025-01-01 02:38:00
+4859,tpep_pickup_datetime,swapped,2025-01-18 15:25:06
+4859,tpep_dropoff_datetime,swapped,2025-01-18 15:48:58
+24191,tpep_pickup_datetime,swapped,2025-01-27 14:21:23
+24191,tpep_dropoff_datetime,swapped,2025-01-27 14:46:07
+44251,tpep_pickup_datetime,swapped,2025-01-09 11:30:59
+44251,tpep_dropoff_datetime,swapped,2025-01-09 11:59:26
+35709,tpep_pickup_datetime,swapped,2025-01-22 12:40:08
+35709,tpep_dropoff_datetime,swapped,2025-01-22 12:48:48
+14806,tpep_pickup_datetime,swapped,2025-01-11 19:17:57
+14806,tpep_dropoff_datetime,swapped,2025-01-11 19:28:17
+48934,tpep_pickup_datetime,swapped,2025-01-03 18:10:21
+48934,tpep_dropoff_datetime,swapped,2025-01-03 18:27:25
+42711,tpep_pickup_datetime,swapped,2025-01-24 21:01:49
+42711,tpep_dropoff_datetime,swapped,2025-01-24 21:34:22
+12465,tpep_pickup_datetime,swapped,2025-01-18 15:55:32
+12465,tpep_dropoff_datetime,swapped,2025-01-18 16:09:58
+49275,tpep_pickup_datetime,swapped,2025-01-22 17:31:10
+49275,tpep_dropoff_datetime,swapped,2025-01-22 17:39:12
+22037,tpep_pickup_datetime,swapped,2025-01-15 11:47:47
+22037,tpep_dropoff_datetime,swapped,2025-01-15 11:58:03
+35250,tpep_pickup_datetime,swapped,2025-01-19 03:32:52
+35250,tpep_dropoff_datetime,swapped,2025-01-19 03:45:13
+5098,tpep_pickup_datetime,swapped,2025-01-29 12:19:13
+5098,tpep_dropoff_datetime,swapped,2025-01-29 13:01:19
+39257,tpep_pickup_datetime,swapped,2025-01-28 18:48:55
+39257,tpep_dropoff_datetime,swapped,2025-01-28 19:05:34
+22015,tpep_pickup_datetime,swapped,2025-01-23 12:59:06
+22015,tpep_dropoff_datetime,swapped,2025-01-23 13:15:49
+18782,tpep_pickup_datetime,swapped,2025-01-18 18:02:30
+18782,tpep_dropoff_datetime,swapped,2025-01-18 18:09:29
+36289,tpep_pickup_datetime,swapped,2025-01-23 17:02:03
+36289,tpep_dropoff_datetime,swapped,2025-01-23 17:15:58
+23833,tpep_pickup_datetime,swapped,2025-01-18 18:07:36
+23833,tpep_dropoff_datetime,swapped,2025-01-18 19:00:31
+23584,tpep_pickup_datetime,swapped,2025-01-26 12:31:39
+23584,tpep_dropoff_datetime,swapped,2025-01-26 13:16:09
+28005,tpep_pickup_datetime,swapped,2025-01-02 09:52:59
+28005,tpep_dropoff_datetime,swapped,2025-01-02 09:57:47
+4825,tpep_pickup_datetime,swapped,2025-01-10 12:31:12
+4825,tpep_dropoff_datetime,swapped,2025-01-10 12:37:09
+6248,tpep_pickup_datetime,swapped,2025-01-15 07:53:25
+6248,tpep_dropoff_datetime,swapped,2025-01-15 08:07:35
+7165,tpep_pickup_datetime,swapped,2025-01-19 11:48:21
+7165,tpep_dropoff_datetime,swapped,2025-01-19 12:20:49
+26862,tpep_pickup_datetime,swapped,2025-01-16 09:47:26
+26862,tpep_dropoff_datetime,swapped,2025-01-16 09:52:23
+23920,tpep_pickup_datetime,swapped,2025-01-14 18:52:42
+23920,tpep_dropoff_datetime,swapped,2025-01-14 19:01:32
+34689,tpep_pickup_datetime,swapped,2025-01-11 08:22:21
+34689,tpep_dropoff_datetime,swapped,2025-01-11 08:30:15
+2443,tpep_pickup_datetime,swapped,2025-01-05 13:57:15
+2443,tpep_dropoff_datetime,swapped,2025-01-05 14:08:11
+19498,tpep_pickup_datetime,swapped,2025-01-18 14:32:58
+19498,tpep_dropoff_datetime,swapped,2025-01-18 14:50:48
+5251,tpep_pickup_datetime,swapped,2025-01-29 13:51:55
+5251,tpep_dropoff_datetime,swapped,2025-01-29 13:55:06
+24414,tpep_pickup_datetime,swapped,2025-01-26 15:13:55
+24414,tpep_dropoff_datetime,swapped,2025-01-26 15:41:23
+43867,tpep_pickup_datetime,swapped,2025-01-19 10:16:22
+43867,tpep_dropoff_datetime,swapped,2025-01-19 10:20:19
+44944,tpep_pickup_datetime,swapped,2025-01-05 13:43:29
+44944,tpep_dropoff_datetime,swapped,2025-01-05 13:52:22
+39943,tpep_pickup_datetime,swapped,2025-01-27 14:02:39
+39943,tpep_dropoff_datetime,swapped,2025-01-27 14:09:21
+39745,tpep_pickup_datetime,swapped,2025-01-22 10:22:08
+39745,tpep_dropoff_datetime,swapped,2025-01-22 10:41:08
+45764,tpep_pickup_datetime,swapped,2025-01-03 11:19:29
+45764,tpep_dropoff_datetime,swapped,2025-01-03 11:25:30
+20389,tpep_pickup_datetime,swapped,2025-01-24 10:54:27
+20389,tpep_dropoff_datetime,swapped,2025-01-24 10:59:50
+25858,tpep_pickup_datetime,swapped,2025-01-12 11:39:05
+25858,tpep_dropoff_datetime,swapped,2025-01-12 11:55:47
+45370,tpep_pickup_datetime,swapped,2025-01-23 18:20:55
+45370,tpep_dropoff_datetime,swapped,2025-01-23 18:25:42
+35885,tpep_pickup_datetime,swapped,2025-01-12 18:40:01
+35885,tpep_dropoff_datetime,swapped,2025-01-12 18:47:59
+24828,tpep_pickup_datetime,swapped,2025-01-18 18:53:12
+24828,tpep_dropoff_datetime,swapped,2025-01-18 19:18:29
+10961,tpep_pickup_datetime,swapped,2025-01-12 16:21:14
+10961,tpep_dropoff_datetime,swapped,2025-01-12 16:29:16
+39040,tpep_pickup_datetime,swapped,2025-01-07 17:45:19
+39040,tpep_dropoff_datetime,swapped,2025-01-07 17:54:46
+28645,tpep_pickup_datetime,swapped,2025-01-07 14:16:07
+28645,tpep_dropoff_datetime,swapped,2025-01-07 15:09:19
+36843,tpep_pickup_datetime,swapped,2025-01-19 15:18:50
+36843,tpep_dropoff_datetime,swapped,2025-01-19 15:29:11
+13917,tpep_pickup_datetime,swapped,2025-01-06 10:08:33
+13917,tpep_dropoff_datetime,swapped,2025-01-06 10:58:58
+33043,tpep_pickup_datetime,swapped,2025-01-04 18:35:59
+33043,tpep_dropoff_datetime,swapped,2025-01-04 18:52:39
+38564,tpep_pickup_datetime,swapped,2025-01-16 22:54:28
+38564,tpep_dropoff_datetime,swapped,2025-01-16 23:08:51
+40759,tpep_pickup_datetime,swapped,2025-01-24 18:45:17
+40759,tpep_dropoff_datetime,swapped,2025-01-24 18:51:30
+5212,tpep_pickup_datetime,swapped,2025-01-19 22:07:01
+5212,tpep_dropoff_datetime,swapped,2025-01-19 22:21:35
+9140,tpep_pickup_datetime,swapped,2025-01-17 08:57:55
+9140,tpep_dropoff_datetime,swapped,2025-01-17 09:14:40
+22333,tpep_pickup_datetime,swapped,2025-01-23 15:31:23
+22333,tpep_dropoff_datetime,swapped,2025-01-23 15:33:48
+25554,tpep_pickup_datetime,swapped,2025-01-16 20:43:02
+25554,tpep_dropoff_datetime,swapped,2025-01-16 20:47:58
+36197,tpep_pickup_datetime,swapped,2025-01-30 13:47:00
+36197,tpep_dropoff_datetime,swapped,2025-01-30 14:34:00
+48529,tpep_pickup_datetime,swapped,2025-01-05 03:31:16
+48529,tpep_dropoff_datetime,swapped,2025-01-05 04:15:46
+42190,tpep_pickup_datetime,swapped,2025-01-06 13:11:25
+42190,tpep_dropoff_datetime,swapped,2025-01-06 13:18:42
+4682,tpep_pickup_datetime,swapped,2025-01-16 06:13:47
+4682,tpep_dropoff_datetime,swapped,2025-01-16 06:27:42
+9466,tpep_pickup_datetime,swapped,2025-01-23 19:09:00
+9466,tpep_dropoff_datetime,swapped,2025-01-23 19:35:25
+45233,tpep_pickup_datetime,swapped,2025-01-30 17:28:07
+45233,tpep_dropoff_datetime,swapped,2025-01-30 17:37:33
+20025,tpep_pickup_datetime,swapped,2025-01-24 21:25:56
+20025,tpep_dropoff_datetime,swapped,2025-01-24 21:53:33
+9406,tpep_pickup_datetime,swapped,2025-01-06 20:56:34
+9406,tpep_dropoff_datetime,swapped,2025-01-06 21:07:59
+42030,tpep_pickup_datetime,swapped,2025-01-11 15:49:21
+42030,tpep_dropoff_datetime,swapped,2025-01-11 16:01:04
+31618,tpep_pickup_datetime,swapped,2025-01-19 09:48:52
+31618,tpep_dropoff_datetime,swapped,2025-01-19 09:52:27
+33893,tpep_pickup_datetime,swapped,2025-01-26 13:36:15
+33893,tpep_dropoff_datetime,swapped,2025-01-26 13:45:04
+46715,tpep_pickup_datetime,swapped,2025-01-04 07:25:55
+46715,tpep_dropoff_datetime,swapped,2025-01-04 07:38:27
+6861,tpep_pickup_datetime,swapped,2025-01-21 14:53:34
+6861,tpep_dropoff_datetime,swapped,2025-01-21 15:14:31
+35595,tpep_pickup_datetime,swapped,2025-01-20 08:11:16
+35595,tpep_dropoff_datetime,swapped,2025-01-20 08:20:16
+31582,tpep_pickup_datetime,swapped,2025-01-31 14:39:15
+31582,tpep_dropoff_datetime,swapped,2025-01-31 14:41:08
+20417,tpep_pickup_datetime,swapped,2025-01-22 12:15:12
+20417,tpep_dropoff_datetime,swapped,2025-01-22 12:19:43
+35631,tpep_pickup_datetime,swapped,2025-01-29 09:41:46
+35631,tpep_dropoff_datetime,swapped,2025-01-29 09:54:10
+46033,tpep_pickup_datetime,swapped,2025-01-17 17:50:01
+46033,tpep_dropoff_datetime,swapped,2025-01-17 18:01:05
+39835,tpep_pickup_datetime,swapped,2025-01-12 14:44:40
+39835,tpep_dropoff_datetime,swapped,2025-01-12 14:59:06
+18043,tpep_pickup_datetime,swapped,2025-01-14 13:40:06
+18043,tpep_dropoff_datetime,swapped,2025-01-14 13:43:18
+40962,tpep_pickup_datetime,swapped,2025-01-19 09:13:46
+40962,tpep_dropoff_datetime,swapped,2025-01-19 09:45:03
+29520,tpep_pickup_datetime,swapped,2025-01-25 11:05:26
+29520,tpep_dropoff_datetime,swapped,2025-01-25 11:08:42
+42597,tpep_pickup_datetime,swapped,2025-01-20 01:05:34
+42597,tpep_dropoff_datetime,swapped,2025-01-20 01:09:39
+15574,tpep_pickup_datetime,swapped,2025-01-04 19:31:27
+15574,tpep_dropoff_datetime,swapped,2025-01-04 19:38:00
+49340,tpep_pickup_datetime,swapped,2025-01-04 21:19:38
+49340,tpep_dropoff_datetime,swapped,2025-01-04 21:27:46
+29330,tpep_pickup_datetime,swapped,2025-01-21 17:55:27
+29330,tpep_dropoff_datetime,swapped,2025-01-21 17:56:00
+40653,tpep_pickup_datetime,swapped,2025-01-22 10:29:43
+40653,tpep_dropoff_datetime,swapped,2025-01-22 10:44:05
+30607,tpep_pickup_datetime,swapped,2025-01-05 01:45:05
+30607,tpep_dropoff_datetime,swapped,2025-01-05 01:51:26
+27610,tpep_pickup_datetime,swapped,2025-01-29 15:50:52
+27610,tpep_dropoff_datetime,swapped,2025-01-29 15:55:46
+40573,tpep_pickup_datetime,swapped,2025-01-13 09:01:32
+40573,tpep_dropoff_datetime,swapped,2025-01-13 10:02:00
+25367,tpep_pickup_datetime,swapped,2025-01-10 09:28:41
+25367,tpep_dropoff_datetime,swapped,2025-01-10 09:40:30
+34483,tpep_pickup_datetime,swapped,2025-01-16 15:15:45
+34483,tpep_dropoff_datetime,swapped,2025-01-16 15:23:21
+16647,tpep_pickup_datetime,swapped,2025-01-25 15:02:26
+16647,tpep_dropoff_datetime,swapped,2025-01-25 15:14:39
+47099,tpep_pickup_datetime,swapped,2025-01-16 22:13:34
+47099,tpep_dropoff_datetime,swapped,2025-01-16 22:26:16
+9569,tpep_pickup_datetime,swapped,2025-01-08 18:27:45
+9569,tpep_dropoff_datetime,swapped,2025-01-08 18:37:01
+2015,tpep_pickup_datetime,swapped,2025-01-16 17:35:39
+2015,tpep_dropoff_datetime,swapped,2025-01-16 17:49:19
+32616,tpep_pickup_datetime,swapped,2025-01-08 09:35:07
+32616,tpep_dropoff_datetime,swapped,2025-01-08 09:49:10
+49926,tpep_pickup_datetime,swapped,2025-01-31 11:23:36
+49926,tpep_dropoff_datetime,swapped,2025-01-31 11:36:37
+9160,tpep_pickup_datetime,swapped,2025-01-01 02:29:02
+9160,tpep_dropoff_datetime,swapped,2025-01-01 02:48:06
+18020,tpep_pickup_datetime,swapped,2025-01-18 02:05:55
+18020,tpep_dropoff_datetime,swapped,2025-01-18 02:12:11
+10031,tpep_pickup_datetime,swapped,2025-01-07 22:13:32
+10031,tpep_dropoff_datetime,swapped,2025-01-07 22:21:47
+7654,tpep_pickup_datetime,swapped,2025-01-29 13:08:29
+7654,tpep_dropoff_datetime,swapped,2025-01-29 13:20:40
+25891,tpep_pickup_datetime,swapped,2025-01-04 22:08:43
+25891,tpep_dropoff_datetime,swapped,2025-01-04 22:16:54
+1412,tpep_pickup_datetime,swapped,2025-01-12 16:03:13
+1412,tpep_dropoff_datetime,swapped,2025-01-12 16:16:15
+21440,tpep_pickup_datetime,swapped,2025-01-17 02:02:45
+21440,tpep_dropoff_datetime,swapped,2025-01-17 02:25:25
+5029,tpep_pickup_datetime,swapped,2025-01-21 12:21:19
+5029,tpep_dropoff_datetime,swapped,2025-01-21 12:40:14
+17330,tpep_pickup_datetime,swapped,2025-01-20 17:15:48
+17330,tpep_dropoff_datetime,swapped,2025-01-20 17:18:51
+29662,tpep_pickup_datetime,swapped,2025-01-22 13:48:09
+29662,tpep_dropoff_datetime,swapped,2025-01-22 14:22:50
+48465,tpep_pickup_datetime,swapped,2025-01-10 20:59:49
+48465,tpep_dropoff_datetime,swapped,2025-01-10 21:12:48
+47018,tpep_pickup_datetime,swapped,2025-01-13 08:58:20
+47018,tpep_dropoff_datetime,swapped,2025-01-13 09:08:22
+49548,tpep_pickup_datetime,swapped,2025-01-08 16:46:05
+49548,tpep_dropoff_datetime,swapped,2025-01-08 16:56:11
+20395,tpep_pickup_datetime,swapped,2025-01-26 14:52:50
+20395,tpep_dropoff_datetime,swapped,2025-01-26 15:03:40
+10725,tpep_pickup_datetime,swapped,2025-01-04 22:08:29
+10725,tpep_dropoff_datetime,swapped,2025-01-04 22:20:28
+34814,tpep_pickup_datetime,swapped,2025-01-17 17:51:51
+34814,tpep_dropoff_datetime,swapped,2025-01-17 18:01:26
+21265,tpep_pickup_datetime,swapped,2025-01-13 07:51:58
+21265,tpep_dropoff_datetime,swapped,2025-01-13 07:54:10
+46517,tpep_pickup_datetime,swapped,2025-01-21 08:43:17
+46517,tpep_dropoff_datetime,swapped,2025-01-21 08:48:32
+29489,tpep_pickup_datetime,swapped,2025-01-14 09:13:00
+29489,tpep_dropoff_datetime,swapped,2025-01-14 09:44:00
+8743,tpep_pickup_datetime,swapped,2025-01-11 00:39:07
+8743,tpep_dropoff_datetime,swapped,2025-01-11 00:45:13
+19224,tpep_pickup_datetime,swapped,2025-01-24 23:17:55
+19224,tpep_dropoff_datetime,swapped,2025-01-24 23:39:46
+28591,tpep_pickup_datetime,swapped,2025-01-21 18:40:30
+28591,tpep_dropoff_datetime,swapped,2025-01-21 18:43:58
+39637,tpep_pickup_datetime,swapped,2025-01-28 07:23:42
+39637,tpep_dropoff_datetime,swapped,2025-01-28 07:32:22
+19225,tpep_pickup_datetime,swapped,2025-01-08 19:09:34
+19225,tpep_dropoff_datetime,swapped,2025-01-08 19:26:57
+47878,tpep_pickup_datetime,swapped,2025-01-21 08:44:17
+47878,tpep_dropoff_datetime,swapped,2025-01-21 09:27:36
+37852,tpep_pickup_datetime,swapped,2025-01-06 13:12:09
+37852,tpep_dropoff_datetime,swapped,2025-01-06 13:42:02
+36297,tpep_pickup_datetime,swapped,2025-01-04 13:17:31
+36297,tpep_dropoff_datetime,swapped,2025-01-04 13:30:30
+24153,tpep_pickup_datetime,swapped,2025-01-14 17:42:08
+24153,tpep_dropoff_datetime,swapped,2025-01-14 18:03:07
+3283,tpep_pickup_datetime,swapped,2025-01-01 00:54:12
+3283,tpep_dropoff_datetime,swapped,2025-01-01 01:09:38
+38460,tpep_pickup_datetime,swapped,2025-01-10 19:03:13
+38460,tpep_dropoff_datetime,swapped,2025-01-10 19:14:48
+37027,tpep_pickup_datetime,swapped,2025-01-23 16:55:21
+37027,tpep_dropoff_datetime,swapped,2025-01-23 17:13:40
+28984,tpep_pickup_datetime,swapped,2025-01-03 18:06:19
+28984,tpep_dropoff_datetime,swapped,2025-01-03 18:10:32
+642,tpep_pickup_datetime,swapped,2025-01-07 18:02:53
+642,tpep_dropoff_datetime,swapped,2025-01-07 18:47:33
+48438,tpep_pickup_datetime,swapped,2025-01-09 22:54:29
+48438,tpep_dropoff_datetime,swapped,2025-01-09 23:12:03
+43567,tpep_pickup_datetime,swapped,2025-01-30 20:33:54
+43567,tpep_dropoff_datetime,swapped,2025-01-30 20:37:59
+25096,tpep_pickup_datetime,swapped,2025-01-21 20:58:55
+25096,tpep_dropoff_datetime,swapped,2025-01-21 21:06:28
+3949,tpep_pickup_datetime,swapped,2025-01-24 19:41:31
+3949,tpep_dropoff_datetime,swapped,2025-01-24 20:05:17
+43224,tpep_pickup_datetime,swapped,2025-01-14 08:05:38
+43224,tpep_dropoff_datetime,swapped,2025-01-14 08:18:52
+46625,tpep_pickup_datetime,swapped,2025-01-13 14:34:45
+46625,tpep_dropoff_datetime,swapped,2025-01-13 14:47:10
+16743,tpep_pickup_datetime,swapped,2025-01-30 16:00:58
+16743,tpep_dropoff_datetime,swapped,2025-01-30 16:13:31
+11801,tpep_pickup_datetime,swapped,2025-01-08 10:57:46
+11801,tpep_dropoff_datetime,swapped,2025-01-08 11:04:47
+36194,tpep_pickup_datetime,swapped,2025-01-26 19:37:35
+36194,tpep_dropoff_datetime,swapped,2025-01-26 19:40:48
+27242,tpep_pickup_datetime,swapped,2025-01-08 21:44:44
+27242,tpep_dropoff_datetime,swapped,2025-01-08 21:55:56
+18160,tpep_pickup_datetime,swapped,2025-01-27 12:14:21
+18160,tpep_dropoff_datetime,swapped,2025-01-27 12:23:51
+33964,tpep_pickup_datetime,swapped,2025-01-02 16:15:22
+33964,tpep_dropoff_datetime,swapped,2025-01-02 16:22:35
+713,tpep_pickup_datetime,swapped,2025-01-12 03:37:15
+713,tpep_dropoff_datetime,swapped,2025-01-12 03:40:15
+45842,tpep_pickup_datetime,swapped,2025-01-07 14:42:26
+45842,tpep_dropoff_datetime,swapped,2025-01-07 15:02:18
+10070,tpep_pickup_datetime,swapped,2025-01-29 22:37:18
+10070,tpep_dropoff_datetime,swapped,2025-01-29 22:46:06
+23144,tpep_pickup_datetime,swapped,2025-01-25 13:44:26
+23144,tpep_dropoff_datetime,swapped,2025-01-25 13:57:23
+46967,tpep_pickup_datetime,swapped,2025-01-05 15:08:20
+46967,tpep_dropoff_datetime,swapped,2025-01-05 15:24:11
+2926,tpep_pickup_datetime,swapped,2025-01-22 11:48:56
+2926,tpep_dropoff_datetime,swapped,2025-01-22 12:12:55
+25619,tpep_pickup_datetime,swapped,2025-01-12 18:24:23
+25619,tpep_dropoff_datetime,swapped,2025-01-12 18:35:26
+16601,tpep_pickup_datetime,swapped,2025-01-18 19:23:23
+16601,tpep_dropoff_datetime,swapped,2025-01-18 19:28:54
+49331,tpep_pickup_datetime,swapped,2025-01-25 18:50:21
+49331,tpep_dropoff_datetime,swapped,2025-01-25 19:13:39
+11764,tpep_pickup_datetime,swapped,2025-01-15 19:47:55
+11764,tpep_dropoff_datetime,swapped,2025-01-15 20:18:43
+35132,tpep_pickup_datetime,swapped,2025-01-10 20:47:07
+35132,tpep_dropoff_datetime,swapped,2025-01-10 20:58:48
+24209,tpep_pickup_datetime,swapped,2025-01-15 14:57:32
+24209,tpep_dropoff_datetime,swapped,2025-01-15 15:02:34
+38607,tpep_pickup_datetime,swapped,2025-01-11 17:28:24
+38607,tpep_dropoff_datetime,swapped,2025-01-11 18:02:08
+47000,tpep_pickup_datetime,swapped,2025-01-15 15:45:29
+47000,tpep_dropoff_datetime,swapped,2025-01-15 16:00:31
+28416,tpep_pickup_datetime,swapped,2025-01-14 08:36:02
+28416,tpep_dropoff_datetime,swapped,2025-01-14 08:43:12
+6458,tpep_pickup_datetime,swapped,2025-01-02 23:01:10
+6458,tpep_dropoff_datetime,swapped,2025-01-02 23:08:27
+4750,tpep_pickup_datetime,swapped,2025-01-10 22:16:36
+4750,tpep_dropoff_datetime,swapped,2025-01-10 23:09:37
+37351,tpep_pickup_datetime,swapped,2025-01-11 22:59:34
+37351,tpep_dropoff_datetime,swapped,2025-01-11 23:08:35
+10412,tpep_pickup_datetime,swapped,2025-01-17 15:39:25
+10412,tpep_dropoff_datetime,swapped,2025-01-17 15:50:53
+40334,tpep_pickup_datetime,swapped,2025-01-11 02:32:22
+40334,tpep_dropoff_datetime,swapped,2025-01-11 02:41:05
+39282,tpep_pickup_datetime,swapped,2025-01-25 10:54:37
+39282,tpep_dropoff_datetime,swapped,2025-01-25 11:09:40
+44212,tpep_pickup_datetime,swapped,2025-01-19 15:55:05
+44212,tpep_dropoff_datetime,swapped,2025-01-19 15:58:07
+12064,tpep_pickup_datetime,swapped,2025-01-18 21:45:54
+12064,tpep_dropoff_datetime,swapped,2025-01-18 21:56:03
+11867,tpep_pickup_datetime,swapped,2025-01-06 18:42:53
+11867,tpep_dropoff_datetime,swapped,2025-01-06 18:45:23
+33284,tpep_pickup_datetime,swapped,2025-01-01 14:47:30
+33284,tpep_dropoff_datetime,swapped,2025-01-01 14:54:31
+41296,tpep_pickup_datetime,swapped,2025-01-10 15:39:35
+41296,tpep_dropoff_datetime,swapped,2025-01-10 15:44:36
+28788,tpep_pickup_datetime,swapped,2025-01-20 15:00:58
+28788,tpep_dropoff_datetime,swapped,2025-01-20 15:03:55
+42294,tpep_pickup_datetime,swapped,2025-01-31 23:00:29
+42294,tpep_dropoff_datetime,swapped,2025-01-31 23:09:55
+5219,tpep_pickup_datetime,swapped,2025-01-13 12:05:50
+5219,tpep_dropoff_datetime,swapped,2025-01-13 12:37:17
+12316,tpep_pickup_datetime,swapped,2025-01-09 15:55:58
+12316,tpep_dropoff_datetime,swapped,2025-01-09 16:11:06
+35052,tpep_pickup_datetime,swapped,2025-01-11 00:38:15
+35052,tpep_dropoff_datetime,swapped,2025-01-11 00:53:35
+18176,tpep_pickup_datetime,swapped,2025-01-24 17:16:32
+18176,tpep_dropoff_datetime,swapped,2025-01-24 17:18:42
+33969,tpep_pickup_datetime,swapped,2025-01-22 16:15:55
+33969,tpep_dropoff_datetime,swapped,2025-01-22 16:25:31
+49696,tpep_pickup_datetime,swapped,2025-01-28 07:46:57
+49696,tpep_dropoff_datetime,swapped,2025-01-28 07:58:31
+12617,tpep_pickup_datetime,swapped,2025-01-12 22:01:56
+12617,tpep_dropoff_datetime,swapped,2025-01-12 22:17:36
+43666,tpep_pickup_datetime,swapped,2025-01-03 19:53:38
+43666,tpep_dropoff_datetime,swapped,2025-01-03 20:02:52
+11767,tpep_pickup_datetime,swapped,2025-01-16 14:52:49
+11767,tpep_dropoff_datetime,swapped,2025-01-16 14:57:47
+33528,tpep_pickup_datetime,swapped,2025-01-11 18:33:03
+33528,tpep_dropoff_datetime,swapped,2025-01-11 18:39:45
+47034,tpep_pickup_datetime,swapped,2025-01-21 21:22:51
+47034,tpep_dropoff_datetime,swapped,2025-01-21 21:31:36
+40757,tpep_pickup_datetime,swapped,2025-01-26 14:51:23
+40757,tpep_dropoff_datetime,swapped,2025-01-26 15:00:05
+33532,tpep_pickup_datetime,swapped,2025-01-12 06:12:25
+33532,tpep_dropoff_datetime,swapped,2025-01-12 06:27:02
+45570,tpep_pickup_datetime,swapped,2025-01-23 21:13:47
+45570,tpep_dropoff_datetime,swapped,2025-01-23 21:29:20
+14372,tpep_pickup_datetime,swapped,2025-01-03 20:05:52
+14372,tpep_dropoff_datetime,swapped,2025-01-03 20:18:24
+19660,tpep_pickup_datetime,swapped,2025-01-31 15:29:17
+19660,tpep_dropoff_datetime,swapped,2025-01-31 15:45:47
+23176,tpep_pickup_datetime,swapped,2025-01-09 12:02:52
+23176,tpep_dropoff_datetime,swapped,2025-01-09 12:14:55
+18452,tpep_pickup_datetime,swapped,2025-01-23 22:04:26
+18452,tpep_dropoff_datetime,swapped,2025-01-23 22:20:51
+28427,tpep_pickup_datetime,swapped,2025-01-23 21:15:22
+28427,tpep_dropoff_datetime,swapped,2025-01-23 21:25:30
+15527,tpep_pickup_datetime,swapped,2025-01-15 23:24:45
+15527,tpep_dropoff_datetime,swapped,2025-01-15 23:39:32
+34411,tpep_pickup_datetime,swapped,2025-01-18 15:55:55
+34411,tpep_dropoff_datetime,swapped,2025-01-18 15:58:38
+25985,tpep_pickup_datetime,swapped,2025-01-28 19:01:01
+25985,tpep_dropoff_datetime,swapped,2025-01-28 19:41:54
+28866,tpep_pickup_datetime,swapped,2025-01-11 18:50:50
+28866,tpep_dropoff_datetime,swapped,2025-01-11 18:57:01
+21160,tpep_pickup_datetime,swapped,2025-01-20 15:01:18
+21160,tpep_dropoff_datetime,swapped,2025-01-20 15:18:15
+41893,tpep_pickup_datetime,swapped,2025-01-23 21:53:26
+41893,tpep_dropoff_datetime,swapped,2025-01-23 22:15:08
+6255,tpep_pickup_datetime,swapped,2025-01-08 18:19:17
+6255,tpep_dropoff_datetime,swapped,2025-01-08 18:25:56
+32195,tpep_pickup_datetime,swapped,2025-01-17 16:30:04
+32195,tpep_dropoff_datetime,swapped,2025-01-17 16:35:56
+24610,tpep_pickup_datetime,swapped,2025-01-01 01:51:47
+24610,tpep_dropoff_datetime,swapped,2025-01-01 02:00:25
+2616,tpep_pickup_datetime,swapped,2025-01-15 17:30:02
+2616,tpep_dropoff_datetime,swapped,2025-01-15 17:56:13
+2570,tpep_pickup_datetime,swapped,2025-01-01 23:09:27
+2570,tpep_dropoff_datetime,swapped,2025-01-01 23:26:23
+47628,tpep_pickup_datetime,swapped,2025-01-22 20:21:43
+47628,tpep_dropoff_datetime,swapped,2025-01-22 20:35:39
+23027,tpep_pickup_datetime,swapped,2025-01-17 15:19:23
+23027,tpep_dropoff_datetime,swapped,2025-01-17 15:33:36
+8184,tpep_pickup_datetime,swapped,2025-01-19 08:42:56
+8184,tpep_dropoff_datetime,swapped,2025-01-19 08:58:27
+12739,tpep_pickup_datetime,swapped,2025-01-16 16:04:20
+12739,tpep_dropoff_datetime,swapped,2025-01-16 16:22:46
+42861,tpep_pickup_datetime,swapped,2025-01-11 12:19:09
+42861,tpep_dropoff_datetime,swapped,2025-01-11 12:27:46
+9423,tpep_pickup_datetime,swapped,2025-01-22 19:49:07
+9423,tpep_dropoff_datetime,swapped,2025-01-22 19:58:20
+34527,tpep_pickup_datetime,swapped,2025-01-22 16:17:58
+34527,tpep_dropoff_datetime,swapped,2025-01-22 16:39:38
+32037,tpep_pickup_datetime,swapped,2025-01-16 20:02:44
+32037,tpep_dropoff_datetime,swapped,2025-01-16 20:07:38
+15042,tpep_pickup_datetime,swapped,2025-01-07 21:25:05
+15042,tpep_dropoff_datetime,swapped,2025-01-07 21:38:28
+21222,tpep_pickup_datetime,swapped,2025-01-12 06:41:49
+21222,tpep_dropoff_datetime,swapped,2025-01-12 06:46:29
+5213,tpep_pickup_datetime,swapped,2025-01-24 07:27:50
+5213,tpep_dropoff_datetime,swapped,2025-01-24 07:33:22
+9745,tpep_pickup_datetime,swapped,2025-01-24 16:34:50
+9745,tpep_dropoff_datetime,swapped,2025-01-24 16:42:46
+35057,tpep_pickup_datetime,swapped,2025-01-23 06:24:54
+35057,tpep_dropoff_datetime,swapped,2025-01-23 06:31:25
+15970,tpep_pickup_datetime,swapped,2025-01-24 21:34:42
+15970,tpep_dropoff_datetime,swapped,2025-01-24 21:46:38
+44062,tpep_pickup_datetime,swapped,2025-01-14 13:36:58
+44062,tpep_dropoff_datetime,swapped,2025-01-14 13:44:30
+44787,tpep_pickup_datetime,swapped,2025-01-30 07:50:52
+44787,tpep_dropoff_datetime,swapped,2025-01-30 08:20:15
+33420,tpep_pickup_datetime,swapped,2025-01-23 05:57:39
+33420,tpep_dropoff_datetime,swapped,2025-01-23 06:05:13
+46470,tpep_pickup_datetime,swapped,2025-01-27 11:31:59
+46470,tpep_dropoff_datetime,swapped,2025-01-27 11:42:42
+11031,tpep_pickup_datetime,swapped,2025-01-17 07:30:06
+11031,tpep_dropoff_datetime,swapped,2025-01-17 07:40:24
+23271,tpep_pickup_datetime,swapped,2025-01-07 12:18:36
+23271,tpep_dropoff_datetime,swapped,2025-01-07 12:31:13
+12896,tpep_pickup_datetime,swapped,2025-01-17 15:05:47
+12896,tpep_dropoff_datetime,swapped,2025-01-17 15:34:40
+37122,tpep_pickup_datetime,swapped,2025-01-21 22:06:01
+37122,tpep_dropoff_datetime,swapped,2025-01-21 22:13:32
+28012,tpep_pickup_datetime,swapped,2025-01-04 20:48:34
+28012,tpep_dropoff_datetime,swapped,2025-01-04 21:04:12
+34793,tpep_pickup_datetime,swapped,2025-01-06 18:37:19
+34793,tpep_dropoff_datetime,swapped,2025-01-06 19:04:04
+29615,tpep_pickup_datetime,swapped,2025-01-04 15:56:20
+29615,tpep_dropoff_datetime,swapped,2025-01-04 16:13:05
+9841,tpep_pickup_datetime,swapped,2025-01-29 21:44:53
+9841,tpep_dropoff_datetime,swapped,2025-01-29 21:58:24
+3858,tpep_pickup_datetime,swapped,2025-01-09 17:02:19
+3858,tpep_dropoff_datetime,swapped,2025-01-09 17:10:04
+41502,tpep_pickup_datetime,swapped,2025-01-10 08:01:55
+41502,tpep_dropoff_datetime,swapped,2025-01-10 08:16:20
+27665,tpep_pickup_datetime,swapped,2025-01-11 22:38:54
+27665,tpep_dropoff_datetime,swapped,2025-01-11 22:51:11
+18527,tpep_pickup_datetime,swapped,2025-01-04 13:37:19
+18527,tpep_dropoff_datetime,swapped,2025-01-04 13:43:09
+15715,tpep_pickup_datetime,swapped,2025-01-18 13:36:37
+15715,tpep_dropoff_datetime,swapped,2025-01-18 13:46:31
+18813,tpep_pickup_datetime,swapped,2025-01-27 12:05:13
+18813,tpep_dropoff_datetime,swapped,2025-01-27 12:47:49
+45185,tpep_pickup_datetime,swapped,2025-01-08 06:58:51
+45185,tpep_dropoff_datetime,swapped,2025-01-08 08:25:47
+10160,tpep_pickup_datetime,swapped,2025-01-15 19:37:59
+10160,tpep_dropoff_datetime,swapped,2025-01-15 19:50:49
+48969,tpep_pickup_datetime,swapped,2025-01-10 07:57:25
+48969,tpep_dropoff_datetime,swapped,2025-01-10 08:23:34
+22256,tpep_pickup_datetime,swapped,2025-01-07 16:34:43
+22256,tpep_dropoff_datetime,swapped,2025-01-07 17:22:59
+10887,tpep_pickup_datetime,swapped,2025-01-13 07:30:20
+10887,tpep_dropoff_datetime,swapped,2025-01-13 07:35:56
+15203,tpep_pickup_datetime,swapped,2025-01-24 22:16:29
+15203,tpep_dropoff_datetime,swapped,2025-01-24 22:27:16
+41170,tpep_pickup_datetime,swapped,2025-01-12 09:39:36
+41170,tpep_dropoff_datetime,swapped,2025-01-12 09:46:38
+26172,tpep_pickup_datetime,swapped,2025-01-17 09:12:47
+26172,tpep_dropoff_datetime,swapped,2025-01-17 09:35:15
+42472,tpep_pickup_datetime,swapped,2025-01-17 19:11:00
+42472,tpep_dropoff_datetime,swapped,2025-01-17 19:21:05
+38371,tpep_pickup_datetime,swapped,2025-01-27 03:12:46
+38371,tpep_dropoff_datetime,swapped,2025-01-27 03:17:15
+12750,tpep_pickup_datetime,swapped,2025-01-02 22:27:55
+12750,tpep_dropoff_datetime,swapped,2025-01-02 22:40:02
+28124,tpep_pickup_datetime,swapped,2025-01-27 19:06:28
+28124,tpep_dropoff_datetime,swapped,2025-01-27 19:17:42
+13682,tpep_pickup_datetime,swapped,2025-01-16 16:11:40
+13682,tpep_dropoff_datetime,swapped,2025-01-16 16:30:42
+16709,tpep_pickup_datetime,swapped,2025-01-24 10:35:26
+16709,tpep_dropoff_datetime,swapped,2025-01-24 10:49:26
+20084,tpep_pickup_datetime,swapped,2025-01-11 02:21:39
+20084,tpep_dropoff_datetime,swapped,2025-01-11 02:35:14
+2375,tpep_pickup_datetime,swapped,2025-01-11 22:07:12
+2375,tpep_dropoff_datetime,swapped,2025-01-11 22:30:08
+40027,tpep_pickup_datetime,swapped,2025-01-22 10:44:30
+40027,tpep_dropoff_datetime,swapped,2025-01-22 11:06:43
+610,tpep_pickup_datetime,swapped,2025-01-23 22:21:53
+610,tpep_dropoff_datetime,swapped,2025-01-23 22:27:19
+11493,tpep_pickup_datetime,swapped,2025-01-08 11:46:22
+11493,tpep_dropoff_datetime,swapped,2025-01-08 12:21:09
+1518,tpep_pickup_datetime,swapped,2025-01-13 11:05:11
+1518,tpep_dropoff_datetime,swapped,2025-01-13 11:13:03
+44613,tpep_pickup_datetime,swapped,2025-01-16 20:53:52
+44613,tpep_dropoff_datetime,swapped,2025-01-16 20:59:19
+621,tpep_pickup_datetime,swapped,2025-01-05 00:43:00
+621,tpep_dropoff_datetime,swapped,2025-01-05 00:52:07
+23492,tpep_pickup_datetime,swapped,2025-01-24 22:17:17
+23492,tpep_dropoff_datetime,swapped,2025-01-24 22:20:16
+38712,tpep_pickup_datetime,swapped,2025-01-27 21:11:57
+38712,tpep_dropoff_datetime,swapped,2025-01-27 21:24:04
+15268,tpep_pickup_datetime,swapped,2025-01-25 18:30:28
+15268,tpep_dropoff_datetime,swapped,2025-01-25 18:34:01
+36527,tpep_pickup_datetime,swapped,2025-01-06 11:13:18
+36527,tpep_dropoff_datetime,swapped,2025-01-06 11:22:44
+34894,tpep_pickup_datetime,swapped,2025-01-16 09:20:49
+34894,tpep_dropoff_datetime,swapped,2025-01-16 09:41:17
+4384,tpep_pickup_datetime,swapped,2025-01-10 18:48:41
+4384,tpep_dropoff_datetime,swapped,2025-01-10 19:00:55
+49374,tpep_pickup_datetime,swapped,2025-01-10 15:14:38
+49374,tpep_dropoff_datetime,swapped,2025-01-10 15:21:20
+26960,tpep_pickup_datetime,swapped,2025-01-18 01:09:50
+26960,tpep_dropoff_datetime,swapped,2025-01-18 01:25:37
+42452,tpep_pickup_datetime,swapped,2025-01-14 20:30:55
+42452,tpep_dropoff_datetime,swapped,2025-01-14 20:35:51
+19466,tpep_pickup_datetime,swapped,2025-01-17 11:19:24
+19466,tpep_dropoff_datetime,swapped,2025-01-17 11:39:31
+4116,tpep_pickup_datetime,swapped,2025-01-25 23:18:04
+4116,tpep_dropoff_datetime,swapped,2025-01-25 23:22:26
+17118,tpep_pickup_datetime,swapped,2025-01-17 09:07:00
+17118,tpep_dropoff_datetime,swapped,2025-01-17 09:12:38
+5842,tpep_pickup_datetime,swapped,2025-01-15 21:29:20
+5842,tpep_dropoff_datetime,swapped,2025-01-15 21:58:24
+20538,tpep_pickup_datetime,swapped,2025-01-06 17:44:13
+20538,tpep_dropoff_datetime,swapped,2025-01-06 18:02:05
+30865,tpep_pickup_datetime,swapped,2025-01-18 16:45:49
+30865,tpep_dropoff_datetime,swapped,2025-01-18 17:01:57
+15184,tpep_pickup_datetime,swapped,2025-01-03 12:15:27
+15184,tpep_dropoff_datetime,swapped,2025-01-03 12:19:15
+20694,tpep_pickup_datetime,swapped,2025-01-17 19:26:13
+20694,tpep_dropoff_datetime,swapped,2025-01-17 19:37:52
+44244,tpep_pickup_datetime,swapped,2025-01-14 23:25:19
+44244,tpep_dropoff_datetime,swapped,2025-01-14 23:27:02
+4863,tpep_pickup_datetime,swapped,2025-01-10 11:45:28
+4863,tpep_dropoff_datetime,swapped,2025-01-10 11:55:58
+35366,tpep_pickup_datetime,swapped,2025-01-18 17:37:51
+35366,tpep_dropoff_datetime,swapped,2025-01-18 17:42:34
+22115,tpep_pickup_datetime,swapped,2025-01-23 22:33:42
+22115,tpep_dropoff_datetime,swapped,2025-01-23 22:36:18
+23682,tpep_pickup_datetime,swapped,2025-01-04 00:09:47
+23682,tpep_dropoff_datetime,swapped,2025-01-04 00:17:29
+29945,tpep_pickup_datetime,swapped,2025-01-12 20:31:07
+29945,tpep_dropoff_datetime,swapped,2025-01-12 20:47:58
+31567,tpep_pickup_datetime,swapped,2025-01-11 12:17:16
+31567,tpep_dropoff_datetime,swapped,2025-01-11 12:21:57
+4740,tpep_pickup_datetime,swapped,2025-01-21 17:02:15
+4740,tpep_dropoff_datetime,swapped,2025-01-21 17:36:53
+11132,tpep_pickup_datetime,swapped,2025-01-31 18:24:00
+11132,tpep_dropoff_datetime,swapped,2025-01-31 18:36:29
+18600,tpep_pickup_datetime,swapped,2025-01-29 14:38:47
+18600,tpep_dropoff_datetime,swapped,2025-01-29 15:27:17
+11021,tpep_pickup_datetime,swapped,2025-01-31 12:57:10
+11021,tpep_dropoff_datetime,swapped,2025-01-31 13:20:32
+47594,tpep_pickup_datetime,swapped,2025-01-21 17:29:24
+47594,tpep_dropoff_datetime,swapped,2025-01-21 17:50:11
+6417,tpep_pickup_datetime,swapped,2025-01-08 14:55:20
+6417,tpep_dropoff_datetime,swapped,2025-01-08 15:37:42
+25567,tpep_pickup_datetime,swapped,2025-01-02 11:56:28
+25567,tpep_dropoff_datetime,swapped,2025-01-02 12:23:50
+9191,tpep_pickup_datetime,swapped,2025-01-08 20:00:11
+9191,tpep_dropoff_datetime,swapped,2025-01-08 20:08:35
+4639,tpep_pickup_datetime,swapped,2025-01-03 09:14:00
+4639,tpep_dropoff_datetime,swapped,2025-01-03 09:20:32
+40430,tpep_pickup_datetime,swapped,2025-01-01 13:20:00
+40430,tpep_dropoff_datetime,swapped,2025-01-01 13:29:00
+32114,tpep_pickup_datetime,swapped,2025-01-30 07:29:29
+32114,tpep_dropoff_datetime,swapped,2025-01-30 07:46:17
+12603,tpep_pickup_datetime,swapped,2025-01-02 15:40:55
+12603,tpep_dropoff_datetime,swapped,2025-01-02 16:03:52
+46408,tpep_pickup_datetime,swapped,2025-01-24 11:05:22
+46408,tpep_dropoff_datetime,swapped,2025-01-24 11:20:30
+10152,tpep_pickup_datetime,swapped,2025-01-19 12:46:07
+10152,tpep_dropoff_datetime,swapped,2025-01-19 12:50:36
+47302,tpep_pickup_datetime,swapped,2025-01-28 08:48:49
+47302,tpep_dropoff_datetime,swapped,2025-01-28 09:04:32
+39671,tpep_pickup_datetime,swapped,2025-01-20 20:39:59
+39671,tpep_dropoff_datetime,swapped,2025-01-20 20:46:10
+45634,tpep_pickup_datetime,swapped,2025-01-06 20:28:01
+45634,tpep_dropoff_datetime,swapped,2025-01-06 20:41:41
+46728,tpep_pickup_datetime,swapped,2025-01-27 13:39:48
+46728,tpep_dropoff_datetime,swapped,2025-01-27 13:53:40
+27878,tpep_pickup_datetime,swapped,2025-01-05 22:00:26
+27878,tpep_dropoff_datetime,swapped,2025-01-05 22:14:05
+25754,tpep_pickup_datetime,swapped,2025-01-13 17:34:05
+25754,tpep_dropoff_datetime,swapped,2025-01-13 17:52:26
+9214,tpep_pickup_datetime,swapped,2025-01-29 21:29:23
+9214,tpep_dropoff_datetime,swapped,2025-01-29 21:35:28
+26153,tpep_pickup_datetime,swapped,2025-01-16 19:07:08
+26153,tpep_dropoff_datetime,swapped,2025-01-16 19:21:30
+49471,tpep_pickup_datetime,swapped,2025-01-14 21:07:57
+49471,tpep_dropoff_datetime,swapped,2025-01-14 21:26:06
+40023,tpep_pickup_datetime,swapped,2025-01-21 07:01:22
+40023,tpep_dropoff_datetime,swapped,2025-01-21 07:11:33
+25228,tpep_pickup_datetime,swapped,2025-01-27 18:10:21
+25228,tpep_dropoff_datetime,swapped,2025-01-27 18:19:12
+17970,tpep_pickup_datetime,swapped,2025-01-30 16:37:59
+17970,tpep_dropoff_datetime,swapped,2025-01-30 16:50:03
+41830,tpep_pickup_datetime,swapped,2025-01-02 13:31:41
+41830,tpep_dropoff_datetime,swapped,2025-01-02 13:36:33
+15644,tpep_pickup_datetime,swapped,2025-01-23 23:01:53
+15644,tpep_dropoff_datetime,swapped,2025-01-23 23:23:42
+26480,tpep_pickup_datetime,swapped,2025-01-30 13:37:03
+26480,tpep_dropoff_datetime,swapped,2025-01-30 13:41:49
+49771,tpep_pickup_datetime,swapped,2025-01-12 14:01:38
+49771,tpep_dropoff_datetime,swapped,2025-01-12 14:13:30
+37052,tpep_pickup_datetime,swapped,2025-01-19 00:21:20
+37052,tpep_dropoff_datetime,swapped,2025-01-19 00:30:28
+40953,tpep_pickup_datetime,swapped,2025-01-07 18:44:31
+40953,tpep_dropoff_datetime,swapped,2025-01-07 18:51:49
+7474,tpep_pickup_datetime,swapped,2025-01-13 18:30:22
+7474,tpep_dropoff_datetime,swapped,2025-01-13 18:37:56
+21509,tpep_pickup_datetime,swapped,2025-01-09 20:31:23
+21509,tpep_dropoff_datetime,swapped,2025-01-09 20:40:13
+1686,tpep_pickup_datetime,swapped,2025-01-10 09:01:56
+1686,tpep_dropoff_datetime,swapped,2025-01-10 09:16:47
+11003,tpep_pickup_datetime,swapped,2025-01-31 20:24:05
+11003,tpep_dropoff_datetime,swapped,2025-01-31 20:42:33
+41120,tpep_pickup_datetime,swapped,2025-01-13 15:02:02
+41120,tpep_dropoff_datetime,swapped,2025-01-13 15:13:18
+47429,tpep_pickup_datetime,swapped,2025-01-26 14:36:32
+47429,tpep_dropoff_datetime,swapped,2025-01-26 14:50:36
+32149,tpep_pickup_datetime,swapped,2025-01-31 09:34:26
+32149,tpep_dropoff_datetime,swapped,2025-01-31 10:11:24
+14103,tpep_pickup_datetime,swapped,2025-01-01 23:36:54
+14103,tpep_dropoff_datetime,swapped,2025-01-01 23:45:01
+28125,tpep_pickup_datetime,swapped,2025-01-23 10:06:01
+28125,tpep_dropoff_datetime,swapped,2025-01-23 10:33:10
+27684,tpep_pickup_datetime,swapped,2025-01-18 03:16:00
+27684,tpep_dropoff_datetime,swapped,2025-01-18 03:17:56
+5986,tpep_pickup_datetime,swapped,2025-01-29 11:29:57
+5986,tpep_dropoff_datetime,swapped,2025-01-29 11:58:16
+46706,tpep_pickup_datetime,swapped,2025-01-24 14:32:13
+46706,tpep_dropoff_datetime,swapped,2025-01-24 14:46:46
+26533,tpep_pickup_datetime,swapped,2025-01-29 10:36:54
+26533,tpep_dropoff_datetime,swapped,2025-01-29 10:59:23
+46456,tpep_pickup_datetime,swapped,2025-01-01 14:20:33
+46456,tpep_dropoff_datetime,swapped,2025-01-01 14:23:31
+34060,tpep_pickup_datetime,swapped,2025-01-17 13:10:36
+34060,tpep_dropoff_datetime,swapped,2025-01-17 13:16:24
+30727,tpep_pickup_datetime,swapped,2025-01-31 09:37:08
+30727,tpep_dropoff_datetime,swapped,2025-01-31 09:44:49
+41766,tpep_pickup_datetime,swapped,2025-01-03 20:30:41
+41766,tpep_dropoff_datetime,swapped,2025-01-03 20:42:35
+44352,tpep_pickup_datetime,swapped,2025-01-14 18:40:06
+44352,tpep_dropoff_datetime,swapped,2025-01-14 19:00:12
+47114,tpep_pickup_datetime,swapped,2025-01-13 20:57:45
+47114,tpep_dropoff_datetime,swapped,2025-01-13 21:14:56
+24233,tpep_pickup_datetime,swapped,2025-01-19 09:23:39
+24233,tpep_dropoff_datetime,swapped,2025-01-19 09:31:57
+17416,tpep_pickup_datetime,swapped,2025-01-20 14:09:49
+17416,tpep_dropoff_datetime,swapped,2025-01-20 14:12:23
+42331,tpep_pickup_datetime,swapped,2025-01-15 10:47:25
+42331,tpep_dropoff_datetime,swapped,2025-01-15 10:59:33
+29794,tpep_pickup_datetime,swapped,2025-01-23 12:50:18
+29794,tpep_dropoff_datetime,swapped,2025-01-23 12:52:35
+19208,tpep_pickup_datetime,swapped,2025-01-16 16:16:56
+19208,tpep_dropoff_datetime,swapped,2025-01-16 16:38:51
+43623,tpep_pickup_datetime,swapped,2025-01-23 09:19:20
+43623,tpep_dropoff_datetime,swapped,2025-01-23 09:42:14
+31281,tpep_pickup_datetime,swapped,2025-01-01 17:10:54
+31281,tpep_dropoff_datetime,swapped,2025-01-01 17:17:04
+36339,tpep_pickup_datetime,swapped,2025-01-08 18:02:42
+36339,tpep_dropoff_datetime,swapped,2025-01-08 18:07:37
+28656,tpep_pickup_datetime,swapped,2025-01-28 19:46:52
+28656,tpep_dropoff_datetime,swapped,2025-01-28 19:50:53
+6078,tpep_pickup_datetime,swapped,2025-01-11 23:06:45
+6078,tpep_dropoff_datetime,swapped,2025-01-11 23:25:12
+47972,tpep_pickup_datetime,swapped,2025-01-31 22:09:34
+47972,tpep_dropoff_datetime,swapped,2025-01-31 22:18:02
+28235,tpep_pickup_datetime,swapped,2025-01-09 22:17:17
+28235,tpep_dropoff_datetime,swapped,2025-01-09 22:28:48
+49640,tpep_pickup_datetime,swapped,2025-01-31 19:04:00
+49640,tpep_dropoff_datetime,swapped,2025-01-31 19:18:00
+8584,tpep_pickup_datetime,swapped,2025-01-23 22:47:08
+8584,tpep_dropoff_datetime,swapped,2025-01-23 22:57:16
+19649,tpep_pickup_datetime,swapped,2025-01-03 20:01:29
+19649,tpep_dropoff_datetime,swapped,2025-01-03 20:15:20
+34069,tpep_pickup_datetime,swapped,2025-01-14 06:33:33
+34069,tpep_dropoff_datetime,swapped,2025-01-14 06:43:19
+5271,tpep_pickup_datetime,swapped,2025-01-13 19:47:57
+5271,tpep_dropoff_datetime,swapped,2025-01-13 20:19:36
+39477,tpep_pickup_datetime,swapped,2025-01-13 08:39:28
+39477,tpep_dropoff_datetime,swapped,2025-01-13 08:58:44
+10360,tpep_pickup_datetime,swapped,2025-01-06 17:49:09
+10360,tpep_dropoff_datetime,swapped,2025-01-06 18:01:10
+7619,tpep_pickup_datetime,swapped,2025-01-29 20:35:34
+7619,tpep_dropoff_datetime,swapped,2025-01-29 20:54:03
+48425,tpep_pickup_datetime,swapped,2025-01-18 04:56:28
+48425,tpep_dropoff_datetime,swapped,2025-01-18 05:11:27
+3282,tpep_pickup_datetime,swapped,2025-01-16 19:06:28
+3282,tpep_dropoff_datetime,swapped,2025-01-16 19:19:22
+34800,tpep_pickup_datetime,swapped,2025-01-25 15:58:28
+34800,tpep_dropoff_datetime,swapped,2025-01-25 16:11:26
+21540,tpep_pickup_datetime,swapped,2025-01-24 16:37:06
+21540,tpep_dropoff_datetime,swapped,2025-01-24 16:50:20
+29517,tpep_pickup_datetime,swapped,2025-01-18 23:58:22
+29517,tpep_dropoff_datetime,swapped,2025-01-19 00:11:44
+45319,tpep_pickup_datetime,swapped,2025-01-27 09:47:50
+45319,tpep_dropoff_datetime,swapped,2025-01-27 10:04:51
+21979,tpep_pickup_datetime,swapped,2025-01-19 11:17:41
+21979,tpep_dropoff_datetime,swapped,2025-01-19 11:56:24
+43374,tpep_pickup_datetime,swapped,2025-01-05 16:26:39
+43374,tpep_dropoff_datetime,swapped,2025-01-05 16:33:03
+40371,tpep_pickup_datetime,swapped,2025-01-08 12:36:20
+40371,tpep_dropoff_datetime,swapped,2025-01-08 12:46:25
+17582,tpep_pickup_datetime,swapped,2025-01-23 15:38:47
+17582,tpep_dropoff_datetime,swapped,2025-01-23 16:10:39
+40920,tpep_pickup_datetime,swapped,2025-01-27 21:12:57
+40920,tpep_dropoff_datetime,swapped,2025-01-27 21:28:56
+32695,tpep_pickup_datetime,swapped,2025-01-19 03:31:05
+32695,tpep_dropoff_datetime,swapped,2025-01-19 03:36:33
+6249,tpep_pickup_datetime,swapped,2025-01-22 10:32:22
+6249,tpep_dropoff_datetime,swapped,2025-01-22 10:42:09
+46067,tpep_pickup_datetime,swapped,2025-01-22 08:09:00
+46067,tpep_dropoff_datetime,swapped,2025-01-22 08:31:00
+27826,tpep_pickup_datetime,swapped,2025-01-30 09:39:19
+27826,tpep_dropoff_datetime,swapped,2025-01-30 09:54:09
+3967,tpep_pickup_datetime,swapped,2025-01-24 21:02:03
+3967,tpep_dropoff_datetime,swapped,2025-01-24 21:13:58
+20521,tpep_pickup_datetime,swapped,2025-01-03 10:05:39
+20521,tpep_dropoff_datetime,swapped,2025-01-03 10:11:20
+15305,tpep_pickup_datetime,swapped,2025-01-29 11:08:06
+15305,tpep_dropoff_datetime,swapped,2025-01-29 11:30:11
+48115,tpep_pickup_datetime,swapped,2025-01-08 20:47:12
+48115,tpep_dropoff_datetime,swapped,2025-01-08 20:58:37
+8867,tpep_pickup_datetime,swapped,2025-01-09 15:53:53
+8867,tpep_dropoff_datetime,swapped,2025-01-09 16:06:06
+15387,tpep_pickup_datetime,swapped,2025-01-15 17:30:22
+15387,tpep_dropoff_datetime,swapped,2025-01-15 17:42:57
+31379,tpep_pickup_datetime,swapped,2025-01-30 13:58:44
+31379,tpep_dropoff_datetime,swapped,2025-01-30 14:08:04
+4243,tpep_pickup_datetime,swapped,2025-01-31 11:07:09
+4243,tpep_dropoff_datetime,swapped,2025-01-31 11:17:15
+38621,tpep_pickup_datetime,swapped,2025-01-17 23:14:03
+38621,tpep_dropoff_datetime,swapped,2025-01-17 23:20:19
+44894,tpep_pickup_datetime,swapped,2025-01-08 17:06:43
+44894,tpep_dropoff_datetime,swapped,2025-01-08 17:15:41
+43364,tpep_pickup_datetime,swapped,2025-01-28 21:20:21
+43364,tpep_dropoff_datetime,swapped,2025-01-28 21:53:29
+45830,tpep_pickup_datetime,swapped,2025-01-22 08:42:22
+45830,tpep_dropoff_datetime,swapped,2025-01-22 08:59:20
+25153,tpep_pickup_datetime,swapped,2025-01-15 07:18:04
+25153,tpep_dropoff_datetime,swapped,2025-01-15 07:30:49
+12475,tpep_pickup_datetime,swapped,2025-01-27 17:16:30
+12475,tpep_dropoff_datetime,swapped,2025-01-27 17:21:23
+10282,tpep_pickup_datetime,swapped,2025-01-12 16:26:05
+10282,tpep_dropoff_datetime,swapped,2025-01-12 16:35:49
+1066,tpep_pickup_datetime,swapped,2025-01-09 09:41:17
+1066,tpep_dropoff_datetime,swapped,2025-01-09 10:29:14
+28660,tpep_pickup_datetime,swapped,2025-01-12 10:01:46
+28660,tpep_dropoff_datetime,swapped,2025-01-12 10:17:00
+34382,tpep_pickup_datetime,swapped,2025-01-23 13:26:57
+34382,tpep_dropoff_datetime,swapped,2025-01-23 13:38:06
+6390,tpep_pickup_datetime,swapped,2025-01-03 20:59:59
+6390,tpep_dropoff_datetime,swapped,2025-01-03 21:10:19
+13337,tpep_pickup_datetime,swapped,2025-01-31 00:05:43
+13337,tpep_dropoff_datetime,swapped,2025-01-31 00:12:14
+32287,tpep_pickup_datetime,swapped,2025-01-18 11:29:53
+32287,tpep_dropoff_datetime,swapped,2025-01-18 11:53:09
+17219,tpep_pickup_datetime,swapped,2025-01-12 17:45:20
+17219,tpep_dropoff_datetime,swapped,2025-01-12 17:58:32
+7452,tpep_pickup_datetime,swapped,2025-01-19 16:23:18
+7452,tpep_dropoff_datetime,swapped,2025-01-19 16:29:07
+40811,tpep_pickup_datetime,swapped,2025-01-08 22:13:33
+40811,tpep_dropoff_datetime,swapped,2025-01-08 22:23:42
+43110,tpep_pickup_datetime,swapped,2025-01-22 20:49:27
+43110,tpep_dropoff_datetime,swapped,2025-01-22 20:55:07
+24148,tpep_pickup_datetime,swapped,2025-01-24 14:53:31
+24148,tpep_dropoff_datetime,swapped,2025-01-24 15:01:36
+7034,tpep_pickup_datetime,swapped,2025-01-03 17:14:47
+7034,tpep_dropoff_datetime,swapped,2025-01-03 17:21:21
+31873,tpep_pickup_datetime,swapped,2025-01-31 16:49:53
+31873,tpep_dropoff_datetime,swapped,2025-01-31 17:03:41
+19492,tpep_pickup_datetime,swapped,2025-01-18 19:19:19
+19492,tpep_dropoff_datetime,swapped,2025-01-18 19:32:39
+19013,tpep_pickup_datetime,swapped,2025-01-26 12:29:56
+19013,tpep_dropoff_datetime,swapped,2025-01-26 12:51:45
+23849,tpep_pickup_datetime,swapped,2025-01-01 18:24:23
+23849,tpep_dropoff_datetime,swapped,2025-01-01 18:41:09
+46396,tpep_pickup_datetime,swapped,2025-01-22 14:19:59
+46396,tpep_dropoff_datetime,swapped,2025-01-22 14:33:58
+29837,tpep_pickup_datetime,swapped,2025-01-20 23:48:14
+29837,tpep_dropoff_datetime,swapped,2025-01-20 23:57:36
+4361,tpep_pickup_datetime,swapped,2025-01-19 11:37:21
+4361,tpep_dropoff_datetime,swapped,2025-01-19 11:42:24
+34586,tpep_pickup_datetime,swapped,2025-01-14 12:38:00
+34586,tpep_dropoff_datetime,swapped,2025-01-14 12:56:00
+18224,tpep_pickup_datetime,swapped,2025-01-24 19:18:25
+18224,tpep_dropoff_datetime,swapped,2025-01-24 19:30:30
+20036,tpep_pickup_datetime,swapped,2025-01-30 20:46:47
+20036,tpep_dropoff_datetime,swapped,2025-01-30 20:54:19
+28759,tpep_pickup_datetime,swapped,2025-01-19 11:00:33
+28759,tpep_dropoff_datetime,swapped,2025-01-19 11:07:03
+10713,tpep_pickup_datetime,swapped,2025-01-13 08:14:38
+10713,tpep_dropoff_datetime,swapped,2025-01-13 08:54:37
+37204,tpep_pickup_datetime,swapped,2025-01-11 10:35:41
+37204,tpep_dropoff_datetime,swapped,2025-01-11 10:44:08
+15940,tpep_pickup_datetime,swapped,2025-01-19 14:53:40
+15940,tpep_dropoff_datetime,swapped,2025-01-19 15:14:26
+48633,tpep_pickup_datetime,swapped,2025-01-04 14:18:08
+48633,tpep_dropoff_datetime,swapped,2025-01-04 14:29:20
+31802,tpep_pickup_datetime,swapped,2025-01-02 19:43:17
+31802,tpep_dropoff_datetime,swapped,2025-01-02 19:48:53
+42816,tpep_pickup_datetime,swapped,2025-01-08 13:41:46
+42816,tpep_dropoff_datetime,swapped,2025-01-08 13:57:04
+50000,__row__,duplicate,copy_of_row_2902
+50001,__row__,duplicate,copy_of_row_16723
+50002,__row__,duplicate,copy_of_row_33085
+50003,__row__,duplicate,copy_of_row_21355
+50004,__row__,duplicate,copy_of_row_18335
+50005,__row__,duplicate,copy_of_row_26675
+50006,__row__,duplicate,copy_of_row_19990
+50007,__row__,duplicate,copy_of_row_49004
+50008,__row__,duplicate,copy_of_row_30911
+50009,__row__,duplicate,copy_of_row_6243
+50010,__row__,duplicate,copy_of_row_30515
+50011,__row__,duplicate,copy_of_row_6139
+50012,__row__,duplicate,copy_of_row_21294
+50013,__row__,duplicate,copy_of_row_47377
+50014,__row__,duplicate,copy_of_row_15044
+50015,__row__,duplicate,copy_of_row_17775
+50016,__row__,duplicate,copy_of_row_26346
+50017,__row__,duplicate,copy_of_row_2473
+50018,__row__,duplicate,copy_of_row_18783
+50019,__row__,duplicate,copy_of_row_40151
+50020,__row__,duplicate,copy_of_row_10389
+50021,__row__,duplicate,copy_of_row_3484
+50022,__row__,duplicate,copy_of_row_27735
+50023,__row__,duplicate,copy_of_row_14792
+50024,__row__,duplicate,copy_of_row_39495
+50025,__row__,duplicate,copy_of_row_22634
+50026,__row__,duplicate,copy_of_row_36433
+50027,__row__,duplicate,copy_of_row_47232
+50028,__row__,duplicate,copy_of_row_36163
+50029,__row__,duplicate,copy_of_row_30434
+50030,__row__,duplicate,copy_of_row_9853
+50031,__row__,duplicate,copy_of_row_9321
+50032,__row__,duplicate,copy_of_row_29640
+50033,__row__,duplicate,copy_of_row_15204
+50034,__row__,duplicate,copy_of_row_48196
+50035,__row__,duplicate,copy_of_row_6122
+50036,__row__,duplicate,copy_of_row_30027
+50037,__row__,duplicate,copy_of_row_44853
+50038,__row__,duplicate,copy_of_row_22057
+50039,__row__,duplicate,copy_of_row_17114
+50040,__row__,duplicate,copy_of_row_24092
+50041,__row__,duplicate,copy_of_row_39728
+50042,__row__,duplicate,copy_of_row_32816
+50043,__row__,duplicate,copy_of_row_41642
+50044,__row__,duplicate,copy_of_row_43266
+50045,__row__,duplicate,copy_of_row_41889
+50046,__row__,duplicate,copy_of_row_15865
+50047,__row__,duplicate,copy_of_row_33806
+50048,__row__,duplicate,copy_of_row_18514
+50049,__row__,duplicate,copy_of_row_31412
+50050,__row__,duplicate,copy_of_row_43760
+50051,__row__,duplicate,copy_of_row_39699
+50052,__row__,duplicate,copy_of_row_49021
+50053,__row__,duplicate,copy_of_row_7253
+50054,__row__,duplicate,copy_of_row_2055
+50055,__row__,duplicate,copy_of_row_24316
+50056,__row__,duplicate,copy_of_row_13392
+50057,__row__,duplicate,copy_of_row_18848
+50058,__row__,duplicate,copy_of_row_21570
+50059,__row__,duplicate,copy_of_row_28779
+50060,__row__,duplicate,copy_of_row_35358
+50061,__row__,duplicate,copy_of_row_41060
+50062,__row__,duplicate,copy_of_row_49242
+50063,__row__,duplicate,copy_of_row_6910
+50064,__row__,duplicate,copy_of_row_44422
+50065,__row__,duplicate,copy_of_row_36586
+50066,__row__,duplicate,copy_of_row_4369
+50067,__row__,duplicate,copy_of_row_28108
+50068,__row__,duplicate,copy_of_row_43787
+50069,__row__,duplicate,copy_of_row_28345
+50070,__row__,duplicate,copy_of_row_7008
+50071,__row__,duplicate,copy_of_row_42773
+50072,__row__,duplicate,copy_of_row_29162
+50073,__row__,duplicate,copy_of_row_2152
+50074,__row__,duplicate,copy_of_row_46814
+50075,__row__,duplicate,copy_of_row_22794
+50076,__row__,duplicate,copy_of_row_5760
+50077,__row__,duplicate,copy_of_row_16389
+50078,__row__,duplicate,copy_of_row_38241
+50079,__row__,duplicate,copy_of_row_32966
+50080,__row__,duplicate,copy_of_row_44042
+50081,__row__,duplicate,copy_of_row_20193
+50082,__row__,duplicate,copy_of_row_32329
+50083,__row__,duplicate,copy_of_row_46761
+50084,__row__,duplicate,copy_of_row_41458
+50085,__row__,duplicate,copy_of_row_23758
+50086,__row__,duplicate,copy_of_row_1679
+50087,__row__,duplicate,copy_of_row_39942
+50088,__row__,duplicate,copy_of_row_30575
+50089,__row__,duplicate,copy_of_row_37315
+50090,__row__,duplicate,copy_of_row_48523
+50091,__row__,duplicate,copy_of_row_34719
+50092,__row__,duplicate,copy_of_row_136
+50093,__row__,duplicate,copy_of_row_9150
+50094,__row__,duplicate,copy_of_row_16379
+50095,__row__,duplicate,copy_of_row_20835
+50096,__row__,duplicate,copy_of_row_1122
+50097,__row__,duplicate,copy_of_row_35587
+50098,__row__,duplicate,copy_of_row_7484
+50099,__row__,duplicate,copy_of_row_45184
+50100,__row__,duplicate,copy_of_row_16624
+50101,__row__,duplicate,copy_of_row_8611
+50102,__row__,duplicate,copy_of_row_45750
+50103,__row__,duplicate,copy_of_row_25781
+50104,__row__,duplicate,copy_of_row_18849
+50105,__row__,duplicate,copy_of_row_44605
+50106,__row__,duplicate,copy_of_row_26884
+50107,__row__,duplicate,copy_of_row_12199
+50108,__row__,duplicate,copy_of_row_19779
+50109,__row__,duplicate,copy_of_row_7445
+50110,__row__,duplicate,copy_of_row_19088
+50111,__row__,duplicate,copy_of_row_1288
+50112,__row__,duplicate,copy_of_row_44523
+50113,__row__,duplicate,copy_of_row_11996
+50114,__row__,duplicate,copy_of_row_32863
+50115,__row__,duplicate,copy_of_row_4240
+50116,__row__,duplicate,copy_of_row_44543
+50117,__row__,duplicate,copy_of_row_12537
+50118,__row__,duplicate,copy_of_row_14875
+50119,__row__,duplicate,copy_of_row_31969
+50120,__row__,duplicate,copy_of_row_43782
+50121,__row__,duplicate,copy_of_row_47592
+50122,__row__,duplicate,copy_of_row_7516
+50123,__row__,duplicate,copy_of_row_41281
+50124,__row__,duplicate,copy_of_row_23371
+50125,__row__,duplicate,copy_of_row_46433
+50126,__row__,duplicate,copy_of_row_25932
+50127,__row__,duplicate,copy_of_row_27285
+50128,__row__,duplicate,copy_of_row_46393
+50129,__row__,duplicate,copy_of_row_22208
+50130,__row__,duplicate,copy_of_row_11744
+50131,__row__,duplicate,copy_of_row_22210
+50132,__row__,duplicate,copy_of_row_44319
+50133,__row__,duplicate,copy_of_row_18323
+50134,__row__,duplicate,copy_of_row_48031
+50135,__row__,duplicate,copy_of_row_42040
+50136,__row__,duplicate,copy_of_row_4509
+50137,__row__,duplicate,copy_of_row_1607
+50138,__row__,duplicate,copy_of_row_34085
+50139,__row__,duplicate,copy_of_row_12656
+50140,__row__,duplicate,copy_of_row_4957
+50141,__row__,duplicate,copy_of_row_22133
+50142,__row__,duplicate,copy_of_row_44474
+50143,__row__,duplicate,copy_of_row_9655
+50144,__row__,duplicate,copy_of_row_14798
+50145,__row__,duplicate,copy_of_row_35573
+50146,__row__,duplicate,copy_of_row_34435
+50147,__row__,duplicate,copy_of_row_6731
+50148,__row__,duplicate,copy_of_row_25861
+50149,__row__,duplicate,copy_of_row_22647
+50150,__row__,duplicate,copy_of_row_46807
+50151,__row__,duplicate,copy_of_row_10467
+50152,__row__,duplicate,copy_of_row_46208
+50153,__row__,duplicate,copy_of_row_25234
+50154,__row__,duplicate,copy_of_row_25418
+50155,__row__,duplicate,copy_of_row_18458
+50156,__row__,duplicate,copy_of_row_9810
+50157,__row__,duplicate,copy_of_row_19251
+50158,__row__,duplicate,copy_of_row_32243
+50159,__row__,duplicate,copy_of_row_37661
+50160,__row__,duplicate,copy_of_row_46507
+50161,__row__,duplicate,copy_of_row_48765
+50162,__row__,duplicate,copy_of_row_42664
+50163,__row__,duplicate,copy_of_row_45875
+50164,__row__,duplicate,copy_of_row_12052
+50165,__row__,duplicate,copy_of_row_43090
+50166,__row__,duplicate,copy_of_row_47818
+50167,__row__,duplicate,copy_of_row_30084
+50168,__row__,duplicate,copy_of_row_49500
+50169,__row__,duplicate,copy_of_row_17560
+50170,__row__,duplicate,copy_of_row_23281
+50171,__row__,duplicate,copy_of_row_41566
+50172,__row__,duplicate,copy_of_row_7825
+50173,__row__,duplicate,copy_of_row_41174
+50174,__row__,duplicate,copy_of_row_28106
+50175,__row__,duplicate,copy_of_row_31306
+50176,__row__,duplicate,copy_of_row_5647
+50177,__row__,duplicate,copy_of_row_23046
+50178,__row__,duplicate,copy_of_row_23640
+50179,__row__,duplicate,copy_of_row_16890
+50180,__row__,duplicate,copy_of_row_34062
+50181,__row__,duplicate,copy_of_row_30532
+50182,__row__,duplicate,copy_of_row_13123
+50183,__row__,duplicate,copy_of_row_27523
+50184,__row__,duplicate,copy_of_row_32092
+50185,__row__,duplicate,copy_of_row_23039
+50186,__row__,duplicate,copy_of_row_11860
+50187,__row__,duplicate,copy_of_row_19971
+50188,__row__,duplicate,copy_of_row_41575
+50189,__row__,duplicate,copy_of_row_1500
+50190,__row__,duplicate,copy_of_row_13565
+50191,__row__,duplicate,copy_of_row_35815
+50192,__row__,duplicate,copy_of_row_19499
+50193,__row__,duplicate,copy_of_row_32474
+50194,__row__,duplicate,copy_of_row_33500
+50195,__row__,duplicate,copy_of_row_20051
+50196,__row__,duplicate,copy_of_row_43145
+50197,__row__,duplicate,copy_of_row_2487
+50198,__row__,duplicate,copy_of_row_8786
+50199,__row__,duplicate,copy_of_row_14186
+50200,__row__,duplicate,copy_of_row_18605
+50201,__row__,duplicate,copy_of_row_5575
+50202,__row__,duplicate,copy_of_row_37664
+50203,__row__,duplicate,copy_of_row_28090
+50204,__row__,duplicate,copy_of_row_14534
+50205,__row__,duplicate,copy_of_row_16249
+50206,__row__,duplicate,copy_of_row_9911
+50207,__row__,duplicate,copy_of_row_5950
+50208,__row__,duplicate,copy_of_row_22381
+50209,__row__,duplicate,copy_of_row_7680
+50210,__row__,duplicate,copy_of_row_19234
+50211,__row__,duplicate,copy_of_row_9619
+50212,__row__,duplicate,copy_of_row_12415
+50213,__row__,duplicate,copy_of_row_28063
+50214,__row__,duplicate,copy_of_row_15242
+50215,__row__,duplicate,copy_of_row_3390
+50216,__row__,duplicate,copy_of_row_12619
+50217,__row__,duplicate,copy_of_row_19667
+50218,__row__,duplicate,copy_of_row_30591
+50219,__row__,duplicate,copy_of_row_42015
+50220,__row__,duplicate,copy_of_row_12206
+50221,__row__,duplicate,copy_of_row_14
+50222,__row__,duplicate,copy_of_row_4444
+50223,__row__,duplicate,copy_of_row_43264
+50224,__row__,duplicate,copy_of_row_1731
+50225,__row__,duplicate,copy_of_row_31511
+50226,__row__,duplicate,copy_of_row_23960
+50227,__row__,duplicate,copy_of_row_33691
+50228,__row__,duplicate,copy_of_row_18275
+50229,__row__,duplicate,copy_of_row_9181
+50230,__row__,duplicate,copy_of_row_35092
+50231,__row__,duplicate,copy_of_row_45565
+50232,__row__,duplicate,copy_of_row_1568
+50233,__row__,duplicate,copy_of_row_15725
+50234,__row__,duplicate,copy_of_row_24702
+50235,__row__,duplicate,copy_of_row_15577
+50236,__row__,duplicate,copy_of_row_16397
+50237,__row__,duplicate,copy_of_row_154
+50238,__row__,duplicate,copy_of_row_31976
+50239,__row__,duplicate,copy_of_row_26538
+50240,__row__,duplicate,copy_of_row_33221
+50241,__row__,duplicate,copy_of_row_30900
+50242,__row__,duplicate,copy_of_row_18214
+50243,__row__,duplicate,copy_of_row_854
+50244,__row__,duplicate,copy_of_row_45130
+50245,__row__,duplicate,copy_of_row_14089
+50246,__row__,duplicate,copy_of_row_22691
+50247,__row__,duplicate,copy_of_row_33102
+50248,__row__,duplicate,copy_of_row_24875
+50249,__row__,duplicate,copy_of_row_17014
+50250,__row__,duplicate,copy_of_row_27736
+50251,__row__,duplicate,copy_of_row_17816
+50252,__row__,duplicate,copy_of_row_46402
+50253,__row__,duplicate,copy_of_row_8484
+50254,__row__,duplicate,copy_of_row_49103
+50255,__row__,duplicate,copy_of_row_8147
+50256,__row__,duplicate,copy_of_row_47951
+50257,__row__,duplicate,copy_of_row_49694
+50258,__row__,duplicate,copy_of_row_46926
+50259,__row__,duplicate,copy_of_row_32505
+50260,__row__,duplicate,copy_of_row_5245
+50261,__row__,duplicate,copy_of_row_30085
+50262,__row__,duplicate,copy_of_row_49933
+50263,__row__,duplicate,copy_of_row_20834
+50264,__row__,duplicate,copy_of_row_37007
+50265,__row__,duplicate,copy_of_row_6442
+50266,__row__,duplicate,copy_of_row_40918
+50267,__row__,duplicate,copy_of_row_36476
+50268,__row__,duplicate,copy_of_row_47117
+50269,__row__,duplicate,copy_of_row_37570
+50270,__row__,duplicate,copy_of_row_40276
+50271,__row__,duplicate,copy_of_row_30393
+50272,__row__,duplicate,copy_of_row_35349
+50273,__row__,duplicate,copy_of_row_620
+50274,__row__,duplicate,copy_of_row_3101
+50275,__row__,duplicate,copy_of_row_28102
+50276,__row__,duplicate,copy_of_row_14816
+50277,__row__,duplicate,copy_of_row_5330
+50278,__row__,duplicate,copy_of_row_42678
+50279,__row__,duplicate,copy_of_row_33275
+50280,__row__,duplicate,copy_of_row_1022
+50281,__row__,duplicate,copy_of_row_47283
+50282,__row__,duplicate,copy_of_row_41080
+50283,__row__,duplicate,copy_of_row_20700
+50284,__row__,duplicate,copy_of_row_48871
+50285,__row__,duplicate,copy_of_row_8316
+50286,__row__,duplicate,copy_of_row_20783
+50287,__row__,duplicate,copy_of_row_19253
+50288,__row__,duplicate,copy_of_row_28121
+50289,__row__,duplicate,copy_of_row_42641
+50290,__row__,duplicate,copy_of_row_21672
+50291,__row__,duplicate,copy_of_row_15762
+50292,__row__,duplicate,copy_of_row_16717
+50293,__row__,duplicate,copy_of_row_39059
+50294,__row__,duplicate,copy_of_row_29132
+50295,__row__,duplicate,copy_of_row_1052
+50296,__row__,duplicate,copy_of_row_29092
+50297,__row__,duplicate,copy_of_row_19513
+50298,__row__,duplicate,copy_of_row_6356
+50299,__row__,duplicate,copy_of_row_36419
+50300,__row__,duplicate,copy_of_row_32001
+50301,__row__,duplicate,copy_of_row_28221
+50302,__row__,duplicate,copy_of_row_29069
+50303,__row__,duplicate,copy_of_row_24635
+50304,__row__,duplicate,copy_of_row_30213
+50305,__row__,duplicate,copy_of_row_45361
+50306,__row__,duplicate,copy_of_row_40841
+50307,__row__,duplicate,copy_of_row_36877
+50308,__row__,duplicate,copy_of_row_31040
+50309,__row__,duplicate,copy_of_row_33061
+50310,__row__,duplicate,copy_of_row_26851
+50311,__row__,duplicate,copy_of_row_35238
+50312,__row__,duplicate,copy_of_row_24012
+50313,__row__,duplicate,copy_of_row_27628
+50314,__row__,duplicate,copy_of_row_6093
+50315,__row__,duplicate,copy_of_row_832
+50316,__row__,duplicate,copy_of_row_18105
+50317,__row__,duplicate,copy_of_row_42561
+50318,__row__,duplicate,copy_of_row_46771
+50319,__row__,duplicate,copy_of_row_8497
+50320,__row__,duplicate,copy_of_row_1408
+50321,__row__,duplicate,copy_of_row_2867
+50322,__row__,duplicate,copy_of_row_47053
+50323,__row__,duplicate,copy_of_row_3210
+50324,__row__,duplicate,copy_of_row_6975
+50325,__row__,duplicate,copy_of_row_19216
+50326,__row__,duplicate,copy_of_row_16542
+50327,__row__,duplicate,copy_of_row_8373
+50328,__row__,duplicate,copy_of_row_12962
+50329,__row__,duplicate,copy_of_row_12543
+50330,__row__,duplicate,copy_of_row_41008
+50331,__row__,duplicate,copy_of_row_33113
+50332,__row__,duplicate,copy_of_row_24943
+50333,__row__,duplicate,copy_of_row_41996
+50334,__row__,duplicate,copy_of_row_42978
+50335,__row__,duplicate,copy_of_row_22682
+50336,__row__,duplicate,copy_of_row_49024
+50337,__row__,duplicate,copy_of_row_36172
+50338,__row__,duplicate,copy_of_row_44059
+50339,__row__,duplicate,copy_of_row_586
+50340,__row__,duplicate,copy_of_row_39450
+50341,__row__,duplicate,copy_of_row_42231
+50342,__row__,duplicate,copy_of_row_20196
+50343,__row__,duplicate,copy_of_row_10617
+50344,__row__,duplicate,copy_of_row_20779
+50345,__row__,duplicate,copy_of_row_37468
+50346,__row__,duplicate,copy_of_row_15562
+50347,__row__,duplicate,copy_of_row_32679
+50348,__row__,duplicate,copy_of_row_42539
+50349,__row__,duplicate,copy_of_row_48624
+50350,__row__,duplicate,copy_of_row_40729
+50351,__row__,duplicate,copy_of_row_19259
+50352,__row__,duplicate,copy_of_row_27811
+50353,__row__,duplicate,copy_of_row_46703
+50354,__row__,duplicate,copy_of_row_48241
+50355,__row__,duplicate,copy_of_row_27160
+50356,__row__,duplicate,copy_of_row_984
+50357,__row__,duplicate,copy_of_row_38811
+50358,__row__,duplicate,copy_of_row_17517
+50359,__row__,duplicate,copy_of_row_30781
+50360,__row__,duplicate,copy_of_row_10356
+50361,__row__,duplicate,copy_of_row_36707
+50362,__row__,duplicate,copy_of_row_14961
+50363,__row__,duplicate,copy_of_row_21508
+50364,__row__,duplicate,copy_of_row_19767
+50365,__row__,duplicate,copy_of_row_8847
+50366,__row__,duplicate,copy_of_row_1153
+50367,__row__,duplicate,copy_of_row_20334
+50368,__row__,duplicate,copy_of_row_4000
+50369,__row__,duplicate,copy_of_row_46702
+50370,__row__,duplicate,copy_of_row_26440
+50371,__row__,duplicate,copy_of_row_14790
+50372,__row__,duplicate,copy_of_row_17776
+50373,__row__,duplicate,copy_of_row_22290
+50374,__row__,duplicate,copy_of_row_11260
+50375,__row__,duplicate,copy_of_row_11910
+50376,__row__,duplicate,copy_of_row_16429
+50377,__row__,duplicate,copy_of_row_9136
+50378,__row__,duplicate,copy_of_row_25036
+50379,__row__,duplicate,copy_of_row_36238
+50380,__row__,duplicate,copy_of_row_40087
+50381,__row__,duplicate,copy_of_row_43628
+50382,__row__,duplicate,copy_of_row_32107
+50383,__row__,duplicate,copy_of_row_22419
+50384,__row__,duplicate,copy_of_row_40891
+50385,__row__,duplicate,copy_of_row_32932
+50386,__row__,duplicate,copy_of_row_40155
+50387,__row__,duplicate,copy_of_row_5561
+50388,__row__,duplicate,copy_of_row_41324
+50389,__row__,duplicate,copy_of_row_17801
+50390,__row__,duplicate,copy_of_row_659
+50391,__row__,duplicate,copy_of_row_23602
+50392,__row__,duplicate,copy_of_row_36207
+50393,__row__,duplicate,copy_of_row_19078
+50394,__row__,duplicate,copy_of_row_46972
+50395,__row__,duplicate,copy_of_row_3867
+50396,__row__,duplicate,copy_of_row_30965
+50397,__row__,duplicate,copy_of_row_4418
+50398,__row__,duplicate,copy_of_row_45023
+50399,__row__,duplicate,copy_of_row_17559
+50400,__row__,duplicate,copy_of_row_16544
+50401,__row__,duplicate,copy_of_row_17036
+50402,__row__,duplicate,copy_of_row_32504
+50403,__row__,duplicate,copy_of_row_14514
+50404,__row__,duplicate,copy_of_row_20644
+50405,__row__,duplicate,copy_of_row_35088
+50406,__row__,duplicate,copy_of_row_8288
+50407,__row__,duplicate,copy_of_row_1363
+50408,__row__,duplicate,copy_of_row_14031
+50409,__row__,duplicate,copy_of_row_8064
+50410,__row__,duplicate,copy_of_row_27444
+50411,__row__,duplicate,copy_of_row_5591
+50412,__row__,duplicate,copy_of_row_42965
+50413,__row__,duplicate,copy_of_row_41718
+50414,__row__,duplicate,copy_of_row_34939
+50415,__row__,duplicate,copy_of_row_15422
+50416,__row__,duplicate,copy_of_row_9702
+50417,__row__,duplicate,copy_of_row_21193
+50418,__row__,duplicate,copy_of_row_16378
+50419,__row__,duplicate,copy_of_row_11724
+50420,__row__,duplicate,copy_of_row_20852
+50421,__row__,duplicate,copy_of_row_3135
+50422,__row__,duplicate,copy_of_row_20080
+50423,__row__,duplicate,copy_of_row_10428
+50424,__row__,duplicate,copy_of_row_8130
+50425,__row__,duplicate,copy_of_row_27273
+50426,__row__,duplicate,copy_of_row_6721
+50427,__row__,duplicate,copy_of_row_16835
+50428,__row__,duplicate,copy_of_row_33751
+50429,__row__,duplicate,copy_of_row_719
+50430,__row__,duplicate,copy_of_row_24949
+50431,__row__,duplicate,copy_of_row_39778
+50432,__row__,duplicate,copy_of_row_31056
+50433,__row__,duplicate,copy_of_row_13226
+50434,__row__,duplicate,copy_of_row_17667
+50435,__row__,duplicate,copy_of_row_1326
+50436,__row__,duplicate,copy_of_row_9081
+50437,__row__,duplicate,copy_of_row_39594
+50438,__row__,duplicate,copy_of_row_39531
+50439,__row__,duplicate,copy_of_row_34284
+50440,__row__,duplicate,copy_of_row_28652
+50441,__row__,duplicate,copy_of_row_36600
+50442,__row__,duplicate,copy_of_row_41061
+50443,__row__,duplicate,copy_of_row_5025
+50444,__row__,duplicate,copy_of_row_33470
+50445,__row__,duplicate,copy_of_row_41056
+50446,__row__,duplicate,copy_of_row_1084
+50447,__row__,duplicate,copy_of_row_21040
+50448,__row__,duplicate,copy_of_row_7432
+50449,__row__,duplicate,copy_of_row_24937
+50450,__row__,duplicate,copy_of_row_5650
+50451,__row__,duplicate,copy_of_row_38771
+50452,__row__,duplicate,copy_of_row_30310
+50453,__row__,duplicate,copy_of_row_48128
+50454,__row__,duplicate,copy_of_row_39220
+50455,__row__,duplicate,copy_of_row_27457
+50456,__row__,duplicate,copy_of_row_1140
+50457,__row__,duplicate,copy_of_row_23629
+50458,__row__,duplicate,copy_of_row_34191
+50459,__row__,duplicate,copy_of_row_32227
+50460,__row__,duplicate,copy_of_row_29624
+50461,__row__,duplicate,copy_of_row_16373
+50462,__row__,duplicate,copy_of_row_21938
+50463,__row__,duplicate,copy_of_row_33194
+50464,__row__,duplicate,copy_of_row_23928
+50465,__row__,duplicate,copy_of_row_13066
+50466,__row__,duplicate,copy_of_row_38789
+50467,__row__,duplicate,copy_of_row_33056
+50468,__row__,duplicate,copy_of_row_43609
+50469,__row__,duplicate,copy_of_row_19035
+50470,__row__,duplicate,copy_of_row_18777
+50471,__row__,duplicate,copy_of_row_6328
+50472,__row__,duplicate,copy_of_row_12778
+50473,__row__,duplicate,copy_of_row_25459
+50474,__row__,duplicate,copy_of_row_44645
+50475,__row__,duplicate,copy_of_row_9491
+50476,__row__,duplicate,copy_of_row_16551
+50477,__row__,duplicate,copy_of_row_36125
+50478,__row__,duplicate,copy_of_row_10299
+50479,__row__,duplicate,copy_of_row_48030
+50480,__row__,duplicate,copy_of_row_44204
+50481,__row__,duplicate,copy_of_row_27913
+50482,__row__,duplicate,copy_of_row_29632
+50483,__row__,duplicate,copy_of_row_15572
+50484,__row__,duplicate,copy_of_row_26980
+50485,__row__,duplicate,copy_of_row_40858
+50486,__row__,duplicate,copy_of_row_20040
+50487,__row__,duplicate,copy_of_row_32864
+50488,__row__,duplicate,copy_of_row_43184
+50489,__row__,duplicate,copy_of_row_46149
+50490,__row__,duplicate,copy_of_row_28877
+50491,__row__,duplicate,copy_of_row_26237
+50492,__row__,duplicate,copy_of_row_14891
+50493,__row__,duplicate,copy_of_row_27644
+50494,__row__,duplicate,copy_of_row_43049
+50495,__row__,duplicate,copy_of_row_17947
+50496,__row__,duplicate,copy_of_row_6199
+50497,__row__,duplicate,copy_of_row_26727
+50498,__row__,duplicate,copy_of_row_23310
+50499,__row__,duplicate,copy_of_row_12826
+50500,__row__,duplicate,copy_of_row_3682
+50501,__row__,duplicate,copy_of_row_5606
+50502,__row__,duplicate,copy_of_row_29211
+50503,__row__,duplicate,copy_of_row_1215
+50504,__row__,duplicate,copy_of_row_47507
+50505,__row__,duplicate,copy_of_row_37151
+50506,__row__,duplicate,copy_of_row_29689
+50507,__row__,duplicate,copy_of_row_48657
+50508,__row__,duplicate,copy_of_row_26175
+50509,__row__,duplicate,copy_of_row_20021
+50510,__row__,duplicate,copy_of_row_28289
+50511,__row__,duplicate,copy_of_row_33736
+50512,__row__,duplicate,copy_of_row_35619
+50513,__row__,duplicate,copy_of_row_32452
+50514,__row__,duplicate,copy_of_row_36349
+50515,__row__,duplicate,copy_of_row_7849
+50516,__row__,duplicate,copy_of_row_21184
+50517,__row__,duplicate,copy_of_row_5207
+50518,__row__,duplicate,copy_of_row_30765
+50519,__row__,duplicate,copy_of_row_21675
+50520,__row__,duplicate,copy_of_row_27388
+50521,__row__,duplicate,copy_of_row_5007
+50522,__row__,duplicate,copy_of_row_22177
+50523,__row__,duplicate,copy_of_row_31147
+50524,__row__,duplicate,copy_of_row_11439
+50525,__row__,duplicate,copy_of_row_20178
+50526,__row__,duplicate,copy_of_row_17529
+50527,__row__,duplicate,copy_of_row_34519
+50528,__row__,duplicate,copy_of_row_19306
+50529,__row__,duplicate,copy_of_row_39213
+50530,__row__,duplicate,copy_of_row_48972
+50531,__row__,duplicate,copy_of_row_19642
+50532,__row__,duplicate,copy_of_row_44233
+50533,__row__,duplicate,copy_of_row_40090
+50534,__row__,duplicate,copy_of_row_40425
+50535,__row__,duplicate,copy_of_row_25524
+50536,__row__,duplicate,copy_of_row_4128
+50537,__row__,duplicate,copy_of_row_21738
+50538,__row__,duplicate,copy_of_row_47702
+50539,__row__,duplicate,copy_of_row_11502
+50540,__row__,duplicate,copy_of_row_17641
+50541,__row__,duplicate,copy_of_row_41271
+50542,__row__,duplicate,copy_of_row_47396
+50543,__row__,duplicate,copy_of_row_10204
+50544,__row__,duplicate,copy_of_row_5613
+50545,__row__,duplicate,copy_of_row_35846
+50546,__row__,duplicate,copy_of_row_39615
+50547,__row__,duplicate,copy_of_row_19974
+50548,__row__,duplicate,copy_of_row_48610
+50549,__row__,duplicate,copy_of_row_13533
+50550,__row__,duplicate,copy_of_row_1667
+50551,__row__,duplicate,copy_of_row_4341
+50552,__row__,duplicate,copy_of_row_34580
+50553,__row__,duplicate,copy_of_row_6208
+50554,__row__,duplicate,copy_of_row_12598
+50555,__row__,duplicate,copy_of_row_17885
+50556,__row__,duplicate,copy_of_row_30177
+50557,__row__,duplicate,copy_of_row_2263
+50558,__row__,duplicate,copy_of_row_6914
+50559,__row__,duplicate,copy_of_row_19418
+50560,__row__,duplicate,copy_of_row_19138
+50561,__row__,duplicate,copy_of_row_18856
+50562,__row__,duplicate,copy_of_row_18210
+50563,__row__,duplicate,copy_of_row_19453
+50564,__row__,duplicate,copy_of_row_21365
+50565,__row__,duplicate,copy_of_row_48831
+50566,__row__,duplicate,copy_of_row_37984
+50567,__row__,duplicate,copy_of_row_18511
+50568,__row__,duplicate,copy_of_row_5607
+50569,__row__,duplicate,copy_of_row_3543
+50570,__row__,duplicate,copy_of_row_28230
+50571,__row__,duplicate,copy_of_row_16434
+50572,__row__,duplicate,copy_of_row_3985
+50573,__row__,duplicate,copy_of_row_18982
+50574,__row__,duplicate,copy_of_row_4096
+50575,__row__,duplicate,copy_of_row_44418
+50576,__row__,duplicate,copy_of_row_33055
+50577,__row__,duplicate,copy_of_row_5421
+50578,__row__,duplicate,copy_of_row_22043
+50579,__row__,duplicate,copy_of_row_39160
+50580,__row__,duplicate,copy_of_row_49821
+50581,__row__,duplicate,copy_of_row_47775
+50582,__row__,duplicate,copy_of_row_35462
+50583,__row__,duplicate,copy_of_row_13291
+50584,__row__,duplicate,copy_of_row_33938
+50585,__row__,duplicate,copy_of_row_10051
+50586,__row__,duplicate,copy_of_row_32520
+50587,__row__,duplicate,copy_of_row_3136
+50588,__row__,duplicate,copy_of_row_16769
+50589,__row__,duplicate,copy_of_row_45624
+50590,__row__,duplicate,copy_of_row_12510
+50591,__row__,duplicate,copy_of_row_18012
+50592,__row__,duplicate,copy_of_row_14088
+50593,__row__,duplicate,copy_of_row_10547
+50594,__row__,duplicate,copy_of_row_48931
+50595,__row__,duplicate,copy_of_row_24516
+50596,__row__,duplicate,copy_of_row_5359
+50597,__row__,duplicate,copy_of_row_12666
+50598,__row__,duplicate,copy_of_row_19788
+50599,__row__,duplicate,copy_of_row_38238
+50600,__row__,duplicate,copy_of_row_22565
+50601,__row__,duplicate,copy_of_row_49183
+50602,__row__,duplicate,copy_of_row_40772
+50603,__row__,duplicate,copy_of_row_6593
+50604,__row__,duplicate,copy_of_row_47544
+50605,__row__,duplicate,copy_of_row_9008
+50606,__row__,duplicate,copy_of_row_5241
+50607,__row__,duplicate,copy_of_row_7607
+50608,__row__,duplicate,copy_of_row_33933
+50609,__row__,duplicate,copy_of_row_4926
+50610,__row__,duplicate,copy_of_row_4827
+50611,__row__,duplicate,copy_of_row_31496
+50612,__row__,duplicate,copy_of_row_24206
+50613,__row__,duplicate,copy_of_row_10052
+50614,__row__,duplicate,copy_of_row_21882
+50615,__row__,duplicate,copy_of_row_3809
+50616,__row__,duplicate,copy_of_row_9004
+50617,__row__,duplicate,copy_of_row_42888
+50618,__row__,duplicate,copy_of_row_38368
+50619,__row__,duplicate,copy_of_row_9383
+50620,__row__,duplicate,copy_of_row_25396
+50621,__row__,duplicate,copy_of_row_784
+50622,__row__,duplicate,copy_of_row_41009
+50623,__row__,duplicate,copy_of_row_30629
+50624,__row__,duplicate,copy_of_row_45169

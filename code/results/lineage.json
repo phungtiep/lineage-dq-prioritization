@@ -1,0 +1,262 @@
+{
+  "nodes": [
+    "R1_daily_trips_revenue",
+    "R2_weekly_fare_trend",
+    "R3_duration_passenger",
+    "T1_filter_valid_time",
+    "T2_filter_fare",
+    "T3_dedup",
+    "T4_impute_passenger",
+    "T5_derive_duration",
+    "T6_derive_fare_per_mile",
+    "T7_aggregate_daily",
+    "clean.trips",
+    "clean.trips_dedup",
+    "clean.trips_fare_ok",
+    "clean.trips_time_ok",
+    "mart.daily_kpi",
+    "mart.trips_enriched",
+    "raw.trips"
+  ],
+  "edges": [
+    {
+      "from": "raw.trips",
+      "to": "T1_filter_valid_time",
+      "type": "input"
+    },
+    {
+      "from": "T1_filter_valid_time",
+      "to": "clean.trips_time_ok",
+      "type": "output"
+    },
+    {
+      "from": "raw.trips.tpep_pickup_datetime",
+      "to": "clean.trips_time_ok.tpep_pickup_datetime",
+      "type": "column_lineage",
+      "transform": "T1_filter_valid_time"
+    },
+    {
+      "from": "raw.trips.tpep_dropoff_datetime",
+      "to": "clean.trips_time_ok.tpep_dropoff_datetime",
+      "type": "column_lineage",
+      "transform": "T1_filter_valid_time"
+    },
+    {
+      "from": "clean.trips_time_ok",
+      "to": "T2_filter_fare",
+      "type": "input"
+    },
+    {
+      "from": "T2_filter_fare",
+      "to": "clean.trips_fare_ok",
+      "type": "output"
+    },
+    {
+      "from": "clean.trips_time_ok.fare_amount",
+      "to": "clean.trips_fare_ok.fare_amount",
+      "type": "column_lineage",
+      "transform": "T2_filter_fare"
+    },
+    {
+      "from": "clean.trips_time_ok.total_amount",
+      "to": "clean.trips_fare_ok.total_amount",
+      "type": "column_lineage",
+      "transform": "T2_filter_fare"
+    },
+    {
+      "from": "clean.trips_fare_ok",
+      "to": "T3_dedup",
+      "type": "input"
+    },
+    {
+      "from": "T3_dedup",
+      "to": "clean.trips_dedup",
+      "type": "output"
+    },
+    {
+      "from": "clean.trips_fare_ok.tpep_pickup_datetime",
+      "to": "clean.trips_dedup.tpep_pickup_datetime",
+      "type": "column_lineage",
+      "transform": "T3_dedup"
+    },
+    {
+      "from": "clean.trips_fare_ok.tpep_dropoff_datetime",
+      "to": "clean.trips_dedup.tpep_dropoff_datetime",
+      "type": "column_lineage",
+      "transform": "T3_dedup"
+    },
+    {
+      "from": "clean.trips_fare_ok.PULocationID",
+      "to": "clean.trips_dedup.PULocationID",
+      "type": "column_lineage",
+      "transform": "T3_dedup"
+    },
+    {
+      "from": "clean.trips_fare_ok.fare_amount",
+      "to": "clean.trips_dedup.fare_amount",
+      "type": "column_lineage",
+      "transform": "T3_dedup"
+    },
+    {
+      "from": "clean.trips_dedup",
+      "to": "T4_impute_passenger",
+      "type": "input"
+    },
+    {
+      "from": "T4_impute_passenger",
+      "to": "clean.trips",
+      "type": "output"
+    },
+    {
+      "from": "clean.trips_dedup.passenger_count",
+      "to": "clean.trips.passenger_count",
+      "type": "column_lineage",
+      "transform": "T4_impute_passenger"
+    },
+    {
+      "from": "clean.trips",
+      "to": "T5_derive_duration",
+      "type": "input"
+    },
+    {
+      "from": "T5_derive_duration",
+      "to": "mart.trips_enriched",
+      "type": "output"
+    },
+    {
+      "from": "clean.trips.tpep_pickup_datetime",
+      "to": "mart.trips_enriched.trip_duration_min",
+      "type": "column_lineage",
+      "transform": "T5_derive_duration"
+    },
+    {
+      "from": "clean.trips.tpep_dropoff_datetime",
+      "to": "mart.trips_enriched.trip_duration_min",
+      "type": "column_lineage",
+      "transform": "T5_derive_duration"
+    },
+    {
+      "from": "clean.trips",
+      "to": "T6_derive_fare_per_mile",
+      "type": "input"
+    },
+    {
+      "from": "T6_derive_fare_per_mile",
+      "to": "mart.trips_enriched",
+      "type": "output"
+    },
+    {
+      "from": "clean.trips.fare_amount",
+      "to": "mart.trips_enriched.fare_per_mile",
+      "type": "column_lineage",
+      "transform": "T6_derive_fare_per_mile"
+    },
+    {
+      "from": "clean.trips.trip_distance",
+      "to": "mart.trips_enriched.fare_per_mile",
+      "type": "column_lineage",
+      "transform": "T6_derive_fare_per_mile"
+    },
+    {
+      "from": "mart.trips_enriched",
+      "to": "T7_aggregate_daily",
+      "type": "input"
+    },
+    {
+      "from": "T7_aggregate_daily",
+      "to": "mart.daily_kpi",
+      "type": "output"
+    },
+    {
+      "from": "mart.trips_enriched.fare_amount",
+      "to": "mart.daily_kpi.sum_fare",
+      "type": "column_lineage",
+      "transform": "T7_aggregate_daily"
+    },
+    {
+      "from": "mart.trips_enriched.trip_duration_min",
+      "to": "mart.daily_kpi.avg_duration",
+      "type": "column_lineage",
+      "transform": "T7_aggregate_daily"
+    },
+    {
+      "from": "mart.daily_kpi",
+      "to": "R1_daily_trips_revenue",
+      "type": "consumes"
+    },
+    {
+      "from": "mart.daily_kpi",
+      "to": "R2_weekly_fare_trend",
+      "type": "consumes"
+    },
+    {
+      "from": "mart.trips_enriched",
+      "to": "R3_duration_passenger",
+      "type": "consumes"
+    }
+  ],
+  "transforms": [
+    "T1_filter_valid_time",
+    "T2_filter_fare",
+    "T3_dedup",
+    "T4_impute_passenger",
+    "T5_derive_duration",
+    "T6_derive_fare_per_mile",
+    "T7_aggregate_daily"
+  ],
+  "reports": [
+    "R1_daily_trips_revenue",
+    "R2_weekly_fare_trend",
+    "R3_duration_passenger"
+  ],
+  "column_to_kpis": {
+    "fare_amount": [
+      "sum_fare"
+    ],
+    "passenger_count": [
+      "count_trips",
+      "avg_duration"
+    ],
+    "tpep_pickup_datetime": [
+      "count_trips",
+      "avg_duration"
+    ],
+    "tpep_dropoff_datetime": [
+      "avg_duration"
+    ],
+    "trip_distance": [
+      "sum_fare"
+    ],
+    "total_amount": [
+      "sum_fare"
+    ],
+    "PULocationID": [
+      "count_trips"
+    ],
+    "DOLocationID": [
+      "count_trips"
+    ]
+  },
+  "control_nodes": {
+    "fare_amount": [
+      "fare_amount"
+    ],
+    "passenger_count": [
+      "passenger_count"
+    ],
+    "timestamps": [
+      "tpep_pickup_datetime",
+      "tpep_dropoff_datetime"
+    ],
+    "trip_distance": [
+      "trip_distance"
+    ],
+    "total_amount": [
+      "total_amount"
+    ],
+    "location": [
+      "PULocationID",
+      "DOLocationID"
+    ]
+  }
+}

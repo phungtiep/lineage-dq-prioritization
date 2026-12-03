@@ -1,0 +1,11 @@
+# CSE631 Đề tài 04 — demo code
+# Cài đặt:  python -m venv .venv && .venv/bin/pip install -r requirements.txt
+# Đã kiểm chứng chạy được với Python 3.12. Không cần Spark/Delta Lake
+# (Delta Lake chỉ là phần mở rộng theo hướng dẫn, không dùng trong demo).
+duckdb>=1.0
+pyarrow>=15.0
+pandas>=2.0
+numpy>=1.26
+scikit-learn>=1.3
+matplotlib>=3.7
+pyyaml>=6.0

@@ -1,0 +1,65 @@
+# Cấu hình pipeline CSE631 Đề tài 04
+# Ưu tiên kiểm soát và làm sạch dữ liệu trong Lakehouse theo nguồn gốc
+# và tác động đến chất lượng phân tích.
+# Mọi trọng số / chi phí dưới đây là GIẢ ĐỊNH THÍ NGHIỆM, có đơn vị ghi rõ,
+# không phải số đo từ dữ liệu thật (theo Mục 3.6 hướng dẫn).
+
+dataset:
+  name: "NYC TLC Yellow Trip Record Data"
+  source_url: "https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page"
+  parquet_url: "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-01.parquet"
+  month: "2025-01"
+  license: "NYC TLC Trip Record Data — dữ liệu công khai của NYC Taxi & Limousine Commission; chỉ dùng script tải, không phân phối lại bản sao trong kho mã nguồn nếu điều khoản không cho phép."
+  columns:
+    - VendorID
+    - tpep_pickup_datetime
+    - tpep_dropoff_datetime
+    - passenger_count
+    - trip_distance
+    - RatecodeID
+    - store_and_fwd_flag
+    - PULocationID
+    - DOLocationID
+    - payment_type
+    - fare_amount
+    - extra
+    - mta_tax
+    - tip_amount
+    - tolls_amount
+    - improvement_surcharge
+    - total_amount
+    - congestion_surcharge
+    - Airport_fee
+    - cbd_congestion_fee
+
+# 3 KPI downstream (Mục 7.1 hướng dẫn)
+kpi:
+  count_trips:
+    weight: 0.30   # w_k, tổng các w_k = 1.0 (giả định thí nghiệm)
+    description: "Số chuyến (count trips)"
+  sum_fare:
+    weight: 0.40
+    description: "Tổng tiền cước fare_amount"
+  avg_duration:
+    weight: 0.30
+    description: "Thời gian chuyến trung bình (phút)"
+
+# Ngân sách kiểm tra/làm sạch B: tỉ lệ bản ghi được kiểm tra (Mục 10.2)
+budgets: [0.01, 0.05, 0.10, 0.20]
+# Tỉ lệ gây lỗi (fault injection, Mục 7.1)
+error_rates: [0.01, 0.05, 0.10]
+# Seeds bắt buộc (Mục 10.3): 1001-1010
+seeds: [1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010]
+# Cỡ mẫu thí nghiệm cho demo (lấy mẫu xác định từ tháng 01/2025 đã ingest).
+# Chạy toàn bộ tháng: đặt sample_n = null trong lệnh chạy.
+sample_n: 50000
+
+# Chi phí kiểm tra cost_check(v): đơn vị "đơn vị chi phí / 1.000 bản ghi kiểm tra"
+# (giả định thí nghiệm; nguồn: giả định, không đo từ dữ liệu).
+cost_per_1000_records:
+  fare_amount: 1.0
+  passenger_count: 1.0
+  timestamps: 1.2
+  trip_distance: 1.0
+  total_amount: 1.0
+  location: 0.8
